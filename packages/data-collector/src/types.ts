@@ -47,6 +47,12 @@ export interface IndexFile {
    * entsteht, auch wenn der Cron-Job mal ausfällt.
    */
   lastCollectedAt: string;
+  /**
+   * Zeitpunkt des letzten "upcoming"-Abrufs. Der läuft nicht bei jedem Lauf
+   * mit (siehe `UPCOMING_INTERVAL_DAYS` in index.ts) – daraus bestimmt der
+   * nächste Lauf, ob er fällig ist.
+   */
+  lastUpcomingCollectedAt: string;
   /** Absteigend sortiert, neuester Monat zuerst. */
   months: MonthSummary[];
   /** Frühester Monat, für den überhaupt Daten gesammelt wurden. */

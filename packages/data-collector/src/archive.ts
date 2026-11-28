@@ -105,11 +105,13 @@ export async function writeIndex(
   summaries: MonthSummary[],
   generatedAt: string,
   lastCollectedAt: string,
+  lastUpcomingCollectedAt: string,
 ): Promise<void> {
   const months = [...summaries].sort((a, b) => b.month.localeCompare(a.month));
   const index: IndexFile = {
     generatedAt,
     lastCollectedAt,
+    lastUpcomingCollectedAt,
     months,
     archiveStart: months.at(-1)?.month ?? generatedAt.slice(0, 7),
   };

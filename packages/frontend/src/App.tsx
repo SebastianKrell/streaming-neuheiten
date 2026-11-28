@@ -4,7 +4,8 @@ import { MonthPicker } from './components/MonthPicker';
 import { ProviderFilter } from './components/ProviderFilter';
 import { SiteHeader } from './components/SiteHeader';
 import { TitleCard } from './components/TitleCard';
-import { TEXT, formatMonth, formatTimestamp } from './i18n';
+import { TitleListItem } from './components/TitleListItem';
+import { TEXT, formatDayHeading, formatMonth, formatTimestamp } from './i18n';
 import {
   PROVIDERS,
   type Entry,
@@ -18,6 +19,7 @@ type Theme = 'light' | 'dark';
 type TypeFilter = 'all' | 'movie' | 'series';
 type SortKey = 'date' | 'title' | 'rating';
 type SortDirection = 'asc' | 'desc';
+type ViewMode = 'list' | 'grid';
 
 /**
  * Was beim Wechsel des Sortierkriteriums erwartet wird: neueste Zugänge und
@@ -102,10 +104,13 @@ export function App() {
     const value = params.get('g');
     return value ? value.split(',').filter(Boolean) : [];
   });
-  // Anzeige-Einstellung, kein Filter – gehört wie Theme und Sprache in den
+  // Anzeige-Einstellungen, kein Filter – gehören wie Theme und Sprache in den
   // localStorage und nicht in die URL, die Auswahl und Sortierung abbildet.
   const [showDescriptions, setShowDescriptions] = useState(
     () => localStorage.getItem('descriptions') !== 'off',
+  );
+  const [viewMode, setViewMode] = useState<ViewMode>(() =>
+    localStorage.getItem('viewMode') === 'grid' ? 'grid' : 'list',
   );
 
   const [entries, setEntries] = useState<Entry[] | null>(null);
@@ -127,6 +132,10 @@ export function App() {
   useEffect(() => {
     localStorage.setItem('descriptions', showDescriptions ? 'on' : 'off');
   }, [showDescriptions]);
+
+  useEffect(() => {
+    localStorage.setItem('viewMode', viewMode);
+  }, [viewMode]);
 
   useEffect(() => {
     let cancelled = false;
@@ -261,6 +270,23 @@ export function App() {
     });
   }, [beforeGenreFilter, genres, sortKey, direction, language]);
 
+  // Tagesgruppen für die Listenansicht – nur sinnvoll, wenn ohnehin nach
+  // Datum sortiert ist. Bei Titel- oder Bewertungssortierung bliebe die
+  // Gruppierung unzusammenhängend und würde eher verwirren als helfen.
+  const dayGroups = useMemo(() => {
+    if (sortKey !== 'date') return null;
+    const groups: { day: string; entries: Entry[] }[] = [];
+    for (const entry of visible) {
+      const current = groups.at(-1);
+      if (current && current.day === entry.addedAt) {
+        current.entries.push(entry);
+      } else {
+        groups.push({ day: entry.addedAt, entries: [entry] });
+      }
+    }
+    return groups;
+  }, [visible, sortKey]);
+
   const toggleProvider = useCallback((provider: Provider) => {
     setProviders((current) => {
       const next = current.includes(provider)
@@ -389,6 +415,22 @@ export function App() {
               <div className="chip-row">
                 <button
                   type="button"
+                  className={`chip${viewMode === 'list' ? ' is-active' : ''}`}
+                  aria-pressed={viewMode === 'list'}
+                  onClick={() => setViewMode('list')}
+                >
+                  {labels.viewList}
+                </button>
+                <button
+                  type="button"
+                  className={`chip${viewMode === 'grid' ? ' is-active' : ''}`}
+                  aria-pressed={viewMode === 'grid'}
+                  onClick={() => setViewMode('grid')}
+                >
+                  {labels.viewGrid}
+                </button>
+                <button
+                  type="button"
                   className={`chip${showDescriptions ? ' is-active' : ''}`}
                   aria-pressed={showDescriptions}
                   onClick={() => setShowDescriptions((value) => !value)}
@@ -414,7 +456,7 @@ export function App() {
             <p className="notice">{labels.beforeArchive}</p>
           ) : visible.length === 0 ? (
             <p className="notice">{entries?.length ? labels.emptyFiltered : labels.emptyMonth}</p>
-          ) : (
+          ) : viewMode === 'grid' ? (
             <div className={`card-grid${showDescriptions ? '' : ' is-compact'}`}>
               {visible.map((entry) => (
                 <TitleCard
@@ -426,6 +468,39 @@ export function App() {
                 />
               ))}
             </div>
+          ) : dayGroups ? (
+            <div className="title-list">
+              {dayGroups.map((group) => (
+                <section className="day-group" key={group.day}>
+                  <h3 className="day-heading">{formatDayHeading(group.day, language)}</h3>
+                  <ul className="day-list">
+                    {group.entries.map((entry) => (
+                      <li key={`${entry.showId}-${entry.provider}`}>
+                        <TitleListItem
+                          entry={entry}
+                          language={language}
+                          labels={labels}
+                          showOverview={showDescriptions}
+                        />
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ))}
+            </div>
+          ) : (
+            <ul className="day-list title-list">
+              {visible.map((entry) => (
+                <li key={`${entry.showId}-${entry.provider}`}>
+                  <TitleListItem
+                    entry={entry}
+                    language={language}
+                    labels={labels}
+                    showOverview={showDescriptions}
+                  />
+                </li>
+              ))}
+            </ul>
           )}
         </section>
       </main>

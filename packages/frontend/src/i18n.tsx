@@ -35,6 +35,8 @@ export const TEXT = {
     allGenres: 'Alle',
     resetGenres: 'Auswahl zurücksetzen',
     display: 'Anzeige',
+    viewList: 'Liste',
+    viewGrid: 'Kacheln',
     descriptions: 'Beschreibungen',
     titleCount: (count: number) => `${count} ${count === 1 ? 'Titel' : 'Titel'}`,
     addedOn: (date: string) => `seit ${date}`,
@@ -90,6 +92,8 @@ export const TEXT = {
     allGenres: 'All',
     resetGenres: 'Clear selection',
     display: 'Display',
+    viewList: 'List',
+    viewGrid: 'Tiles',
     descriptions: 'Descriptions',
     titleCount: (count: number) => `${count} ${count === 1 ? 'title' : 'titles'}`,
     addedOn: (date: string) => `since ${date}`,
@@ -125,6 +129,12 @@ const DAY_FORMATTERS: Record<Language, Intl.DateTimeFormat> = {
   en: new Intl.DateTimeFormat('en-GB', { day: '2-digit', month: '2-digit', timeZone: 'UTC' }),
 };
 
+/** Für die Gruppen-Überschriften in der Listenansicht, z. B. "Donnerstag, 3. September". */
+const DAY_HEADING_FORMATTERS: Record<Language, Intl.DateTimeFormat> = {
+  de: new Intl.DateTimeFormat('de-DE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }),
+  en: new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }),
+};
+
 /** `2026-09` → `September 2026`. */
 export function formatMonth(month: string, language: Language): string {
   return MONTH_FORMATTERS[language].format(new Date(`${month}-01T00:00:00Z`));
@@ -133,6 +143,11 @@ export function formatMonth(month: string, language: Language): string {
 /** `2026-09-03` → `03.09.`. */
 export function formatDay(date: string, language: Language): string {
   return DAY_FORMATTERS[language].format(new Date(`${date}T00:00:00Z`));
+}
+
+/** `2026-09-03` → `Donnerstag, 3. September`. */
+export function formatDayHeading(date: string, language: Language): string {
+  return DAY_HEADING_FORMATTERS[language].format(new Date(`${date}T00:00:00Z`));
 }
 
 export function formatTimestamp(iso: string, language: Language): string {

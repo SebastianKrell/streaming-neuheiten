@@ -24,6 +24,27 @@ const GRACE_DAYS = 3;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 /**
+ * Schmaleres Vorschaufenster für Ankündigungen. Anders als bei "new" lässt
+ * sich dieser Abruf nicht inkrementell eingrenzen: die API filtert nach
+ * Verfügbarkeitsdatum, nicht nach Ankündigungsdatum – eine heute neu
+ * angekündigte Serie für Tag 20 taucht erst auf, wenn genau dieser Tag
+ * erneut abgefragt wird. Jeder Lauf muss also das komplette Fenster erneut
+ * holen; ein schmaleres Fenster hält die Seitenzahl trotzdem klein, weil
+ * kaum ein Anbieter mehr als zwei Wochen im Voraus ankündigt.
+ */
+const UPCOMING_WINDOW_DAYS = 14;
+/**
+ * Ankündigungen ändern sich selten von einem Tag auf den anderen. Ein
+ * täglicher voller Durchlauf über das Vorschaufenster hat zuletzt allein
+ * dafür das Monatskontingent von 1.000 Requests gesprengt (siehe Kommentar
+ * in fetchChanges: ~565 relevante Änderungen je 31-Tage-Fenster, pro
+ * Sprache ein Request je 25 Treffer – zweisprachig täglich wiederholt kommt
+ * das schnell auf mehrere hundert Requests im Monat allein für die Vorschau).
+ * Alle paar Tage reicht für eine Vorschau völlig aus.
+ */
+const UPCOMING_INTERVAL_DAYS = 4;
+
+/**
  * Nur echte Abo-Inhalte – Kauf, Leihe und Zusatzkanäle sind kein Katalog-Zugang.
  * Die API filtert das über die `.subscription`-Kataloge bereits mit; dieser
  * Check bleibt als Absicherung, falls die Abfrage je erweitert wird.
@@ -171,7 +192,7 @@ async function main(): Promise<void> {
   const desiredFrom = Number.isNaN(lastCollected) ? earliest : lastCollected - GRACE_DAYS * DAY_MS;
   const from = Math.floor(Math.max(desiredFrom, earliest) / 1000);
   const to = Math.floor(now / 1000);
-  const upcomingTo = Math.floor((now + WINDOW_DAYS * DAY_MS - WINDOW_SAFETY_MS) / 1000);
+  const upcomingTo = Math.floor((now + UPCOMING_WINDOW_DAYS * DAY_MS) / 1000);
 
   console.log(
     `Zeitfenster: ${new Date(from * 1000).toISOString()} bis ${new Date(to * 1000).toISOString()}`,
@@ -181,14 +202,33 @@ async function main(): Promise<void> {
   const confirmed = await collect(apiKey, 'new', from, to);
   fresh.push(...confirmed.entries);
 
-  try {
-    const announced = await collect(apiKey, 'upcoming', to, upcomingTo);
-    fresh.push(...announced.entries);
-  } catch (error) {
-    // Ankündigungen sind Beiwerk – der Lauf soll daran nicht scheitern.
-    console.warn(
-      '[upcoming] Abruf fehlgeschlagen, fahre nur mit bestätigten Zugängen fort:',
-      error instanceof Error ? error.message : error,
+  const lastUpcomingCollected = previousIndex?.lastUpcomingCollectedAt
+    ? new Date(previousIndex.lastUpcomingCollectedAt).getTime()
+    : Number.NaN;
+  const dueForUpcoming =
+    Number.isNaN(lastUpcomingCollected) || now - lastUpcomingCollected >= UPCOMING_INTERVAL_DAYS * DAY_MS;
+
+  // Zuletzt erfolgreich geholter Stand bleibt stehen, wenn dieser Lauf
+  // übersprungen wird oder der Abruf fehlschlägt – sonst würde ein Fehler
+  // fälschlich als "gerade erst geholt" durchgehen und den nächsten
+  // fälligen Abruf verschieben.
+  let lastUpcomingCollectedAt = previousIndex?.lastUpcomingCollectedAt ?? null;
+  if (dueForUpcoming) {
+    try {
+      const announced = await collect(apiKey, 'upcoming', to, upcomingTo);
+      fresh.push(...announced.entries);
+      lastUpcomingCollectedAt = new Date(now).toISOString();
+    } catch (error) {
+      // Ankündigungen sind Beiwerk – der Lauf soll daran nicht scheitern.
+      console.warn(
+        '[upcoming] Abruf fehlgeschlagen, fahre nur mit bestätigten Zugängen fort:',
+        error instanceof Error ? error.message : error,
+      );
+    }
+  } else {
+    console.log(
+      `[upcoming] übersprungen – zuletzt ${lastUpcomingCollectedAt} geholt, ` +
+        `nächster Abruf in frühestens ${UPCOMING_INTERVAL_DAYS} Tagen.`,
     );
   }
 
@@ -226,7 +266,7 @@ async function main(): Promise<void> {
     const file = await readMonth(month);
     if (file) summaries.push(summarize(month, file.entries));
   }
-  await writeIndex(summaries, generatedAt, collectedThrough);
+  await writeIndex(summaries, generatedAt, collectedThrough, lastUpcomingCollectedAt ?? generatedAt);
   console.log(`Index geschrieben: ${summaries.length} Monate im Archiv`);
 }
 

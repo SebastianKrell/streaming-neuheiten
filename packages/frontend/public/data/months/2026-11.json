@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-28T14:01:13.820Z",
+  "generatedAt": "2026-11-29T14:04:00.355Z",
   "entries": [
     {
       "showId": "16967",
@@ -55179,7 +55179,7 @@
           "en": "Drama"
         }
       ],
-      "rating": null
+      "rating": 63
     },
     {
       "showId": "19814050",
@@ -57553,6 +57553,39 @@
       "rating": 48
     },
     {
+      "showId": "20840",
+      "imdbId": "tt3517016",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ab3e446-1e73-5556-5d01-9905ded6ea33",
+      "title": {
+        "de": "Chaika - Die Sargprinzessin",
+        "en": "Chaika - The Coffin Princess"
+      },
+      "overview": {
+        "de": "",
+        "en": "When a retired soldier meandering through life after a war, encounters a mysterious girl carrying a coffin, his life begins to have meaning again."
+      },
+      "releaseYear": 2014,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 55
+    },
+    {
       "showId": "27521171",
       "imdbId": "tt37232950",
       "provider": "disney",
@@ -57583,6 +57616,51 @@
           "en": "Comedy"
         }
       ],
+      "rating": null
+    },
+    {
+      "showId": "365738",
+      "imdbId": "tt2235199",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5561319c-6182-4749-91de-f467d96d5b3b",
+      "title": {
+        "de": "Die weißen Löwen von Timbavati",
+        "en": "White Lions Born Wild"
+      },
+      "overview": {
+        "de": "",
+        "en": "This is the story of two remarkable - and extremely rare - wild white lion cubs on their journey to adulthood."
+      },
+      "releaseYear": 2012,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "26609323",
+      "imdbId": "tt34796686",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.be43a35b-244a-4de2-9e4a-4d975d9a7a3d",
+      "title": {
+        "de": "Dinner Club",
+        "en": "Dinner Club"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2025,
+      "genres": [],
       "rating": null
     },
     {
@@ -57639,6 +57717,213 @@
       "rating": 46
     },
     {
+      "showId": "27804594",
+      "imdbId": "tt0439918",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b849c395-9000-49db-8a0e-696a2dd125bd",
+      "title": {
+        "de": "Frei nach Mark Twain",
+        "en": "Frei nach Mark Twain"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1971,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "10286",
+      "imdbId": "tt2645500",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7669196e-2d2c-4c69-a617-4ec51b0d42fa",
+      "title": {
+        "de": "Haganai: I Don’t Have Many Friends",
+        "en": "Haganai: I Don't Have Many Friends"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2011,
+      "genres": [
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 70
+    },
+    {
+      "showId": "24607",
+      "imdbId": "tt9244554",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d6e5393-c64a-44e6-8259-1a3fbd84276a",
+      "title": {
+        "de": "Last Looks",
+        "en": "Last Looks"
+      },
+      "overview": {
+        "de": "Thrillercomedy mit Charlie Hunnam und Mel Gibson: Ex-Cop Charlie hat sich als Einsiedler zurückgezogen. Bis er den Mord an der Frau eines exzentrischen TV-Stars aufklären soll.",
+        "en": "A former cop comes out of retirement to investigate the mysterious death of a drunken actor's wife."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 57
+    },
+    {
+      "showId": "10523",
+      "imdbId": "tt2070571",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ebb0fa1-f346-0d12-4c15-09a6749c9b9a",
+      "title": {
+        "de": "Marvel Anime - X-Men",
+        "en": "X-Men"
+      },
+      "overview": {
+        "de": "",
+        "en": "They're goofy and kooky, they're curious and spooky...they’re The Addams Family! In this animated series, one of America's wackiest and friendliest families are animated and ready to share their adventures with you. Choosing to see only the good in everything and everybody, in their odd way, they make the rest of the world look strange."
+      },
+      "releaseYear": 2011,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Animation",
+          "en": "Animation"
+        }
+      ],
+      "rating": 68
+    },
+    {
+      "showId": "60990",
+      "imdbId": "tt4515590",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.782ad570-6f1c-4900-8b10-7e74a82245d4",
+      "title": {
+        "de": "Straight to Video: The B-Movie Odyssey",
+        "en": "Straight to Video: The B-Movie Odyssey"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2015,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 54
+    },
+    {
+      "showId": "56366",
+      "imdbId": "tt1194624",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.155216b4-f242-4856-9cee-5f00916cbe38",
+      "title": {
+        "de": "The Sniper",
+        "en": "The Sniper"
+      },
+      "overview": {
+        "de": "",
+        "en": "A police sniper teams up with a hot-headed rookie to take down his former friend and teammate, who is exacting revenge on the authorities."
+      },
+      "releaseYear": 2009,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 56
+    },
+    {
+      "showId": "76601",
+      "imdbId": "tt0961088",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1107c53b-bd75-44d1-84fa-ff9835d707fa",
+      "title": {
+        "de": "While the Children Sleep",
+        "en": "While the Children Sleep"
+      },
+      "overview": {
+        "de": "",
+        "en": "When a wealthy California couple hires a new nanny, she seems too good to be true — that is, until their friends and neighbors begin dying one by one."
+      },
+      "releaseYear": 2007,
+      "genres": [
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 50
+    },
+    {
       "showId": "24979830",
       "imdbId": "tt39281495",
       "provider": "prime",
@@ -57689,12 +57974,45 @@
       "rating": null
     },
     {
+      "showId": "27775539",
+      "imdbId": "tt44687776",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-11-28",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e9795b9e-20f9-445d-9fad-af5622c423c9",
+      "title": {
+        "de": "鬼吹灯之精绝古城",
+        "en": "Mojin: Ancient City of Cadota"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "26124493",
       "imdbId": "tt39126701",
       "provider": "disney",
       "showType": "movie",
       "addedAt": "2026-11-29",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.disneyplus.com/browse/entity-02ce906d-cfa7-401a-a6e7-0d13f8e2af95",
       "title": {
         "de": "Holiday Ever After: A Disney World Wish Come True",
@@ -57702,7 +58020,7 @@
       },
       "overview": {
         "de": "",
-        "en": ""
+        "en": "A Christmas wish and Disney magic spark an unlikely holiday romance."
       },
       "releaseYear": 2026,
       "genres": [
@@ -57717,6 +58035,31 @@
         {
           "de": "Romanze",
           "en": "Romance"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "27777480",
+      "imdbId": "tt0836301",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-11-29",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/lauras-stern-p_7465",
+      "title": {
+        "de": "Lauras Stern",
+        "en": "Laura's Star"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2002,
+      "genres": [
+        {
+          "de": "Animation",
+          "en": "Animation"
         }
       ],
       "rating": null
@@ -57749,6 +58092,26 @@
         }
       ],
       "rating": 55
+    },
+    {
+      "showId": "27789907",
+      "imdbId": "tt0103588",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-11-29",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.71f95297-78ab-4a5e-9236-4ebd7756f7f9",
+      "title": {
+        "de": "Zwei Schlitzohren in Antalya",
+        "en": "Zwei Schlitzohren in Antalya"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1991,
+      "genres": [],
+      "rating": null
     },
     {
       "showId": "11621",

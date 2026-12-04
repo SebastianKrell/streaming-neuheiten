@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-03T04:48:30.239Z",
+  "generatedAt": "2026-12-04T05:50:21.231Z",
   "entries": [
     {
       "showId": "61588",
@@ -7866,7 +7866,7 @@
           "en": "Thriller"
         }
       ],
-      "rating": null
+      "rating": 53
     },
     {
       "showId": "87070",
@@ -10327,6 +10327,39 @@
       "rating": 50
     },
     {
+      "showId": "5460700",
+      "imdbId": "tt18231326",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70b942fc-3510-4334-8763-6b9e8568bedc",
+      "title": {
+        "de": "Bad Hombres - Böse Jungs",
+        "en": "Bad Hombres"
+      },
+      "overview": {
+        "de": "Cesar, ein Einwanderer ohne Papiere, der gerade in den USA angekommen ist, möchte seiner Familie ein besseres Leben ermöglichen. Durch Zufall trifft er auf den brutalen und psychopathischen Kriminellen Donnie, der ihn und den LKW-Fahrer Alfonso anheuert. Nach einem verpfuschten Auftrag müssen die beiden jedoch um ihr Leben fürchten. Auf der Flucht vor Donnie stoßen sie auf 500.000 Dollar und geraten mitten in den blutigen Krieg eines Drogenkartells.",
+        "en": "Cesar and Alfonso, two day laborers, go to work for a psychopathic criminal and find themselves entangled in the aftermath of a botched drug deal."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 57
+    },
+    {
       "showId": "49266",
       "imdbId": "tt0088771",
       "provider": "prime",
@@ -10953,6 +10986,68 @@
       "rating": 66
     },
     {
+      "showId": "24601759",
+      "imdbId": "tt21285562",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-16ad5664-1735-45d6-bbd4-b5bfb333fa57",
+      "title": {
+        "de": "Das Ende der Sterne",
+        "en": "The Dog Stars"
+      },
+      "overview": {
+        "de": "Ridley Scotts „Das Ende der Sterne“ ist ein fesselnder, epischer Thriller, wo Überleben ein Instinkt, Menschlichkeit aber eine Entscheidung ist. Scott erzählt die Geschichte von Hig (Jacob Elordi), einem jungen Piloten, der zusammen mit dem militärischen Überlebensexperten Bangley (Josh Brolin) ein effizientes, aber isoliertes Anwesen in einer brutalen postapokalyptischen Welt errichtet hat. Als Hig eine geheimnisvolle Funkübertragung empfängt, treibt ihn diese an, sich auf den Weg ins Unbekannte zu begeben und nach der Menschlichkeit zu suchen, von der er glaubt, dass es sie immer noch gibt. Dieser Film, der auf dem Bestseller „Das Ende der Sterne“ von Peter Heller basiert, beeindruckt mit einem von dem Kritikern gefeierten Cast, einschließlich Margaret Qualley und Guy Pearce. Das Drehbuch stammt von Mark L. Smith, und Ridley Scott führt Regie. Szenen mit flackernden Lichtern können lichtempfindliche Menschen beeinträchtigen.",
+        "en": "In a post-apocalyptic world, a pilot searches for some hope and humanity."
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 64
+    },
+    {
+      "showId": "14994",
+      "imdbId": "tt0091860",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4cb5ff57-68e3-4cbe-bc32-6246f8c0acf1",
+      "title": {
+        "de": "Das Messer am Ufer",
+        "en": "River's Edge"
+      },
+      "overview": {
+        "de": "",
+        "en": "A group of teenagers are thrown into a moral spin when one of them murders his girlfriend and they must decide whether to help him or turn him in."
+      },
+      "releaseYear": 1986,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 67
+    },
+    {
       "showId": "31582",
       "imdbId": "tt0061405",
       "provider": "prime",
@@ -11533,6 +11628,26 @@
       "rating": 57
     },
     {
+      "showId": "25878315",
+      "imdbId": "tt24225436",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/grossten-ratsel-der-wissenschaft-die-p_69983",
+      "title": {
+        "de": "Die größten Rätsel der Wissenschaft",
+        "en": "Science’s Greatest Mysteries"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2022,
+      "genres": [],
+      "rating": null
+    },
+    {
       "showId": "27788329",
       "imdbId": "tt0103472",
       "provider": "prime",
@@ -11668,6 +11783,31 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "2700718",
+      "imdbId": "tt10092170",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0f9acbb7-f6a6-4ccd-99db-8a231d5af947",
+      "title": {
+        "de": "Die Verbindung",
+        "en": "The Line"
+      },
+      "overview": {
+        "de": "Psychologisches College-Drama über die Abgründe einer Studentenverbindung. Mit Alex Wolff (Hereditary), Lewis Pullman (Thunderbolts*), Halle Bailey & John Malkovich. Tom (Alex Wolff) ist Student aus einfachen Verhältnissen und Mitglied einer Studentenverbindung, die ihm Türen in die Welt von Politik und Wirtschaft öffnen kann. Doch der Preis dafür ist hoch: Disziplin, Loyalität und Hingabe. In Gedanken ist Tom allerdings vor allem bei seiner Kommilitonin Annabelle (Halle Bailey). Als jedoch der Neuling Getty (Austin Abrams) aufbegehrt, wird Tom in eine Eskalationsspirale aus Mobbing, Misshandlungen und Machtspielen hineingezogen… „Die Verbindung“ ist ein aufrüttelndes Drama über Zugehörigkeit, Gruppenzwang und den gefährlichen Reiz von Tradition und Macht. Mit beeindruckenden Performances von aufstrebenden und etablierten Stars Hollywoods wirft der Film einen schonungslosen Blick auf ein System, das junge Männer formt – oder bricht?",
+        "en": "A university student lives life without fear of consequences."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 60
     },
     {
       "showId": "82586",
@@ -12947,15 +13087,15 @@
       "provider": "netflix",
       "showType": "movie",
       "addedAt": "2026-12-03",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.netflix.com/title/82972444",
       "title": {
         "de": "Jão: Memórias Póstumas",
         "en": "Jão: Memórias Póstumas"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "Nach einer langen Pause und dem plötzlichen Tod seines Vaters kehrt Jão, einer der größten Popstars Brasiliens, auf die Bühne und zu der Musik zurück, die er einst aufgeben wollte.",
+        "en": "After a long break and his father's sudden death, Jão, one of Brazil's biggest pop stars, returns to the stage and the music he once thought of leaving."
       },
       "releaseYear": 2026,
       "genres": [
@@ -13421,6 +13561,39 @@
         }
       ],
       "rating": 71
+    },
+    {
+      "showId": "532",
+      "imdbId": "tt0181689",
+      "provider": "apple",
+      "showType": "movie",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://tv.apple.com/de/movie/minority-report/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?playableId=tvs.sbd.4000%3APMTFY26FTR021",
+      "title": {
+        "de": "Minority Report",
+        "en": "Minority Report"
+      },
+      "overview": {
+        "de": "Im Washington, D.C., des Jahres 2054 gibt es keine Morde mehr. Die Zukunft ist bekannt und Mörder werden gefasst, bevor sie ihr Verbrechen begehen können. Dafür sorgt Precrime, eine Elite-Einheit der Polizei...",
+        "en": "In the future, criminals are caught before the crimes they commit, but one of the officers in the special unit is accused of one such crime and sets out to prove his innocence."
+      },
+      "releaseYear": 2002,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 75
     },
     {
       "showId": "23192884",
@@ -14268,35 +14441,6 @@
       "rating": null
     },
     {
-      "showId": "26635413",
-      "imdbId": "tt36475261",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-12-03",
-      "upcoming": true,
-      "link": "https://www.netflix.com/title/81737965",
-      "title": {
-        "de": "Pride and Prejudice",
-        "en": "Pride and Prejudice"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "167471",
       "imdbId": "tt3246840",
       "provider": "prime",
@@ -14606,6 +14750,31 @@
         }
       ],
       "rating": 33
+    },
+    {
+      "showId": "48390",
+      "imdbId": "tt0079858",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6313632-8e98-4184-8054-7c62d0ae4891",
+      "title": {
+        "de": "Scavenger Hunt: Die total verrückte Schnitzeljagd",
+        "en": "Scavenger Hunt"
+      },
+      "overview": {
+        "de": "",
+        "en": "After a millionaire's sudden death, his quirky family members and staff are sent on a wild goose chase with the aim of inheriting his sizable estate."
+      },
+      "releaseYear": 1979,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 57
     },
     {
       "showId": "51321",
@@ -15012,6 +15181,35 @@
         }
       ],
       "rating": 42
+    },
+    {
+      "showId": "26635413",
+      "imdbId": "tt36475261",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2026-12-03",
+      "upcoming": false,
+      "link": "https://www.netflix.com/title/81737965",
+      "title": {
+        "de": "Stolz und Vorurteil",
+        "en": "Pride and Prejudice"
+      },
+      "overview": {
+        "de": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
+        "en": "Hasty first impressions develop into something deeper between Elizabeth Bennet and Mr. Darcy in this faithful yet fresh adaptation of the classic novel."
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": null
     },
     {
       "showId": "118413",
@@ -16266,15 +16464,15 @@
       "provider": "netflix",
       "showType": "movie",
       "addedAt": "2026-12-03",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.netflix.com/title/81703380",
       "title": {
         "de": "僕の狂ったフェミ彼女",
         "en": "My Crazy Feminist Girlfriend"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "In dieser Rom-Com nach dem koreanischen Erfolgsroman wird die geliebte Ex eines Mannes zur Feministin, die hinsichtlich Liebe und Rechte keine Kompromisse eingeht.",
+        "en": "In this rom-com, a man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights. Based on the hit Korean novel."
       },
       "releaseYear": 2026,
       "genres": [
@@ -16369,6 +16567,39 @@
       "rating": 57
     },
     {
+      "showId": "1560",
+      "imdbId": "tt12593682",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b02ed604-1606-4621-96de-1f01acac2e89",
+      "title": {
+        "de": "Bullet Train",
+        "en": "Bullet Train"
+      },
+      "overview": {
+        "de": "In Bullet Train spielt Brad Pitt die Hauptrolle des Ladybug, eines glücklosen Auftragskillers, der seinen Job friedlich erledigen will, nachdem ein Auftrag zu oft schiefgegangen ist. Das Schicksal hat jedoch andere Pläne, denn Ladybugs neuester Auftrag bringt ihn im schnellsten Zug der Welt auf Kollisionskurs mit tödlichen Gegnern aus aller Welt, die alle miteinander verbundene, aber gegensätzl..",
+        "en": "Ladybug (Brad Pitt), an unlucky assassin determined to do his job peacefully, is on a mission that puts him on a collision course with lethal adversaries."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 73
+    },
+    {
       "showId": "25863282",
       "imdbId": "tt43682722",
       "provider": "netflix",
@@ -16400,6 +16631,31 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "4351579",
+      "imdbId": "tt14005338",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.netflix.com/title/83228403",
+      "title": {
+        "de": "Der Nachname",
+        "en": "Family Affairs"
+      },
+      "overview": {
+        "de": "Der Nachname",
+        "en": "Der Nachname"
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 62
     },
     {
       "showId": "24593638",
@@ -16436,15 +16692,15 @@
       "provider": "apple",
       "showType": "movie",
       "addedAt": "2026-12-04",
-      "upcoming": true,
-      "link": "https://tv.apple.com/de/movie/die-fraggles-ein-gro%C3%9Fes-geschenk/umc.cmc.1w4haw75eryfelk71js2doeog",
+      "upcoming": false,
+      "link": "https://tv.apple.com/de/movie/die-fraggles-ein-gro%C3%9Fes-geschenk/umc.cmc.1w4haw75eryfelk71js2doeog?playableId=tvs.sbd.4000%3AA0192101002",
       "title": {
         "de": "Die Fraggles: Ein großes Geschenk",
         "en": "Fraggle Rock: A Holiday Gift"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "Feiertage in Fraggle Rock und Wembley will Festtagsfreude verbreiten. Doch als Stimmung und Vorfreude immer mehr nachlassen, muss Wembley herausfinden, was die Feiertage wirklich feiernswert macht.",
+        "en": "It’s the holiday season in Fraggle Rock, and Wembley can’t wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special."
       },
       "releaseYear": 2026,
       "genres": [
@@ -16512,6 +16768,68 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "941",
+      "imdbId": "tt2283362",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80b01be8-9b16-5d55-4118-07db2f948bd3",
+      "title": {
+        "de": "Jumanji: Willkommen im Dschungel",
+        "en": "Jumanji: Welcome to the Jungle"
+      },
+      "overview": {
+        "de": "Vier Teenager in Haft entdecken eine alte Videokonsole mit einem ihnen unbekannten Spiel. Als sie beschließen, es zu spielen, werden sie direkt in die Dschungelwelt von Jumanji gezogen, in die Körper ihrer Avatare (Dwayne Johnson, Jack Black, Kevin Hart und Karen GIllan). Sie müssen das Abenteuer ihrer Leben voller Spaß, Nervenkitzel und Gefahr beenden  oder bleiben auf ewig im Spiel gefangen.",
+        "en": "When four high schoolers power up an old video game console, they suddenly find themselves transported into the jungle world of Jumanji as their four avatars"
+      },
+      "releaseYear": 2017,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 68
+    },
+    {
+      "showId": "136507",
+      "imdbId": "tt19895682",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.393663a1-ccc5-420b-8842-0e0ec2e90b72",
+      "title": {
+        "de": "Küsse unterm Weihnachtsbaum",
+        "en": "My Favorite Christmas Tree"
+      },
+      "overview": {
+        "de": "Die Ahnenforscherin Kyla recherchiert in der malerischen Stadt Conifer nach ihren Vorfahren. Die Suche führt sie zur örtlichen Christbaumfarm.",
+        "en": "A genealogist researching her ancestry sends her to the charming town of Conifer and a Christmas tree farm run by a stubborn but handsome owner."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 57
     },
     {
       "showId": "26598917",
@@ -16605,20 +16923,74 @@
       "rating": null
     },
     {
+      "showId": "27845548",
+      "imdbId": "tt0101838",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0153e50d-b12a-438e-9619-03d49ebd2bc6",
+      "title": {
+        "de": "Zwei Supertypen in Miami - Der Kleine mit der großen Klappe",
+        "en": "Detective Extralarge: Yo-yo"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1991,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 48
+    },
+    {
+      "showId": "27518180",
+      "imdbId": "tt35933285",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2026-12-04",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81647888",
+      "title": {
+        "de": "ओ साथी रे",
+        "en": "O Saathi Re"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "27521791",
       "imdbId": "tt47596904",
       "provider": "prime",
       "showType": "series",
       "addedAt": "2026-12-04",
-      "upcoming": true,
-      "link": null,
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f641007c-1b91-4e1c-9594-b7f223d0c619",
       "title": {
         "de": "神のクイズ",
         "en": "Quiz from God"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "A Korean mystery is reborn in Japan. Hailed as a genius chosen by God, Haruto Hatsushima quits neurosurgery to become a forensic pathologist without explanation. He works with detective Azusa Kanda to uncover the causes of the mysterious deaths brought before him. As Haruto battles an unexplained illness, a serial killer lurking in the shadows gives him another death, or QUIZ FROM GOD, to solve.",
+        "en": "A Korean mystery is reborn in Japan. Hailed as a genius chosen by God, Haruto Hatsushima quits neurosurgery to become a forensic pathologist without explanation. He works with detective Azusa Kanda to uncover the causes of the mysterious deaths brought before him. As Haruto battles an unexplained illness, a serial killer lurking in the shadows gives him another death, or QUIZ FROM GOD, to solve."
       },
       "releaseYear": 2026,
       "genres": [
@@ -16894,6 +17266,101 @@
       "rating": 63
     },
     {
+      "showId": "25982840",
+      "imdbId": "tt43564240",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/82852382",
+      "title": {
+        "de": "THE ORIGIN OF ULTRAMAN",
+        "en": "THE ORIGIN OF ULTRAMAN"
+      },
+      "overview": {
+        "de": "",
+        "en": "In this unique documentary, master filmmakers explore the cultural impact and story behind the legendary 1966 tokusatsu series \"Ultraman.\""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        },
+        {
+          "de": "Geschichte",
+          "en": "History"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "222768",
+      "imdbId": "tt0204715",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/80162978",
+      "title": {
+        "de": "実相寺昭雄監督作品ウルトラマン",
+        "en": "Akio Jissoji's Ultraman"
+      },
+      "overview": {
+        "de": "",
+        "en": "All over the earth strange glowing objects in the form of letters in an unknown language appear in the skies. In order to investigate these strange phenomena, the Earth Defense Forces form the Science Guard Agency led by Captain Akiyama. Akiyama immediately forms a top rated team of scientific experts."
+      },
+      "releaseYear": 1979,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "134307",
+      "imdbId": "tt0204714",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/80163141",
+      "title": {
+        "de": "長篇怪獣映画ウルトラマン",
+        "en": "Ultraman: Monster Movie Feature"
+      },
+      "overview": {
+        "de": "",
+        "en": "Compiled from several episodes of the original TV series, the initial Ultraman movie tells of the superhero's origin and his fight with Gomora."
+      },
+      "releaseYear": 1967,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 49
+    },
+    {
       "showId": "27518542",
       "imdbId": "tt39396318",
       "provider": "netflix",
@@ -17064,6 +17531,31 @@
       "rating": null
     },
     {
+      "showId": "27915161",
+      "imdbId": "tt38950598",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-11",
+      "upcoming": true,
+      "link": "https://www.disneyplus.com/browse/entity-1eafdaa2-d018-4e56-89ac-fdd5e9e6717c",
+      "title": {
+        "de": "Recep İvedik 8: Veresiye",
+        "en": "Recep Ivedik 8: On Tab"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "27783205",
       "imdbId": "tt52101992",
       "provider": "apple",
@@ -17118,6 +17610,39 @@
       "rating": null
     },
     {
+      "showId": "12276",
+      "imdbId": "tt0096101",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-15",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/60020895",
+      "title": {
+        "de": "Nummer 5 gibt nicht auf",
+        "en": "Short Circuit 2"
+      },
+      "overview": {
+        "de": "Nummer 5 hat sich mittlerweile den Vornamen Johnny zugelegt und besucht seinen Freund und Konstrukteur Ben Jahrvi in der Großstadt, um ihm beim Aufbau eines Spielwaren-Großhandels zu helfen. Doch erst einmal entdeckt Johnny die Verlockungen des Stadtlebens und geht auf eine kleine Vergnügungstour.",
+        "en": "Number Five, aka Johnny Five, that incredible, lovable robot from the samsh hit Short Circuit, is back and taking the big city by storm in this action packed comedy adventure. Upbeat Johnny's out for some \"urban Input\" but some street hoods, a greedy banker and a gang of crooks see his naivete as their high tech ticket to easy street."
+      },
+      "releaseYear": 1988,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Familie",
+          "en": "Family"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 59
+    },
+    {
       "showId": "27066046",
       "imdbId": "tt44230388",
       "provider": "netflix",
@@ -17142,6 +17667,56 @@
         {
           "de": "Familie",
           "en": "Family"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "8745",
+      "imdbId": "tt7725422",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2026-12-15",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/80238846",
+      "title": {
+        "de": "Vida",
+        "en": "Vida"
+      },
+      "overview": {
+        "de": "\"Vida\" ist eine Serie über zwei mexikanisch-stämmige Schwestern von der East-Side von Los Angeles, die unterschiedlicher nicht sein könnten.",
+        "en": "\"Vida\" is a half-hour drama series focusing on two Mexican-American sisters from the Eastside of Los Angeles who couldn't be more different or distanced from each other. Circumstances force them to return to their old neighborhood, where they are confronted by the past and surprising truth about their mother's identity."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 63
+    },
+    {
+      "showId": "27898280",
+      "imdbId": "tt45862036",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-16",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/82068175",
+      "title": {
+        "de": "Another Disaster Holiday",
+        "en": "Another Disaster Holiday"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
         }
       ],
       "rating": null
@@ -17205,6 +17780,35 @@
       "rating": 59
     },
     {
+      "showId": "27890834",
+      "imdbId": "tt38354266",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-17",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81786740",
+      "title": {
+        "de": "Chor Nikal Ke Bhaga 2",
+        "en": "Chor Nikal Ke Bhaga 2"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "26893032",
       "imdbId": "tt35609216",
       "provider": "netflix",
@@ -17233,6 +17837,31 @@
         {
           "de": "Thriller",
           "en": "Thriller"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "27883924",
+      "imdbId": "tt39973316",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2026-12-17",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/82061810",
+      "title": {
+        "de": "Sonra Gözler Görür",
+        "en": "Hide and See!"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
         }
       ],
       "rating": null

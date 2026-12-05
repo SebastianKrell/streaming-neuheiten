@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-04T05:50:21.231Z",
+  "generatedAt": "2026-12-05T14:09:37.919Z",
   "entries": [
     {
       "showId": "61588",
@@ -9060,7 +9060,7 @@
           "en": "Comedy"
         }
       ],
-      "rating": null
+      "rating": 48
     },
     {
       "showId": "174112",
@@ -9955,7 +9955,7 @@
           "en": "War"
         }
       ],
-      "rating": null
+      "rating": 61
     },
     {
       "showId": "5055432",
@@ -16605,15 +16605,15 @@
       "provider": "netflix",
       "showType": "movie",
       "addedAt": "2026-12-04",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.netflix.com/title/81908710",
       "title": {
         "de": "Der 14.",
         "en": "14th"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "Diese Doku der Oscar-Kandidatin Ava DuVernay („Der 13.“) beleuchtet die Prinzipien des 14. Verfassungszusatzes mit der Frage: Wer darf dazugehören?",
+        "en": "From Academy Award nominee Ava DuVernay (\"13th\"), this urgent documentary explores the principles of the 14th Amendment as it asks: Who gets to belong?"
       },
       "releaseYear": 2026,
       "genres": [
@@ -16745,31 +16745,6 @@
       "rating": 60
     },
     {
-      "showId": "27783675",
-      "imdbId": "tt28756872",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-12-04",
-      "upcoming": true,
-      "link": "https://www.netflix.com/title/81495981",
-      "title": {
-        "de": "Jo Bachay Hain Sang Samait Lo",
-        "en": "All The Love Our Hearts Carry"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "941",
       "imdbId": "tt2283362",
       "provider": "prime",
@@ -16832,6 +16807,31 @@
       "rating": 57
     },
     {
+      "showId": "24733988",
+      "imdbId": "tt37676226",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-597cf814-03f7-4c38-8e1b-6b71d9eb5d4d",
+      "title": {
+        "de": "La luz",
+        "en": "La luz"
+      },
+      "overview": {
+        "de": "Island verspricht Magie und Natur: Dominik und Nikolaus erfahren, dass sie Halbbrüder sind und ein Ferienhaus am Fjord erben. Evelyn trifft ihre Jugendliebe Toni wieder und gerät zwischen alter Nähe und neuen Bindungen. Dr. Jessica plant eine Auszeit mit Hanna, doch die Wanderung verläuft schief.",
+        "en": "Shiori dreams of online stardom but is humiliated when an embarrassing video of her goes viral. Trapped in her phone and replaced by a charismatic alter ego, Shiori must partner with other online outcasts to reclaim her life in the real world."
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 52
+    },
+    {
       "showId": "26598917",
       "imdbId": "tt38681829",
       "provider": "netflix",
@@ -16859,6 +16859,188 @@
         }
       ],
       "rating": 52
+    },
+    {
+      "showId": "9853",
+      "imdbId": "tt0367367",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/max-ruby-p_268992",
+      "title": {
+        "de": "Max & Ruby",
+        "en": "Max & Ruby"
+      },
+      "overview": {
+        "de": "Das siebenjährige Hasenmädchen Ruby kümmert sich um ihren dreijährigen Bruder Max, obwohl er ihr oft auf die Nerven geht.",
+        "en": "Mischevious Max and organized Ruby are siblings that never want quite the same thing, and their plans always collide with hilarious results."
+      },
+      "releaseYear": 2002,
+      "genres": [
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Familie",
+          "en": "Family"
+        }
+      ],
+      "rating": 61
+    },
+    {
+      "showId": "187265",
+      "imdbId": "tt7551148",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-85f2d80b-944a-4e41-9987-b41f0b244f38",
+      "title": {
+        "de": "Meine Freundin Conni - Geheimnis um Kater Mau",
+        "en": "Conni and the Cat"
+      },
+      "overview": {
+        "de": "Conni geht zum ersten Mal ohne ihre Familie auf eine große Reise! Natürlich sind auch ihre besten Freunde Anna und Simon dabei, nur ihren Kater Mau darf sie nicht mitnehmen. Kaum in der Jugendherberge an der alten Burgmühle angekommen, entdeckt Conni, dass Mau als blinder Passagier mitgekommen ist.",
+        "en": "Conni's adorable but mischievous cat, Mau, follows her on a kindergarten trip, causing mayhem, confusion and laughs. The children keep busy trying to hide Mau from the teachers while tracking down a thief and saving a raccoon in an ancient castle."
+      },
+      "releaseYear": 2020,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Animation",
+          "en": "Animation"
+        }
+      ],
+      "rating": 49
+    },
+    {
+      "showId": "521",
+      "imdbId": "tt0119654",
+      "provider": "apple",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://tv.apple.com/de/movie/men-in-black/umc.cmc.5blzgpf9anbm6xmrrsqnnai5e?playableId=tvs.sbd.4000%3ASPEFY27FTR024",
+      "title": {
+        "de": "Men in Black",
+        "en": "Men in Black"
+      },
+      "overview": {
+        "de": "Die Agenten Kay (Tommy Lee Jones) und Jay (Will Smith) der Men in Black müssen ein Monster stoppen, das die Welt vernichten will.",
+        "en": "Tasked with policing extraterrestrial activities on Earth, two agents join forces to track down a dangerous alien intent upon galactic destruction."
+      },
+      "releaseYear": 1997,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 72
+    },
+    {
+      "showId": "18139349",
+      "imdbId": "tt12944638",
+      "provider": "disney",
+      "showType": "series",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-344c32c2-af27-45ba-b469-97a35382d0de",
+      "title": {
+        "de": "Ren & Stimpy",
+        "en": "Ren & Stimpy"
+      },
+      "overview": {
+        "de": "",
+        "en": "5th season of the story about a genius detective who comes back after 4 years of life of a recluse."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 48
+    },
+    {
+      "showId": "27519091",
+      "imdbId": "tt39444596",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.netflix.com/title/81677071",
+      "title": {
+        "de": "The December Breeze",
+        "en": "The December Breeze"
+      },
+      "overview": {
+        "de": "In einer Geschichte über Freundschaft trotzen vier Frauen aus der kolumbianischen High Society gesellschaftlichen Konventionen und bestimmen über ihr eigenes Schicksal.",
+        "en": "This is a love story: the love between girlfriends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny."
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "3487",
+      "imdbId": "tt4370528",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bb476bab-8266-4fc1-a522-e88618b04c43",
+      "title": {
+        "de": "The Five",
+        "en": "The Five"
+      },
+      "overview": {
+        "de": "Mit 12 Jahren spielen die vier Freunde Mark, Pru, Danny und Slade zusammen im Park. Weil Marks kleiner Bruder Jesse sie nervt, bitten sie ihn zu verschwinden. Er taucht nie wieder auf. 20 Jahre später erfährt Mark, dass die DNA seines totgeglaubten Bruders an einem Tatort gefunden wurde ...",
+        "en": "When they were twelve years old, Mark and his friends were out in the woods. His five year old brother Jesse was bothering them, so they told him to get lost. Jesse was never seen again. Twenty years later, Jesse's DNA has been found at a murder scene. Is Jesse alive?"
+      },
+      "releaseYear": 2016,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 67
     },
     {
       "showId": "24600752",
@@ -16892,6 +17074,31 @@
         }
       ],
       "rating": 40
+    },
+    {
+      "showId": "13601",
+      "imdbId": "tt4645330",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-992ac1db-5220-40dd-a69f-ff025ad9a465",
+      "title": {
+        "de": "Verleugnung",
+        "en": "Denial"
+      },
+      "overview": {
+        "de": "Die amerikanische Universitätsprofessorin Deborah E. Lipstadt (Rachel Weisz) wird unerwartet zur Verteidigerin der historischen Wahrheit, als der britische Autor David Irving (Timothy Spall) sie wegen Verleumdung verklagt. In ihrem jüngsten Buch hatte Lipstadt ihm die Leugnung des Holocaust vorgeworfen.",
+        "en": "Historian Deborah Lipstadt defends the truth of the Holocaust in court after a notorious denier files a libel suit against her in Britain."
+      },
+      "releaseYear": 2016,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 68
     },
     {
       "showId": "27718830",
@@ -16946,6 +17153,35 @@
         }
       ],
       "rating": 48
+    },
+    {
+      "showId": "27783675",
+      "imdbId": "tt28756872",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2026-12-04",
+      "upcoming": false,
+      "link": "https://www.netflix.com/title/81495981",
+      "title": {
+        "de": "جو بچے ہیں سنگ سمیٹ لو",
+        "en": "All the Love Our Hearts Carry"
+      },
+      "overview": {
+        "de": "Über drei Generationen suchen Paare die Liebe, ringen um ihre Ehen und stemmen sich gegen Familiendruck, während alte Entscheidungen ihr Glück prägen.",
+        "en": "Across three generations, couples pursue love, contend with troubled marriages and face family expectations as past choices shape their happiness."
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": null
     },
     {
       "showId": "27518180",
@@ -17010,6 +17246,507 @@
       "rating": null
     },
     {
+      "showId": "27791640",
+      "imdbId": "tt0302244",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dab20bec-d784-6da6-ad17-361b0b8353ff",
+      "title": {
+        "de": "Albert Einstein",
+        "en": "Albert Einstein"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1990,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "31485",
+      "imdbId": "tt0096804",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80a9f678-6048-7828-73ce-81dec8854e6e",
+      "title": {
+        "de": "American Fighter 3: Die blutige Jagd",
+        "en": "American Ninja 3: Blood Hunt"
+      },
+      "overview": {
+        "de": "In Teil 3 der Martial-Arts-Saga tritt David Bradley die Nachfolge von Michael Dudikoff an: Auf einer Karibikinsel muss der Karate-Champ Gangster stoppen, die genmanipulierte Ninja-Kämpfer züchten.",
+        "en": "A young martial artist trains for a Caribbean island tournament, where he confronts the terrorist responsible for his father’s death years earlier."
+      },
+      "releaseYear": 1989,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 40
+    },
+    {
+      "showId": "21132192",
+      "imdbId": "tt29538620",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c606ed0a-5d88-44fe-a0b3-603025e71cbd",
+      "title": {
+        "de": "Bang - Storm of Bullets",
+        "en": "Bang"
+      },
+      "overview": {
+        "de": "Nachdem er dem Tod dank einer Herztransplantation entkam, will sich Auftragskiller Bang zur Ruhe setzen. Doch sein Boss will ihn nicht gehen lassen. Bleihaltiger Actionthriller.",
+        "en": "After a near-death experience, a ruthless hitman seeks redemption and a way out of his violent life—but his crime boss won’t let go without a fight."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 52
+    },
+    {
+      "showId": "88234",
+      "imdbId": "tt0047879",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aeb5cd2e-ed5e-8a15-6208-c54c3da0c93e",
+      "title": {
+        "de": "Blutgeld",
+        "en": "Big House, U.S.A"
+      },
+      "overview": {
+        "de": "",
+        "en": "Extortionist Jerry Barker (Ralph Meeker) accidentally comes upon a runaway child and uses the opportunity to take the boy and demand a ransom. After collecting the money, Barker flees when he discovers the boy has accidentally fallen to his death. The FBI becomes involved, and Barker is apprehended, but without a body, he's only sentenced for extortion. In prison, Barker is placed with hardened criminal Rollo Lambert (Broderick Crawford), who plots a breakout to get the hidden ransom."
+      },
+      "releaseYear": 1955,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 54
+    },
+    {
+      "showId": "5499",
+      "imdbId": "tt0087078",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4a237402-2b46-4920-8f87-f1010e5b66e9",
+      "title": {
+        "de": "Conan der Zerstörer",
+        "en": "Conan the Destroyer"
+      },
+      "overview": {
+        "de": "Arnold Schwarzeneggers zweiter Auftritt als Fantasy-Krieger: Conan bricht mit ein paar Abenteurern zu einer Mission auf, um seine Geliebte von den Toten zurückzuholen.",
+        "en": "Arnold Schwarzenegger returns with a vengeance in the sword and sorcery adventure Conan the Destroyer. The powerful hero Conan (Schwarzenegger) has been commissioned by evil Queen Taramis (Sarah Douglas) to safely escort a teen princess (Olivia D’Abo) and her bodyguard (Wilt Chamberlain) to the magic Horn of Dagon. Conan soon discovers, however, that the queen plans to sacrifice the princess when she returns and inherit her kingdom. Now he and an unusual group of allies—including the eccentric wizard Akiro (Mako) and the wild woman Zula (Grace Jones)—must defeat both mortal and supernatural foes in an epic, sword-wielding battle with the fate of the entire world at stake."
+      },
+      "releaseYear": 1984,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": 59
+    },
+    {
+      "showId": "8948917",
+      "imdbId": "tt25504014",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.135325d0-46c9-4636-93de-9c15adb26eb5",
+      "title": {
+        "de": "Cora",
+        "en": "Cora"
+      },
+      "overview": {
+        "de": "Nachdem ein tödlicher Nebel den größten Teil der Menschheit ausgelöscht hat, versucht eine geheimnisvolle Organisation, die Überreste der Menschheit zu retten.",
+        "en": "In the aftermath of the apocalypse caused by a deadly mist, one woman seeks out the truth about the organization she's worked for her whole life."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 46
+    },
+    {
+      "showId": "85057",
+      "imdbId": "tt0077973",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aa4a86e4-085b-47cc-ad5b-612112ac93ea",
+      "title": {
+        "de": "Das Höllentor der Shaolin",
+        "en": "Invincible Shaolin"
+      },
+      "overview": {
+        "de": "",
+        "en": "Evil Gen. Pu tries to destroy two Shaolin temples, but two martial artists hone their skills to defeat him."
+      },
+      "releaseYear": 1978,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 56
+    },
+    {
+      "showId": "178323",
+      "imdbId": "tt0076694",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.afef74d0-552b-437d-9d7d-0227fef22689",
+      "title": {
+        "de": "Das tödliche Duell der Shaolin",
+        "en": "The Shaolin Invincibles"
+      },
+      "overview": {
+        "de": "",
+        "en": "This 1977 action-fest features two swift kung fu fighters who help two local women avenge family killings by a heartless emperor’s assassins."
+      },
+      "releaseYear": 1977,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "41540",
+      "imdbId": "tt0930022",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3d925e8f-b49b-437a-8c93-a9299849a7fe",
+      "title": {
+        "de": "Das Traumhotel",
+        "en": "Das Traumhotel"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2004,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "159593",
+      "imdbId": "tt0128083",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.61a01434-92fc-4559-85b5-7b0f510e8bed",
+      "title": {
+        "de": "Der Junge, der Weihnachten rettete",
+        "en": "The Boy Who Saved Christmas"
+      },
+      "overview": {
+        "de": "",
+        "en": "When Santa's evil twin kidnaps him with plans to reverse Christmas forever, he doesn’t count on a courageous group of boys undermining his scheme."
+      },
+      "releaseYear": 1998,
+      "genres": [
+        {
+          "de": "Familie",
+          "en": "Family"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": 32
+    },
+    {
+      "showId": "33109",
+      "imdbId": "tt0062395",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.812807b5-b7a9-4276-9684-81c632330528",
+      "title": {
+        "de": "Der Trip",
+        "en": "The Trip"
+      },
+      "overview": {
+        "de": "",
+        "en": "A director of TV commercials is encouraged to try LSD, and soon experiences visions of sex, death, dancing girls and a torture chamber."
+      },
+      "releaseYear": 1967,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 60
+    },
+    {
+      "showId": "67244",
+      "imdbId": "tt0063348",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa759913-c83e-4ffd-b37f-8b0fd3034aa8",
+      "title": {
+        "de": "Die Nacht, als Minsky aufflog",
+        "en": "The Night They Raided Minsky's"
+      },
+      "overview": {
+        "de": "",
+        "en": "A religious dancer joins a burlesque show and invents the striptease."
+      },
+      "releaseYear": 1968,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 57
+    },
+    {
+      "showId": "237661",
+      "imdbId": "tt0188483",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4919704-1b50-40a2-9693-8bc0919480c3",
+      "title": {
+        "de": "Die Stunde der Aasgeier",
+        "en": "Cry of Death"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1968,
+      "genres": [
+        {
+          "de": "Western",
+          "en": "Western"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "8943",
+      "imdbId": "tt0309530",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.25965128-e6ae-492d-a1ef-e93c0f2220a3",
+      "title": {
+        "de": "Down with Love - Zum Teufel mit der Liebe!",
+        "en": "Down with Love"
+      },
+      "overview": {
+        "de": "Im New York der 1960er will ein bekannter Journalist die Autorin Barbara Novak diskreditieren, deren neues Buch die traditionelle Vorstellung von Liebe und Romantik infrage stellt.",
+        "en": "In 1960s New York City, a womanizing journalist sets out to expose a feminist author as a fraud — but his plan backfires when he falls for her instead."
+      },
+      "releaseYear": 2003,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 62
+    },
+    {
+      "showId": "5460725",
+      "imdbId": "tt29521467",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.358e1ca0-2816-4626-b824-8479e278e50f",
+      "title": {
+        "de": "Ein Cowboy zu Weihnachten",
+        "en": "A Cowboy Christmas Romance"
+      },
+      "overview": {
+        "de": "Ella Wade, ambitionierte Managerin bei einer New Yorker Marketingagentur, wird nach Kanada auf eine abgelegene Farm geschickt. In der Hoffnung, dort einen großen geschäftlichen Deal zum Abschluss zu bringen, reist sie im perfekten Business-Outfit an. Als Ella auf den attraktiven Besitzer der Ranch trifft, steht bei ihr jedoch plötzlich nicht mehr das berufliche Interesse im Vordergrund.",
+        "en": "One week before Christmas, a huge business deal sends Lexie back to her hometown."
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 60
+    },
+    {
+      "showId": "100275",
+      "imdbId": "tt0065400",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6127975f-9750-45c0-9bdd-d5f60ec5d0e3",
+      "title": {
+        "de": "Ein Engel namens Levin",
+        "en": "The Angel Levine"
+      },
+      "overview": {
+        "de": "",
+        "en": "A tailor experiencing a series of crises must overcome his skepticism when a mysterious man, claiming to be his Jewish guarding angel, appears."
+      },
+      "releaseYear": 1970,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 53
+    },
+    {
+      "showId": "43384",
+      "imdbId": "tt0068282",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4e50140-1823-4db2-8e06-0570322e2517",
+      "title": {
+        "de": "Frauen in Ketten",
+        "en": "Black Mama, White Mama"
+      },
+      "overview": {
+        "de": "",
+        "en": "Two women—one black, one white—are chained together with nothing behind them but prison bars and nothing ahead of them but trouble."
+      },
+      "releaseYear": 1973,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 55
+    },
+    {
+      "showId": "16155",
+      "imdbId": "tt0037469",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.75f1d766-a07d-48cd-b623-251aa25e6648",
+      "title": {
+        "de": "Gefährliche Begegnung",
+        "en": "The Woman in the Window"
+      },
+      "overview": {
+        "de": "",
+        "en": "A chance encounter with a femme fatale plunges a conservative, middle-aged, married professor into a nightmarish world of blackmail and murder."
+      },
+      "releaseYear": 1944,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 66
+    },
+    {
       "showId": "25030398",
       "imdbId": "tt42498501",
       "provider": "netflix",
@@ -17028,6 +17765,686 @@
       "releaseYear": 2026,
       "genres": [],
       "rating": null
+    },
+    {
+      "showId": "94792",
+      "imdbId": "tt0109917",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72b48627-6441-d98a-4b71-6c3cc0430b39",
+      "title": {
+        "de": "Golden Gate",
+        "en": "Golden Gate"
+      },
+      "overview": {
+        "de": "",
+        "en": "In 1950s San Francisco, a brash FBI agent falsely identifies a Chinatown laundry worker as a communist spy, then falls for his daughter. "
+      },
+      "releaseYear": 1994,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 50
+    },
+    {
+      "showId": "49708",
+      "imdbId": "tt0059990",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.999a1fb0-a85d-4aef-a8d8-1d97fb74e42f",
+      "title": {
+        "de": "Graf Yoster gibt sich die Ehre",
+        "en": "Graf Yoster gibt sich die Ehre"
+      },
+      "overview": {
+        "de": "Graf Yoster, der Gentleman-Detektiv oder Krimigraf, klärt Verbrechen auf vornehme Art und Weise auf. Unterstützt wird er von seinem Diener und Chauffeur Johann. Die Kriminalfälle ereignen sich meist in Kreisen der sogenannten höheren Gesellschaft, es handelt sich beispielsweise um die Fälschung einer kostbaren Violine oder um die Machenschaften eines dubiosen Finanzierungsinstituts.",
+        "en": "Graf Yoster, der Gentleman-Detektiv oder Krimigraf, klärt Verbrechen auf vornehme Art und Weise auf. Unterstützt wird er von seinem Diener und Chauffeur Johann. Die Kriminalfälle ereignen sich meist in Kreisen der sogenannten höheren Gesellschaft, es handelt sich beispielsweise um die Fälschung einer kostbaren Violine oder um die Machenschaften eines dubiosen Finanzierungsinstituts."
+      },
+      "releaseYear": 1967,
+      "genres": [
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 45
+    },
+    {
+      "showId": "42838",
+      "imdbId": "tt1143110",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c13e82de-13af-4ed7-b956-936a5bdfc1a7",
+      "title": {
+        "de": "High Life",
+        "en": "High Life"
+      },
+      "overview": {
+        "de": "",
+        "en": "Dick gets a surprise visit from his former cell-mate - Bug - and they plan a bank robbery that has a small chance of succeeding."
+      },
+      "releaseYear": 2009,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 60
+    },
+    {
+      "showId": "45129",
+      "imdbId": "tt13648228",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3f1d3c5-1fdf-48a8-921a-19f11f3ad098",
+      "title": {
+        "de": "How It Ends",
+        "en": "How It Ends"
+      },
+      "overview": {
+        "de": "Originelle Beziehungskomödie: Kurz vor dem Weltuntergang unternimmt Liza mit ihrem jüngeren Ich einen Ausflug durch L.A. - um mit ihren Freunden eine letzte Party zu feiern.",
+        "en": "On the eve of the apocalypse, Liza embarks on a hilarious journey across LA as she scrambles to tie up loose ends on her way to one last wild party."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 52
+    },
+    {
+      "showId": "204861",
+      "imdbId": "tt16377980",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9d64e988-1871-4faa-ba9a-106eef91934b",
+      "title": {
+        "de": "Junge Mormonen auf Mission",
+        "en": "The Mission"
+      },
+      "overview": {
+        "de": "\"The Mission\" folgt vier amerikanischen Teenagern von der Kirche Jesu Christi der Heiligen der Letzten Tage, die in das eisige, bewaldete Finnland reisen. Während diese großäugigen, leidenschaftlichen Teenager über ihre Grenzen hinausgehen, vertiefen sie sich in ihren Glauben.",
+        "en": "Every year, over 60,000 young missionaries from the Church of Jesus Christ of Latter-day Saints are sent across the world to preach their gospel. Sundance Film Festival selection The Mission follows four Latter-day Saints teenagers from their training in Utah to their missions in Finland, home of Europe’s most private and secular people. Tania Anderson's film tracks these wide-eyed, impassioned teens on their two-year rite of passage, as they struggle with being immersed in a new culture, and the daily rejections they inevitably receive throughout their task. Granted total access by the Church, The Mission is a sensitive observational documentary detailing the challenges and triumphs of these missionaries' journeys."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": 51
+    },
+    {
+      "showId": "8847528",
+      "imdbId": "tt28254032",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04acaf93-24e1-4095-af42-77eaf7513f9b",
+      "title": {
+        "de": "Kanye West - Ikone und Skandal",
+        "en": "The Trouble with KanYe"
+      },
+      "overview": {
+        "de": "Der preisgekrönte Journalist Mobeen Azhar untersucht eine der verstörendsten Geschichten der Musik. Wie wurde Ye von einem der gefeiertsten Künstler Amerikas zu einem Sprachrohr für Hass und Spaltung?",
+        "en": "How did Kanye West go from a celebrated artist to a megaphone for hate and division?"
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": 50
+    },
+    {
+      "showId": "39632",
+      "imdbId": "tt0052293",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b92ac27a-b019-486a-85bc-c2527a581bfe",
+      "title": {
+        "de": "Kilometerstein 375",
+        "en": "Thunder Road"
+      },
+      "overview": {
+        "de": "",
+        "en": "A hotheaded moonshine runner makes dangerous deliveries for his family's business, but soon runs into trouble from big-city gangsters and the law."
+      },
+      "releaseYear": 1958,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 61
+    },
+    {
+      "showId": "92657",
+      "imdbId": "tt0096465",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6d5ee7a-cc06-46b6-a6fc-a27f25290b96",
+      "title": {
+        "de": "Lost World - Die letzte Kolonie",
+        "en": "World Gone Wild"
+      },
+      "overview": {
+        "de": "",
+        "en": "The 21st century... after the nuclear holocaust. Plunderers threaten the non-desert oasis of Lost Wells, which is inhabited by a group of flower children. Who will save these \"villagers?\""
+      },
+      "releaseYear": 1987,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": 51
+    },
+    {
+      "showId": "28890",
+      "imdbId": "tt0091472",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.06ac46cc-f594-d8d3-79eb-48170ede1194",
+      "title": {
+        "de": "Manhattan Project - Der atomare Alptraum",
+        "en": "The Manhattan Project"
+      },
+      "overview": {
+        "de": "",
+        "en": "A precocious teenager breaks into a top-secret research plant, steals plutonium and builds his own nuclear reactor, very nearly managing to blow up the world."
+      },
+      "releaseYear": 1986,
+      "genres": [
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 61
+    },
+    {
+      "showId": "70803",
+      "imdbId": "tt0211172",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fdcb51f6-11a2-47a0-b94f-755e77472e72",
+      "title": {
+        "de": "Mein Partner auf vier Pfoten",
+        "en": "Turbo"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1999,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 51
+    },
+    {
+      "showId": "68008",
+      "imdbId": "tt0104879",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4dd8a4f7-d4ce-494f-8ce9-dd323536413a",
+      "title": {
+        "de": "Miracle Beach - Sonne, Sex und 1000 Träume",
+        "en": "Miracle Beach"
+      },
+      "overview": {
+        "de": "",
+        "en": "A down-on-his-luck beach bum gets help from a magic genie to improve his fortunes and pursue his dream girl, until the genie catches his eye instead."
+      },
+      "releaseYear": 1992,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 55
+    },
+    {
+      "showId": "629",
+      "imdbId": "tt0356910",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62a9f7bf-afbc-a589-0a7b-fee5fefe2ca2",
+      "title": {
+        "de": "Mr. & Mrs. Smith",
+        "en": "Mr. & Mrs. Smith"
+      },
+      "overview": {
+        "de": "Das Leben des Vorstadtehepaars John und Jane Smith ändert sich von todlangweilig zu tödlich, als sie merken, dass sie beide verdeckte Auftragskiller*innen sind.",
+        "en": "A husband and wife are unaware that each is an international assassin who has just been assigned to kill the other."
+      },
+      "releaseYear": 2005,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 65
+    },
+    {
+      "showId": "11282",
+      "imdbId": "tt0110638",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.06afe321-ad90-57a1-1257-2f31f6c05839",
+      "title": {
+        "de": "Nell",
+        "en": "Nell"
+      },
+      "overview": {
+        "de": "",
+        "en": "When doctor Jerry Lovell (Liam Neeson, Oscar - nominee for \"Schindler's List\") discovers a young woman living alone in the backwoods of North Carolina, he is intrigued by her erratic behavior and unique pattern of speech. Together with a psychologist (Natasha Richardson), Lovell determines to pierce Nell's private world and protect her from the courts - and a life of scientific study. In a race against time and a system bent on shattering her spirit, he finds that the woman whose way of life he has sought to protect, has transformed his own forever."
+      },
+      "releaseYear": 1994,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 65
+    },
+    {
+      "showId": "271973",
+      "imdbId": "tt9184964",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a188d88-fd94-45fb-af99-2a5720c37617",
+      "title": {
+        "de": "Nepoškodovane",
+        "en": "The Undamaged"
+      },
+      "overview": {
+        "de": "",
+        "en": "A crew of kayakers paddle for 36 days to protest development plans threatening the wild rivers and intact ecosystems of the Balkan Peninsula."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "1617",
+      "imdbId": "tt7888964",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://www.netflix.com/title/81207977",
+      "title": {
+        "de": "Nobody",
+        "en": "Nobody"
+      },
+      "overview": {
+        "de": "Hutch ist ein typischer Niemand, den keiner so richtig wahrnimmt. Wortlos erträgt der Ehemann und Vater die Demütigungen seines Alltags, ohne sich dagegen zu wehren. Doch als sein Töchterchen bei einem Diebstahl ihr heißgeliebtes Katzenarmband verliert, platzt ihm -- für alle überraschend -- der Kragen. Was passiert, wenn einer, der immer eingesteckt hat, plötzlich austeilt? Hutch mutiert vom gewöhnlichen Dad zum furchtlosen Kämpfer und reitet eine explosive Attacke gegen seine Feinde. Der Autor von John Wick zeigt Emmy®-Gewinner Bob Odenkirk (Better Call Saul ), wie seine Fans ihn noch nie gesehen haben: als normalen Familienmenschen, der zum tödlichen Rächer wird -- ein Actionheld der anderen Art.",
+        "en": "In a barrage of fists and gunfire, an enraged man must save his family from a dangerous adversary."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 75
+    },
+    {
+      "showId": "41467",
+      "imdbId": "tt0055278",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0b5b8b5-e698-a970-5547-40e07d2d890c",
+      "title": {
+        "de": "Paris Blues",
+        "en": "Paris Blues"
+      },
+      "overview": {
+        "de": "",
+        "en": "Two expatriate men find inspiration in the City of Lights, but they consider giving it all up when they meet two American women on vacation."
+      },
+      "releaseYear": 1961,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Musik",
+          "en": "Music"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 66
+    },
+    {
+      "showId": "44370",
+      "imdbId": "tt0059635",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0effee83-60ed-45d6-862a-58cd3b6845bb",
+      "title": {
+        "de": "Rasputin - Der wahnsinnige Mönch",
+        "en": "Rasputin: The Mad Monk"
+      },
+      "overview": {
+        "de": "Rasputin, eine der rätselhaftesten und umstrittensten Gestalten der russischen Geschichte, wurde zugleich als Wüstling, Abenteurer und Scharlatan verachtet und als Heilsbringer der Unterdrückten sowie als erfahrener Berater der Zarenfamilie verehrt. Auf Basis von Protokollen einer Untersuchungskommission, die 1918/19 Licht in das Dunkel rund um Rasputin zu bringen versuchte, erzählt dieser Zweiteiler unter anderem von seiner Jugend in Sibirien, seinem Machthunger und seinem Aufstieg.",
+        "en": "Rasputin, a drunken and licentious monk, is a sinister figure with hypnotic powers. By using them on the Tsarina's lady-in-waiting, he ingratiates himself with the Tsarina herself, thus enjoying a profound influence on her. He becomes increasingly ambitious and, after he has hypnotized the Tsarina into committing suicide, three men decide that he must be eliminated. But he won't die that easily..."
+      },
+      "releaseYear": 1966,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 59
+    },
+    {
+      "showId": "10248807",
+      "imdbId": "tt27775403",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.611777f4-ea66-4e73-a2b7-aa446361c6ec",
+      "title": {
+        "de": "Riff Raff: Verbrechen ist Familiensache",
+        "en": "Riff Raff"
+      },
+      "overview": {
+        "de": "Vincent, seine zweite Ehefrau Sandy und ihr Sohn DJ wollen in ihrem angelegenen Ferienhaus gemütlich das Jahresende feiern. Als plötzlich mitten in der Nacht Vincents Sohn Rocco mit seiner Freundin auftaucht, ist es mit der Idylle vorbei: Rocco wird von Mafiaboss Leftie und seinem Handlanger Lonnie verfolgt.",
+        "en": "Jennifer Coolidge and Ed Harris lead a stellar cast in this darkly comic crime-thriller about a quiet family weekend upended by unexpected visitors."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 57
+    },
+    {
+      "showId": "26900179",
+      "imdbId": "tt45986999",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ca43f76-29ab-4d0f-8b1b-81a2c878919b",
+      "title": {
+        "de": "Road to Everest",
+        "en": "Road to Everest"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "43937",
+      "imdbId": "tt0055152",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6a9f6f7-60b3-110e-7987-558732d1e1ef",
+      "title": {
+        "de": "Robur - Herr der sieben Kontinente",
+        "en": "Master of the World"
+      },
+      "overview": {
+        "de": "",
+        "en": "A Victorian madman (Vincent Price) with a huge airship takes captives on a flight of destruction."
+      },
+      "releaseYear": 1961,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": 59
+    },
+    {
+      "showId": "139142",
+      "imdbId": "tt0097392",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bcb18d00-d301-0969-8b6c-02e6fd49bf88",
+      "title": {
+        "de": "Schattenreich des Todes",
+        "en": "From the Dead of Night"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1989,
+      "genres": [
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 58
+    },
+    {
+      "showId": "9833",
+      "imdbId": "tt1068993",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.180ca11c-d8f1-48cb-b061-5bfe8ac3f398",
+      "title": {
+        "de": "School Days",
+        "en": "School Days"
+      },
+      "overview": {
+        "de": "",
+        "en": "Will Makoto win his love by taking a picture of Kotonoha without anyone knowing?"
+      },
+      "releaseYear": 2007,
+      "genres": [
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 60
+    },
+    {
+      "showId": "14827690",
+      "imdbId": "tt30812573",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d9c5211d-de19-41f8-95a9-4547d938e4a0",
+      "title": {
+        "de": "Schwarz wie Schnee 3 - Höhenrausch",
+        "en": "Hors limites"
+      },
+      "overview": {
+        "de": "Erneut erschüttert ein kaltblütiger Mord das schweizerisch-französische Grenzgebiet: Ein Geschäftsmann wird am höchsten Punkt aus einem Skilift gestoßen. Die vermummte Gestalt, die neben ihm in der Gondel saß, kann abseits der Piste unerkannt entkommen.",
+        "en": "Erneut erschüttert ein kaltblütiger Mord das schweizerisch-französische Grenzgebiet: Ein Geschäftsmann wird am höchsten Punkt aus einem Skilift gestoßen. Die vermummte Gestalt, die neben ihm in der Gondel saß, kann abseits der Piste unerkannt entkommen."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 49
+    },
+    {
+      "showId": "58000",
+      "imdbId": "tt4316236",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cce80ed7-8188-4330-9c36-02aefb3d64e6",
+      "title": {
+        "de": "The Black Panthers: Vanguard of the Revolution",
+        "en": "The Black Panthers: Vanguard of the Revolution"
+      },
+      "overview": {
+        "de": "",
+        "en": "Revisit the turbulent 1960s, when a new revolutionary culture emerged with the Black Panther Party at the vanguard. Stanley Nelson tells the vibrant story of a pivotal movement that feels timely all over again."
+      },
+      "releaseYear": 2015,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        },
+        {
+          "de": "Geschichte",
+          "en": "History"
+        }
+      ],
+      "rating": 69
     },
     {
       "showId": "25371876",
@@ -17057,6 +18474,238 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "6945",
+      "imdbId": "tt4226388",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8bf24b9e-a5ef-4422-95b2-821d3c0baa8d",
+      "title": {
+        "de": "Victoria",
+        "en": "Victoria"
+      },
+      "overview": {
+        "de": "Eine Stunde noch, dann neigt sich auch diese Nacht in Berlin wieder dem Ende zu. Vor einem Club lernt Victoria (Laia Costa), eine junge Frau aus Madrid, vier Berliner Jungs kennen – Sonne (Frederick Lau), Boxer (Franz Rogowski), Blinker (Burak Yigit) und Fuß (Max Mauff). Der Funke zwischen ihr und Sonne springt sofort über, aber Zeit füreinander haben die beiden nicht. Sonne und seine Kumpels haben noch etwas vor. Um eine Schuld zu begleichen, haben sie sich auf eine krumme Sache eingelassen. Als einer von ihnen unerwartet ausfällt, soll Victoria als Fahrerin einspringen. Was für sie wie ein großes Abenteuer beginnt, entwickelt sich zunächst zu einem verrückten euphorischen Tanz – und dann schnell zum Albtraum. Während der Tag langsam anbricht, geht es für Victoria und Sonne auf einmal um Alles oder Nichts...",
+        "en": "Berlin, 4am. Victoria, a young woman from Madrid, meets Sonne and his three mates outside a club. The local guys promise to show Victoria the real side of the city, but they owe someone a dangerous favour that requires repaying that evening. As Victoria's flirtation with Sonne deepens into something more he convinces her to come along for the ride. And as the night takes on an ever more menacing c"
+      },
+      "releaseYear": 2015,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 74
+    },
+    {
+      "showId": "91276",
+      "imdbId": "tt0075393",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cb56442-c830-7d4a-a776-6dda5ff1be58",
+      "title": {
+        "de": "Vigilante Force - Das Gesetz sind wir",
+        "en": "Vigilante Force"
+      },
+      "overview": {
+        "de": "",
+        "en": "Called in to combat violence in a California boomtown, a Vietnam vet soon faces opposition from his brother when his tough squad's tactics go too far."
+      },
+      "releaseYear": 1976,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 52
+    },
+    {
+      "showId": "249240",
+      "imdbId": "tt0080121",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94b4a728-5c61-645a-369d-573d690aa105",
+      "title": {
+        "de": "Warum die UFOs unseren Salat klauen",
+        "en": "Warum die UFOs unseren Salat klauen"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1980,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": 52
+    },
+    {
+      "showId": "78743",
+      "imdbId": "tt0100931",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11bffd8c-1def-4117-bea8-811f30bc933d",
+      "title": {
+        "de": "Why Me?",
+        "en": "Why Me?"
+      },
+      "overview": {
+        "de": "",
+        "en": "Two mismatched jewel thieves find themselves on the run from cops and political fanatics after they unwittingly steal a cursed ancient ruby ring."
+      },
+      "releaseYear": 1990,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 57
+    },
+    {
+      "showId": "8955200",
+      "imdbId": "tt31501982",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.07c4a1b5-f956-4fd9-9723-72652f8f540d",
+      "title": {
+        "de": "Wie IKEA den Planeten plündert",
+        "en": "How Ikea Plunders the Planet"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": 49
+    },
+    {
+      "showId": "94074",
+      "imdbId": "tt16527290",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32fc9431-32aa-4062-8038-a75690c592a6",
+      "title": {
+        "de": "Wire Room",
+        "en": "Wire Room"
+      },
+      "overview": {
+        "de": "Ein Bundesagent in der Abhörzentrale hört mit, wie eine Zielperson zu Hause angegriffen wird. Er muss gleichzeitig die eigene Abhöraktion geheim halten und trotzdem versuchen das Leben der Zielperson zu retten. Sein Problem: Er sitzt 50 Meilen entfernt im Wire Room.",
+        "en": "A Homeland Security agent and a new recruit battle gunmen at a high-tech command center."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 42
+    },
+    {
+      "showId": "56723",
+      "imdbId": "tt0066563",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b59bc698-9f7d-4b45-b119-add5c99b467f",
+      "title": {
+        "de": "Wo is’ Papa?",
+        "en": "Where’s Poppa?"
+      },
+      "overview": {
+        "de": "",
+        "en": "When an attorney meets the girl of his dreams, he fears his batty mother will scare her away, so he devises a scheme to eliminate her."
+      },
+      "releaseYear": 1970,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 58
+    },
+    {
+      "showId": "49886",
+      "imdbId": "tt1179067",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-05",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e4b65883-2315-a99a-8727-58d212273c4b",
+      "title": {
+        "de": "Самый лучший фильм",
+        "en": "The Best Movie"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2008,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 32
     },
     {
       "showId": "24974965",

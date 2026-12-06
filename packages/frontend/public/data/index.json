@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T14:09:37.919Z",
-  "lastCollectedAt": "2026-12-05T14:09:37.919Z",
+  "generatedAt": "2026-12-06T14:17:26.739Z",
+  "lastCollectedAt": "2026-12-06T14:17:26.739Z",
   "lastUpcomingCollectedAt": "2026-12-04T05:50:21.231Z",
   "months": [
     {
       "month": "2026-12",
-      "total": 696,
+      "total": 748,
       "byProvider": {
-        "netflix": 79,
+        "netflix": 90,
         "disney": 146,
-        "prime": 455,
+        "prime": 494,
         "apple": 5,
-        "rtl": 11
+        "rtl": 13
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-06T14:17:26.739Z",
+  "generatedAt": "2026-12-07T16:49:46.356Z",
   "entries": [
     {
       "showId": "61588",
@@ -18795,6 +18795,35 @@
       "rating": 72
     },
     {
+      "showId": "288166",
+      "imdbId": "tt14321762",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cbc1013-15a2-714f-ea95-37723adefc45",
+      "title": {
+        "de": "75 Degrees West",
+        "en": "75 Degrees West"
+      },
+      "overview": {
+        "de": "",
+        "en": "A tale of two brothers as they travel across the American countryside after the fall of civilization, struggling to survive on whatever they can find."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "12274802",
       "imdbId": "tt16270280",
       "provider": "rtl",
@@ -18957,6 +18986,35 @@
       "rating": 76
     },
     {
+      "showId": "4228",
+      "imdbId": "tt0901476",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ca9f6b8-fe10-ff51-6a5a-5481860dd7a3",
+      "title": {
+        "de": "Bride Wars - Beste Feindinnen",
+        "en": "Bride Wars"
+      },
+      "overview": {
+        "de": "Die Freundinnen Liv (Kate Hudson) und Emma (Anne Hathaway) träumen seit ihrer Kindheit von einer Hochzeit im ehrwürdigen New Yorker Plaza Hotel. Als sie kurz hintereinander einen Heiratsantrag bekommen, steht der Erfüllung dieses Traumes nichts mehr im Wege - so glauben die Bräute zumindest. Sofort engagieren beide die renommierte Hochzeitsplanerin Marion St. Claire (Candice Bergen), die als Garant für perfekte Traumhochzeiten gilt. Doch ein Fehler bei der Terminplanung lässt den Traum zum Alptraum werden: Liv und Emma sollen am selben Tag im Plaza heiraten und ein Ausweichtermin ist erst in drei Jahren wieder frei! Nun beginnt ein erbitterter Kampf der Bräute um die exklusive Lokalität, der mit allen Mitteln aus dem Zicken-Repertoire geführt wird, und bei dem am Ende die Chiffonfetzen der Designer-Kleider fliegen...",
+        "en": "Weddings scheduled the same day turn best friends (Kate Hudson, Anne Hathaway) into enemies."
+      },
+      "releaseYear": 2009,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 56
+    },
+    {
       "showId": "27796867",
       "imdbId": "tt0083394",
       "provider": "prime",
@@ -19007,6 +19065,39 @@
       "rating": 51
     },
     {
+      "showId": "19145872",
+      "imdbId": "tt4043138",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.948660bb-3d62-4abc-be36-c58057b02402",
+      "title": {
+        "de": "Chronicles of Humanity: Renegades",
+        "en": "Chronicles of Humanity: Renegades"
+      },
+      "overview": {
+        "de": "",
+        "en": "Earth has fallen to alien invaders, Katherine continues to rampage around the colonies with her rebel fleet. Renegades brings the story to a close and not everyone is going to make it to the end."
+      },
+      "releaseYear": 2014,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "18642",
       "imdbId": "tt0090852",
       "provider": "prime",
@@ -19030,6 +19121,89 @@
         }
       ],
       "rating": 65
+    },
+    {
+      "showId": "8612402",
+      "imdbId": "tt27219087",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d08fe3ab-7e8d-43b6-ae0f-3751063f70ed",
+      "title": {
+        "de": "Contagion of Fear",
+        "en": "Contagion of Fear"
+      },
+      "overview": {
+        "de": "Eine verheerende Zugentgleisung lässt die Stadt ins Chaos stürzen. Doch das Unglück ist nur der Anfang. Ein biologischer Gasangriff führt dazu, dass die Überlebenden des Unfalls innerhalb weniger Minuten zusammenbrechen und sterben. Und die Krankheit breitet sich aus.",
+        "en": "A suspended federal officer embarks on a mission to vindicate her unjustly accused father, unraveling the concealed truth behind a bioweapon assault."
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 41
+    },
+    {
+      "showId": "125719",
+      "imdbId": "tt0137452",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40b5b464-de44-49fc-823c-66f2667daf27",
+      "title": {
+        "de": "Cybernator",
+        "en": "Cybernator"
+      },
+      "overview": {
+        "de": "",
+        "en": "When cyborg assassins break free of their human creators, lone-wolf detective Brent McCord stands between his world and high-tech anarchy."
+      },
+      "releaseYear": 1991,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": 29
+    },
+    {
+      "showId": "19558",
+      "imdbId": "tt12889404",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b9078018-a016-424e-9d11-db44c06045b3",
+      "title": {
+        "de": "Cyrano",
+        "en": "Cyrano"
+      },
+      "overview": {
+        "de": "Regisseur Joe Wright interpretiert mit \"Cyrano\" die zeitlose Geschichte einer tragischen Dreiecksbeziehung neu in einer emotionale Symphonie aus Musik, Romantik und Schönheit. In den Hauptrollen Peter Dinklage, Haley Bennett und Kelvin Harrison Jr.",
+        "en": "In this re-imagining of the timeless tale of a heartbreaking love triangle, a man ahead of his time, Cyrano de Bergerac (Peter Dinklage) dazzles, whether with ferocious wordplay at a verbal joust or with brilliant swordplay in a duel. But, convinced that his appearance renders him unworthy of the love of a devoted friend, the luminous Roxanne (Haley Bennett), Cyrano has yet to declare his feelings for her — and Roxanne has fallen in love, at first sight, with Christian (Kelvin Harrison, Jr.)."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 63
     },
     {
       "showId": "3810",
@@ -19306,6 +19480,56 @@
       "rating": 55
     },
     {
+      "showId": "19381311",
+      "imdbId": "tt0108209",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bbc67bad-65b8-4a65-b19e-76f79e0b529c",
+      "title": {
+        "de": "Die Spur führt ins Verderben",
+        "en": "Die Spur führt ins Verderben"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1993,
+      "genres": [
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "101245",
+      "imdbId": "tt6807324",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.01c2bc62-4e06-4acb-abd3-00dd7f645d5f",
+      "title": {
+        "de": "Doe",
+        "en": "Doe"
+      },
+      "overview": {
+        "de": "",
+        "en": "A man awakens with complete amnesia and the ability to speak dozens of languages. Eight years later, he meets another person with the same condition."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 55
+    },
+    {
       "showId": "33766",
       "imdbId": "tt3556544",
       "provider": "prime",
@@ -19354,6 +19578,117 @@
         }
       ],
       "rating": 56
+    },
+    {
+      "showId": "165920",
+      "imdbId": "tt12888166",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.71c16d91-349e-422b-bb84-ac143564ed35",
+      "title": {
+        "de": "Forgotten Roads",
+        "en": "Forgotten Roads"
+      },
+      "overview": {
+        "de": "",
+        "en": "After the death of her husband, Claudina decides to leave the countryside to join her grandson Cristóban and her daughter Alejandra, with whom communication is complicated. There she falls in love with her neighbour Elsa, a married woman."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 51
+    },
+    {
+      "showId": "20488",
+      "imdbId": "tt0074559",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a3ddb4-1af7-4a9a-8e54-f735441a4bbe",
+      "title": {
+        "de": "Futureworld - Das Land von Übermorgen",
+        "en": "Futureworld"
+      },
+      "overview": {
+        "de": "Nach dem Aufstand der Roboter ist Delos - ein fantastisches und futuristisches Freizeitzentrum für Superreiche - neu aufgebaut worden. Zeitungsreporter Chuck Browning und die Fernsehjournalistin Tracy Ballard erhalten den Auftrag, darüber zu berichten.",
+        "en": "As Futureworld reopens after a deadly scandal, two reporters uncover a conspiracy involving robots, cloning, and corporate deception."
+      },
+      "releaseYear": 1976,
+      "genres": [
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 57
+    },
+    {
+      "showId": "119204",
+      "imdbId": "tt0097446",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5eb4f173-fe2b-aa21-d33d-9db9ed6a6000",
+      "title": {
+        "de": "Goldeneye - Der Mann, der James Bond war",
+        "en": "Goldeneye"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1989,
+      "genres": [],
+      "rating": 52
+    },
+    {
+      "showId": "1833",
+      "imdbId": "tt2262308",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60b82268-100d-2e79-9a3c-0ab1bd75a397",
+      "title": {
+        "de": "Halo 4 - Forward Unto Dawn",
+        "en": "Halo 4: Forward Unto Dawn"
+      },
+      "overview": {
+        "de": "An der Seite des legendären Master Chiefs: Der eigenwillige UNSC-Kadett Lasky muss sich im Krieg mit außerirdischen Invasoren seinen eigenen Ängsten stellen. - Sci-Fi-Spektakel aus dem Halo-Universum.",
+        "en": "UNSC Cadet Thomas Lasky must conquer his inner fears and join forces with super-soldier John-117 to take down a massive faction of the Covenant."
+      },
+      "releaseYear": 2012,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 67
     },
     {
       "showId": "55277",
@@ -19422,6 +19757,89 @@
       "rating": 69
     },
     {
+      "showId": "2095042",
+      "imdbId": "tt12564588",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4859b488-1aa4-4b5d-82c6-87d8d96d8c4b",
+      "title": {
+        "de": "India's Forgotten People",
+        "en": "India's Forgotten People"
+      },
+      "overview": {
+        "de": "Einst waren sie königliche Waffenschmiede. Heutzutage fertigen sie Werkzeuge aus Abfall. Deana Uppal erzählt die Geschichte des verarmten Nomadenstammes Gadia Lohar aus Indien.",
+        "en": "From respected forgers of armour and weaponry for Hindu kings in the 16th century to nomadic blacksmiths who barely survive, the history of India’s proud but forgotten Gadia Lohar community is told for the first time in Deana Uppal’s new 2020 documentary; INDIA'S FORGOTTEN PEOPLE. The film provides a voice for a community that went from being highly respected to one of the country’s most poverty-stricken, selling handmade items from metal scraps and living on the margins of Indian society.\nUK-born actress, former Miss India UK and filmmaker, Uppal witnessed the lifestyle of the nomadic communities whilst living in India and explores the Gadia Lohars, who rarely mix with others outside of their community. She immerses herself, listening and observing how they live; speaking to other Indians about their perceptions of these nomads, and interviewing government officials about how to help."
+      },
+      "releaseYear": 2020,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "21601",
+      "imdbId": "tt0367913",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.45a8cf52-6027-4c25-ad6d-daed0491fb53",
+      "title": {
+        "de": "Ju-on: The Grudge 2",
+        "en": "Ju-on: The Grudge 2"
+      },
+      "overview": {
+        "de": "Kayako ist zurück und furchteinflößender denn je - die geniale Fortsetzung zum J-Horror Klassiker JU-ON.",
+        "en": "When a woman was brutally murdered by her husband in her house, she placed a Ju-on, or 'curse grudge', on the home. Now anyone who enters the building is doomed to face a horrible death. At least, that's the urban legend that a television crew is investigating. But TV host Tomoka Miura (Chiharu Niiyama) and actress Kyoko Harase (Noriko Sakai) soon discover that the story isn't just a legend. They're being haunted by a terrifying child-like ghost, and everyone on the crew is turning up dead."
+      },
+      "releaseYear": 2003,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 63
+    },
+    {
+      "showId": "65128",
+      "imdbId": "tt3379814",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1f4fc225-1425-4474-a2c2-a71316e7f847",
+      "title": {
+        "de": "June",
+        "en": "June"
+      },
+      "overview": {
+        "de": "",
+        "en": "An ancient demon possesses the body of a nine-year-old girl and it’s up to her foster parents to fight for their daughter and the fate of mankind."
+      },
+      "releaseYear": 2015,
+      "genres": [
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 41
+    },
+    {
       "showId": "16693514",
       "imdbId": "tt21068440",
       "provider": "netflix",
@@ -19445,6 +19863,64 @@
         }
       ],
       "rating": 55
+    },
+    {
+      "showId": "45475",
+      "imdbId": "tt0295375",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.97c34789-6295-4504-a3af-4167748f3c46",
+      "title": {
+        "de": "Knallharte Jungs",
+        "en": "Ants in the Pants 2"
+      },
+      "overview": {
+        "de": "Für alle, die \"Harte Jungs\" nicht tiefschürfend genug fanden: Frontalangriff auf die niedersten Regionen männlicher Instinkte. Mit Axel Stein. - Teenager Flo (Tobias Schenke) kann sich nach wie vor mit seinem besten Stück unterhalten. Dieses will ihn erneut in die wildesten Sexabenteuer verstricken. So stellt sich der frivole Zauberstab munter zwischen Flo und seine neue Angebetete, die süße Hockeyspielerin Maja (Diana Amft).",
+        "en": "Für alle, die \"Harte Jungs\" nicht tiefschürfend genug fanden: Frontalangriff auf die niedersten Regionen männlicher Instinkte. Mit Axel Stein. - Teenager Flo (Tobias Schenke) kann sich nach wie vor mit seinem besten Stück unterhalten. Dieses will ihn erneut in die wildesten Sexabenteuer verstricken. So stellt sich der frivole Zauberstab munter zwischen Flo und seine neue Angebetete, die süße Hockeyspielerin Maja (Diana Amft)."
+      },
+      "releaseYear": 2002,
+      "genres": [
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 46
+    },
+    {
+      "showId": "62492",
+      "imdbId": "tt0095483",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9151bd1c-9ebe-4dd6-81f1-6d3c717f3d78",
+      "title": {
+        "de": "Lady Terminator",
+        "en": "Lady Terminator"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1988,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": 54
     },
     {
       "showId": "87370",
@@ -19530,6 +20006,35 @@
       "rating": 53
     },
     {
+      "showId": "57905",
+      "imdbId": "tt2423132",
+      "provider": "rtl",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/liebe-uberwindet-alles-akaash-vani-p_278462",
+      "title": {
+        "de": "Liebe überwindet alles",
+        "en": "Akaash Vani"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2013,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 50
+    },
+    {
       "showId": "19384",
       "imdbId": "tt0057251",
       "provider": "prime",
@@ -19559,6 +20064,35 @@
       "rating": 65
     },
     {
+      "showId": "25914330",
+      "imdbId": "tt27045815",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.446c6ecb-33d7-4956-a47c-8d691bf7586f",
+      "title": {
+        "de": "Lisbeth, mein Lisbeth",
+        "en": "Lisbeth, mein Lisbeth"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": null
+    },
+    {
       "showId": "75658",
       "imdbId": "tt0137079",
       "provider": "prime",
@@ -19582,6 +20116,64 @@
         }
       ],
       "rating": 56
+    },
+    {
+      "showId": "2568",
+      "imdbId": "tt1033643",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d0a9f71a-649c-2d29-1877-d3d9f783a27a",
+      "title": {
+        "de": "Love Vegas",
+        "en": "What Happens in Vegas"
+      },
+      "overview": {
+        "de": "Eine durchzechte Nacht in Vegas endet in einer Hochzeit, an die sie sich kaum erinnern. Danach trennen sie sich, bis ein großer Preis sie wieder zusammenführt.",
+        "en": "A wild night in Vegas leads to an ill-fated marriage for New York singles Cameron Diaz and Ashton Kutcher in this riotous romantic comedy."
+      },
+      "releaseYear": 2008,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 61
+    },
+    {
+      "showId": "70239",
+      "imdbId": "tt5707304",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7128de5f-aeb8-4416-84f0-353cf4818463",
+      "title": {
+        "de": "Madre",
+        "en": "Mother"
+      },
+      "overview": {
+        "de": "",
+        "en": "A pregnant mother begins to suspect the caregiver she hired to care for her autistic son is using voodoo to turn him into something sinister."
+      },
+      "releaseYear": 2016,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 58
     },
     {
       "showId": "27777473",
@@ -19637,6 +20229,135 @@
         {
           "de": "Animation",
           "en": "Animation"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "207279",
+      "imdbId": "tt7016060",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.14423d09-17b4-44f0-912d-56bbbd09f348",
+      "title": {
+        "de": "McBetter",
+        "en": "McBetter"
+      },
+      "overview": {
+        "de": "",
+        "en": "McBetter is a modern-day Shakesperean tragedy where the main character wants to take control of a fast-food restaurant chain instead of the Kingdom of Scotland. The struggle for power takes place inside the wealthy businessman's mansion but, outside, a wild and destructive presence threatens the integrity of all humans."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "23192534",
+      "imdbId": "tt37457644",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0d84e336-32a2-431a-8132-8db0a3df71cd",
+      "title": {
+        "de": "Monster Tapes",
+        "en": "Monster Tapes"
+      },
+      "overview": {
+        "de": "",
+        "en": "After a blogger's monster video goes viral, he mysteriously disappears in the wilderness. Two girls set out to debunk the monster as not real, and that the disappearance was staged. They find more than a mystery and tapes. They find armed soldiers covering up a monstrous experiment gone wrong."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 26
+    },
+    {
+      "showId": "8868027",
+      "imdbId": "tt31778551",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dc192bd2-e85a-47d7-912a-45f3b80b8479",
+      "title": {
+        "de": "Mother May I",
+        "en": "Mother May I"
+      },
+      "overview": {
+        "de": "",
+        "en": "A man is torn between the two women in his life when his overprotective mother tries to convince him that the woman he's fallen for is not the one."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "20224437",
+      "imdbId": "tt28656570",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e6423fbf-e0fc-4536-9aa0-ce56cb2de4ad",
+      "title": {
+        "de": "Mundane",
+        "en": "Mundane"
+      },
+      "overview": {
+        "de": "",
+        "en": "Mundane, a cyborg posing as human, must reveal her true identity when her creator returns with new plans that upend her secret."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": 44
+    },
+    {
+      "showId": "269252",
+      "imdbId": "tt0199866",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53924fa0-98a0-4887-a373-87689e8a7578",
+      "title": {
+        "de": "Ninja - The Battalion",
+        "en": "Ninja: The Battalion"
+      },
+      "overview": {
+        "de": "",
+        "en": "A group of scientists finds themselves kidnapped by unscrupulous gangsters who force the scientists to develop a bacteriological warfare program."
+      },
+      "releaseYear": 1987,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
         }
       ],
       "rating": null
@@ -19803,6 +20524,134 @@
       "rating": 74
     },
     {
+      "showId": "108463",
+      "imdbId": "tt14604564",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7745feaf-4c03-45ef-b3e7-0b35c4c1dc39",
+      "title": {
+        "de": "Robot Apocalypse",
+        "en": "Robot Apocalypse"
+      },
+      "overview": {
+        "de": "",
+        "en": "A hacker attempts to stop an AI program that has turned sentient and has marked her as a terrorist who must be exterminated."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": 34
+    },
+    {
+      "showId": "20990",
+      "imdbId": "tt0074991",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7af8cb41-0dbc-4299-bd4a-50e0ad39537c",
+      "title": {
+        "de": "Schwarzer Engel",
+        "en": "Obsession"
+      },
+      "overview": {
+        "de": "",
+        "en": "Doppelgängers and double-crosses abound in director Brian De Palma and screenwriter Paul Schrader’s dazzling tribute to Alfred Hitchcock’s Vertigo. Featuring a magnificent score from Bernard Herrmann, Obsession is a deliriously melodramatic high-tension thriller from the master of the macabre."
+      },
+      "releaseYear": 1976,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 65
+    },
+    {
+      "showId": "432",
+      "imdbId": "tt0988045",
+      "provider": "rtl",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/sherlock-holmes-p_286500",
+      "title": {
+        "de": "Sherlock Holmes",
+        "en": "Sherlock Holmes"
+      },
+      "overview": {
+        "de": "Robert Downey Jr. und Jude Law jagen als Holmes und Watson mit Logik, Witz und Muckis einen Ritualmörder. Actionreiches Update der Krimilegende von Kultregisseur Guy Ritchie.",
+        "en": "The hangman did his job, Dr. Watson declared the condemned man dead…yet Lord Blackwood has emerged from the tomb to assert his deadly will over 1890 London. Is he in league with the forces of hell itself? Is the whole Empire in peril? It’s a mystery macabre – and only Sherlock Holmes can master it."
+      },
+      "releaseYear": 2009,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 74
+    },
+    {
+      "showId": "720",
+      "imdbId": "tt1515091",
+      "provider": "rtl",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/sherlock-holmes-spiel-im-schatten-p_286501",
+      "title": {
+        "de": "Sherlock Holmes - Spiel im Schatten",
+        "en": "Sherlock Holmes: A Game of Shadows"
+      },
+      "overview": {
+        "de": "Sherlock Holmes und sein Partner Dr. Watson tun sich zusammen, um ihren größten Gegner, Professor Moriarty, zu überlisten und zu besiegen.",
+        "en": "This time, it may not be so elementary as Holmes and Watson match wits against devious archnemesis Professor Moriarty in this action-packed sequel. When a series of bombings bring Europe to the brink of war, the world's greatest detective smells the hand of Moriarty at work. Can Holmes and his soon-to-be-married partner stop the criminal mastermind before it's too late?"
+      },
+      "releaseYear": 2011,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 73
+    },
+    {
       "showId": "31323",
       "imdbId": "tt0050974",
       "provider": "prime",
@@ -19836,6 +20685,35 @@
       "rating": 67
     },
     {
+      "showId": "31437",
+      "imdbId": "tt0102690",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.63da7d9c-b74f-4eb4-82b8-482bcbd22f7e",
+      "title": {
+        "de": "Skinner ...lebend gehäutet",
+        "en": "Popcorn"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1991,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 58
+    },
+    {
       "showId": "9691064",
       "imdbId": "tt32213730",
       "provider": "prime",
@@ -19859,6 +20737,64 @@
         }
       ],
       "rating": 49
+    },
+    {
+      "showId": "73698",
+      "imdbId": "tt2707810",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56b7c841-d1e3-9965-6389-f23310b86300",
+      "title": {
+        "de": "Submission",
+        "en": "Submission"
+      },
+      "overview": {
+        "de": "Für seinen zweiten Spielfilm hat Regisseur Richard Levine den Roman Blue Angel von Francine Prose adaptiert. Das Resultat feierte seine Premiere auf dem Los Angeles Film Festival. Die brisante Thematik des Films dreht sich um den Schriftsteller Ted Swenson (Stanley Tucci), der schon seit Längerem mit einer Schreibblockade kämpft, dementsprechend kein Buch mehr veröffentlicht hat und als Collegelehrer für kreatives Schreiben sein Geld verdient – ein Zustand, mit dem er ganz und gar nicht zufrieden ist. Und auch seine Ehe mit Sherry (Kyra Sedgwick) kann nicht gerade als erfüllt bezeichnet werden. Doch als die Studentin Angela Argo (Addison Timlin) Teil seines Kurs wird, bringt sie nicht nur mit ihrem schreiberischen Talent Swensons Welt aus dem Lot.",
+        "en": "A well-respected professor who is a celebrated novelist and loving husband loses himself when he becomes obsessed with an ambitious and talented student."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 57
+    },
+    {
+      "showId": "14163102",
+      "imdbId": "tt29062189",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fadd20a6-c970-4a6d-824f-2c974a30b6c5",
+      "title": {
+        "de": "Taboo",
+        "en": "Taboo"
+      },
+      "overview": {
+        "de": "Derjenige, der heilig und außer Gefahr ist, wer vernachlässigt und im Stich lässt, wird gehasst und der öffentlichen Demütigung ausgesetzt sein. Es könnte sich um einen Ausdruck oder eine Tat handeln, die aufgrund eines religiösen Glaubens oder einer Brauchtumstradition als heilig gilt. Im Film „Tabu\" erfahren Sie, ob ein Tabu immer bestehen würde oder ob es gebrochen werden könnte?",
+        "en": "The one who is holy and out of harm's way, whoever neglects and abandons will be hated and subject to public humiliation. It could be an expression or a deed that is considered sacred because of religious belief or customary tradition In the movie Taboo you will find out if a taboo would always be there, or it could be broken?"
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 50
     },
     {
       "showId": "7526098",
@@ -19917,6 +20853,118 @@
         }
       ],
       "rating": 74
+    },
+    {
+      "showId": "25878619",
+      "imdbId": "tt15513360",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5e33a1cc-7fc6-4965-9ad2-f1a97f3382ce",
+      "title": {
+        "de": "Tedor Anomaly",
+        "en": "Tedor Anomaly"
+      },
+      "overview": {
+        "de": "",
+        "en": "A low budget independent sci-fi film influenced by the original Alien film from 1979. The crew of an intergalactic transporter, leading to the distant exoplanet Tedor, beyond Andromeda, carrying a mysterious cargo for a research station on an orbiting asteroid, discovers huge and ancient structure of unknown origins. They proceed to investigate and the horror they find is unbearable."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "5048071",
+      "imdbId": "tt23554012",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.48cf6e5b-6313-4e99-b301-c8341ad3937e",
+      "title": {
+        "de": "The Chapel",
+        "en": "The Chapel"
+      },
+      "overview": {
+        "de": "Um ihrer verstorbenen Mutter näher zu sein, möchte die junge Emma herausfinden, wie sie mit dem Geist eines kleinen Mädchens sprechen kann, das Jahrhunderte in einer Kapelle eingesperrt war. Sie versucht, Carol – ein zweifelhaftes Medium - zu überzeugen, ihr dabei zu helfen. Carol ahnt jedoch nicht, dass Emma tatsächlich die nötige Gabe zur Kontaktaufnahme besitzt und ihr Leben in Gefahr bringt.",
+        "en": "Um ihrer verstorbenen Mutter näher zu sein, möchte die junge Emma herausfinden, wie sie mit dem Geist eines kleinen Mädchens sprechen kann, das Jahrhunderte in einer Kapelle eingesperrt war. Sie versucht, Carol – ein zweifelhaftes Medium - zu überzeugen, ihr dabei zu helfen. Carol ahnt jedoch nicht, dass Emma tatsächlich die nötige Gabe zur Kontaktaufnahme besitzt und ihr Leben in Gefahr bringt."
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "44912",
+      "imdbId": "tt3067274",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.245483c9-083b-481c-9f39-36adcfdd19d1",
+      "title": {
+        "de": "The Editor",
+        "en": "The Editor"
+      },
+      "overview": {
+        "de": "Rey Ciso war einst der größte Film-Cutter den die Welt je gesehen hat. Seitdem er aber bei einem furchtbaren Unfall vier Holzfinger Prothesen an der rechten Hand tragen muss, bleibt ihm nichts anderes übrig als Schund und Trashfilme zu schneiden. Als die Hauptdarsteller des Films, den er gerade schneidet, im Studio ermordet aufgefunden werden, wird Rey zum Hauptverdächtigen gemacht. Die Leichen stapeln sich in diesem absurden Giallo-Thriller, als Ray versucht seine Unschuld zu beweisen und die finstere Wahrheit, die hinter den Szenen liegt, ans Licht zu zerren.",
+        "en": "A film editor gets embroiled in a string of murders."
+      },
+      "releaseYear": 2014,
+      "genres": [
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": 59
+    },
+    {
+      "showId": "173751",
+      "imdbId": "tt6425202",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00baf382-3244-fa94-1e3c-02841344e88f",
+      "title": {
+        "de": "The End of All Things",
+        "en": "The End of All Things"
+      },
+      "overview": {
+        "de": "Nach dem Ende der Zivilisation arbeiten drei Überlebende zusammen, um in einem postapokalyptischen Ödland am Leben zu bleiben. Als einer von ihnen ein Relikt aus der alten Welt findet, sind die anderen gezwungen, sich für eine Seite zwischen blinder Hoffnung und Überleben zu entscheiden - eine Wahl, die in diesem langsam voranschreitenden Drama verheerende Folgen für sie alle haben wird.",
+        "en": "Three survivors work together to stay alive in a post-apocalyptic world, until one discovers a mysterious relic that will change their lives forever."
+      },
+      "releaseYear": 2019,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 41
     },
     {
       "showId": "24600752",
@@ -20039,6 +21087,35 @@
       "rating": null
     },
     {
+      "showId": "51087",
+      "imdbId": "tt5758802",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6e9d11b-2206-40c2-bd54-99113b5efe56",
+      "title": {
+        "de": "The Wedding Guest - Die Hochzeit meiner Ex",
+        "en": "Literally, Right Before Aaron"
+      },
+      "overview": {
+        "de": "Adam (Justin Long) hat sich vor langer Zeit von seiner großen Collegeliebe Allison (Cobie Smulders) getrennt - und hängt dieser immer noch hoffnungslos nach. Seine Welt gerät vollends aus den Fugen, als er eine Einladung von Allison erhält - ausgerechnet zu ihrer Hochzeit mit Sportskanone Aaron (Ryan Hansen)...",
+        "en": "Adam (Justin Long) is definitely still in love with his ex (Cobie Smulders). So when he shows up at her wedding to prove that he's moved on, a series of funny and awkward encounters only confirms he's more in love with her than ever."
+      },
+      "releaseYear": 2017,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 46
+    },
+    {
       "showId": "27798775",
       "imdbId": "tt0078700",
       "provider": "prime",
@@ -20066,6 +21143,59 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "27074256",
+      "imdbId": "tt41007422",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c9849535-a690-4b63-a08f-38aae247041a",
+      "title": {
+        "de": "Thomas & seine Freunde: Wirklich Nützliche Loks",
+        "en": "Thomas & Friends: Really Helpful Engines"
+      },
+      "overview": {
+        "de": "Thomas, die kleine Lokomotive, möchte der Welt - oder zumindest allen auf Sodor - zeigen, dass er eine wirklich hilfreiche Lok sein kann! Er braucht nur die Gelegenheit, es mit einer großen Aufgabe zu beweisen! Gordon erklärt Thomas, dass eine hilfreiche Lok vor allem zuverlässig sein und ihre Aufgaben ganz allein erledigen können muss.",
+        "en": "Thomas the Tank Engine wants to show the world - or at least, everyone on Sodor - that he can be a Really Helpful Engine! All he needs is the chance to prove it with a big job! Gordon advises Thomas that to be helpful, he needs to be a reliable engine who can get jobs done all by himself!"
+      },
+      "releaseYear": 2026,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "44621",
+      "imdbId": "tt5076792",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a865420b-4a3b-42cb-90d9-2b273eac611e",
+      "title": {
+        "de": "Trash Fire",
+        "en": "Trash Fire"
+      },
+      "overview": {
+        "de": "",
+        "en": "Owen brings his pregnant girlfriend Isabel to meet his estranged grandmother, but the trip home uncovers his family’s dark and twisted past."
+      },
+      "releaseYear": 2016,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 57
     },
     {
       "showId": "13151",
@@ -20099,6 +21229,39 @@
         }
       ],
       "rating": 67
+    },
+    {
+      "showId": "119213",
+      "imdbId": "tt16611138",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20ef743d-5f33-49e1-b159-63d922dbe467",
+      "title": {
+        "de": "War Of The Worlds - Die Vernichtung",
+        "en": "War of the Worlds: Annihilation"
+      },
+      "overview": {
+        "de": "Wie aus dem Nichts und ohne, dass die umfangreiche Hightech-Überwachung der NASA etwas entdecken konnte, gerät die Erde in einen tödlichen Meteoritenschauer. Überall auf der Erde schlagen riesige Gesteinsbrocken ein und setzen giftige Gase frei, die die Menschheit zu vernichten drohen. Das US-Militär unter der Leitung von General Skuller (William Baldwin) sieht in den unerwarteten Meteoritenschauer den gezielten Angriff einer außerirdischen Macht. Nur die Cyber-Ops-Spezialistin Ashlaya Wellish (Arie Thompson) zweifelt an dieser Theorie. Als jedoch riesige Raumschiffe im Orbit auftauchen, scheint es bewiesen, dass die Erde vor einer Invasion steht. Doch die Raumschiffe, die nun nach und nach den Himmel verdunkeln, tragen ein unglaubliches Geheimnis in sich…",
+        "en": "In the wake of a punishing alien invasion, the only hope a mother and her son have for survival lies in the discovery of an unthinkable truth."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 30
     },
     {
       "showId": "21223",
@@ -20155,6 +21318,31 @@
       "rating": null
     },
     {
+      "showId": "70231",
+      "imdbId": "tt0098659",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bac2f2e1-a6cc-4a9a-85e9-f1a2b7f97e2e",
+      "title": {
+        "de": "Winter People - Wie ein Blatt im Wind",
+        "en": "Winter People"
+      },
+      "overview": {
+        "de": "",
+        "en": "A Depression-era clockmaker befriends a woman in the North Carolina hills and becomes involved in a family feud."
+      },
+      "releaseYear": 1989,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 57
+    },
+    {
       "showId": "27839916",
       "imdbId": "tt37646582",
       "provider": "prime",
@@ -20178,6 +21366,35 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "44509",
+      "imdbId": "tt0078227",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-06",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02b491e1-4512-5383-2863-77d0220e586f",
+      "title": {
+        "de": "Zwei ausgebuffte Profis",
+        "en": "Semi-Tough"
+      },
+      "overview": {
+        "de": "Komödie mit Burt Reynolds, Kris Kristofferson und Jill Clayburgh: Die Football-Profis Billy und Shake sind beste Freunde - bis Jane zwischen ihnen steht und ein turbulentes Liebesdreieck entsteht.",
+        "en": "When Barbara falls in love with Shake, their best friend Billy Clyde has a sudden, heartbreaking realization: she's the woman he's wanted all along."
+      },
+      "releaseYear": 1977,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 57
     },
     {
       "showId": "16996695",
@@ -20294,6 +21511,31 @@
         }
       ],
       "rating": 49
+    },
+    {
+      "showId": "20611728",
+      "imdbId": "tt34979801",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-07",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0edb380e-ced5-4b1d-b62c-f9a82a972c58",
+      "title": {
+        "de": "Titans of Defense",
+        "en": "Titans of Defense"
+      },
+      "overview": {
+        "de": "Das US-Kampfflugzeug Lockheed Martin F-35 Lightning II erreicht Überschallgeschwindigkeit und fliegt Haarnadelkurven. Die Fairchild-Republic A-10 ist ein robuster Unterschall-Jet.",
+        "en": "Machines of war, built to sense, adapt and strike: from stealth bombers to mine-breaching tanks and drones that act on their own. Titans of Defense reveals the most advanced land, air and sea tech shaping the future of warfare across the globe."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": null
     },
     {
       "showId": "24859073",

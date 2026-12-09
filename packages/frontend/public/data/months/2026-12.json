@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-08T16:29:42.234Z",
+  "generatedAt": "2026-12-09T18:46:24.270Z",
   "entries": [
     {
       "showId": "61588",
@@ -18436,7 +18436,7 @@
           "en": "Thriller"
         }
       ],
-      "rating": null
+      "rating": 53
     },
     {
       "showId": "58000",
@@ -20389,7 +20389,7 @@
           "en": "Romance"
         }
       ],
-      "rating": null
+      "rating": 41
     },
     {
       "showId": "6758",
@@ -21315,7 +21315,7 @@
           "en": "Crime"
         }
       ],
-      "rating": null
+      "rating": 55
     },
     {
       "showId": "70231",
@@ -21652,6 +21652,31 @@
         }
       ],
       "rating": 60
+    },
+    {
+      "showId": "346243",
+      "imdbId": "tt0273418",
+      "provider": "rtl",
+      "showType": "movie",
+      "addedAt": "2026-12-08",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/alptraum-einer-ehe-p_289143",
+      "title": {
+        "de": "Albtraum einer Ehe",
+        "en": "Albtraum einer Ehe"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2001,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 46
     },
     {
       "showId": "5734",
@@ -22857,15 +22882,15 @@
       "provider": "netflix",
       "showType": "movie",
       "addedAt": "2026-12-08",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.netflix.com/title/82718852",
       "title": {
         "de": "The Baddest Speechwriter of All",
         "en": "The Baddest Speechwriter of All"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "Clarence B. Jones, Anwalt und Redenschreiber von Martin Luther King Jr., spricht über seine Opfer für den Aktivismus und überraschende Wahrheiten der Geschichte.",
+        "en": "Clarence B. Jones, Martin Luther King Jr.'s lawyer and speechwriter, reflects on his sacrifices for activism and the surprising truths of making history."
       },
       "releaseYear": 2026,
       "genres": [
@@ -22879,6 +22904,31 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "6655",
+      "imdbId": "tt14022350",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-12-08",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/the-serpent-queen-p_7499",
+      "title": {
+        "de": "The Serpent Queen",
+        "en": "The Serpent Queen"
+      },
+      "overview": {
+        "de": "“The Serpent Queen” erzählt die Geschichte von Katharina von Medici, die aller Widrigkeiten zum Trotz eine der mächtigsten und am längsten regierenden Herrscherinnen der französischen Geschichte wurde. Katharinas Geschichte spielt sich in Rückblenden ab, während sie ihrem neuen Dienstmädchen Rahima gegenüber ihre Taten rechtfertigt und ihr erklärt, welche Lektionen sie dabei gelernt hat.",
+        "en": "Catherine de' Medici marries into the French court as an orphaned teenager and is expected to bring in a fortune in dowry and produce heirs only to discover that her husband is in love with an older woman and that she cannot conceive children."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 68
     },
     {
       "showId": "10736423",
@@ -22904,6 +22954,39 @@
         }
       ],
       "rating": 50
+    },
+    {
+      "showId": "4147",
+      "imdbId": "tt8417308",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-12-08",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/the-spanish-princess-p_2378",
+      "title": {
+        "de": "The Spanish Princess",
+        "en": "The Spanish Princess"
+      },
+      "overview": {
+        "de": "Eine lebendige und fesselnde Zurückeroberung von Katharina von Aragons Geschichte, die historisch von ihrer berüchtigten Ehe mit König Heinrich VIII. überschattet wurde.",
+        "en": "The Spanish Princess series returns, continuing the story of Queen Catherine and Henry VIII. Presiding over the most glamorous court in Europe and beloved by their people."
+      },
+      "releaseYear": 2019,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Geschichte",
+          "en": "History"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 68
     },
     {
       "showId": "68624",
@@ -22933,6 +23016,72 @@
         }
       ],
       "rating": 56
+    },
+    {
+      "showId": "3093",
+      "imdbId": "tt5705956",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-12-08",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/the-white-princess-p_2432",
+      "title": {
+        "de": "The White Princess",
+        "en": "The White Princess"
+      },
+      "overview": {
+        "de": "Elizabeth von York muss sich zwischen ihrem Ehemann Heinrich VII. und ihrem möglicherweise lebenden Bruder entscheiden, um den englischen Thron zu sichern.",
+        "en": "Elizabeth of York is forced into marrying King Henry VII, which sets a chain of events into motion."
+      },
+      "releaseYear": 2017,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Geschichte",
+          "en": "History"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 69
+    },
+    {
+      "showId": "1603",
+      "imdbId": "tt2372220",
+      "provider": "rtl",
+      "showType": "series",
+      "addedAt": "2026-12-08",
+      "upcoming": false,
+      "link": "https://plus.rtl.de/the-white-queen-p_2516",
+      "title": {
+        "de": "The White Queen",
+        "en": "The White Queen"
+      },
+      "overview": {
+        "de": "England 1464. Die Häuser Lancaster und York, zwei Linien derselben Familie, haben das Land gespalten. Seit neun Jahren herrscht Krieg darüber, wer als rechtmäßiger König Englands gilt. Eine aufregende Geschichte um Liebe, Hass, Macht und Intrigen entspinnt sich, in deren Zentrum drei starke Frauen stehen: Elizabeth Woodville, Margaret Beaufort und Anne Neshville.",
+        "en": "THE WHITE QUEEN is a riveting tale of three different, yet equally relentless women who will scheme, manipulate and seduce their way onto the English throne."
+      },
+      "releaseYear": 2013,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Geschichte",
+          "en": "History"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 71
     },
     {
       "showId": "15106",
@@ -23121,20 +23270,124 @@
       "rating": 58
     },
     {
+      "showId": "19978644",
+      "imdbId": "tt12930666",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.72b87a2a-73f1-8b96-d2f4-a385bc7033db",
+      "title": {
+        "de": "Angels",
+        "en": "Angels"
+      },
+      "overview": {
+        "de": "",
+        "en": "Three super extraordinary girls and a female ghost team up to battle against the evil spirits that threaten to harm innocent people. Will the ANGELS be able to save the day and escape from the cruel fate?"
+      },
+      "releaseYear": 2017,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "275646",
+      "imdbId": "tt1396235",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6aa6a2c-16ee-bba3-4b22-21dbf8102ded",
+      "title": {
+        "de": "Catalina: A New Kind of Superhero",
+        "en": "Catalina: A New Kind of Superhero"
+      },
+      "overview": {
+        "de": "",
+        "en": "Ben Gerick is a rising star for a major corporate law firm. By day he dresses in a smart business suit, but at home he takes on a new persona...that of Catalina - A super hero transvestite."
+      },
+      "releaseYear": 2009,
+      "genres": [
+        {
+          "de": "Science-Fiction",
+          "en": "Science Fiction"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "125417",
+      "imdbId": "tt18311186",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.159b31f1-9677-448b-b5a4-7e9a97a6ee9c",
+      "title": {
+        "de": "Cypress Hill: Insane in the Brain",
+        "en": "Cypress Hill: Insane in the Brain"
+      },
+      "overview": {
+        "de": "Cypress Hill: Insane in the Brain ist eine rauchgeschwängerte Reise durch das Leben und die Karriere der bahnbrechenden, genreübergreifenden Hip-Hop-Gruppe Cypress Hill. Ihr einzigartiger Sound basiert auf einer Bewegung, die in wahrer Authentizität verwurzelt ist: vom Anbau der Blume über das Rauchen bis hin zum Rappen. Ihr Sound hat sich für immer in die musikalische Landschaft des Hip Hop eingebrannt. Nach 30 Jahren sind sie immer noch so aktuell wie eh und je. Als Pioniere jenseits des Krauts haben sie Latino-Rapper zu einer Zeit legitimiert, als Hip Hop noch nicht in jedem Haus auf der ganzen Welt zu hören war. Estevan Oriol, Fotograf, ehemaliger Tourmanager, Freund, LA-Ikone und Regisseur des gefeierten Films LA ORIGINALS, erzählt aus seiner Sicht eine intime Erkundung der berühmten und doch unterschätzten Rap- und Cannabis-Ikonen. Mit einem umfangreichen Fundus an noch nie zuvor gesehenem Archivmaterial, das der Regisseur selbst aufgenommen hat, sowie seinen Porträts der vier Hauptmitglieder der Band, B Real, DJ Muggs, Sen Dog und Eric Bobo, erzählt Estevan die Geschichte einer Bruderschaft, die dem Test der Zeit standgehalten und ein wahrhaft originelles, einzigartiges und ewiges Vermächtnis geschaffen hat.",
+        "en": "The unique, smoke-filled story of the trailblazing hip-hop group. With archival footage to show how this musical brotherhood has withstood the test of time."
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        },
+        {
+          "de": "Musik",
+          "en": "Music"
+        }
+      ],
+      "rating": 55
+    },
+    {
+      "showId": "104826",
+      "imdbId": "tt2273641",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5eb738b5-a292-82a0-ba93-00330fa721f7",
+      "title": {
+        "de": "Das Weihnachtswunder",
+        "en": "Christmas Miracle"
+      },
+      "overview": {
+        "de": "Kurz vor dem Weihnachtsfest tobt ein schlimmer Schneesturm über das Land und als ein umgestürzter Baum eine Straße versperrt, müssen acht Leittragende Unterschlupf in einer alten Kirche suchen. Bald stellen sie fest, dass jeder gerade eine schwierige Situation in seinem Leben bewältigen muss. Wie zum Beispiel Joseph, der seinem Sohn Matt beibringen muss, dass er sich von Matts Mutter scheiden lassen will. Oder das frischverheiratete Paar Christy und Nick, die mit ihrem ersten Ehestreit zu kämpfen hat. Während der gemeinsamen Zeit, lernen die Acht voneinander, wie sie ihre Probleme bewältigen können und dass sie zusammen, sogar noch ein echtes Weihnachtswunder wahr werden lassen können…",
+        "en": "Due to a road closure, eight strangers, who take refuge in an abandoned church during a storm, help each other manage various personal dilemmas."
+      },
+      "releaseYear": 2012,
+      "genres": [
+        {
+          "de": "Familie",
+          "en": "Family"
+        }
+      ],
+      "rating": 55
+    },
+    {
       "showId": "27718799",
       "imdbId": "tt38681839",
       "provider": "netflix",
       "showType": "series",
       "addedAt": "2026-12-09",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.netflix.com/title/81756630",
       "title": {
-        "de": "Bunt",
+        "de": "Der Aufruhr",
         "en": "The Riot"
       },
       "overview": {
-        "de": "",
-        "en": ""
+        "de": "Ein abgebrühter Häftling und ein aufstrebender Politiker müssen im demokratischen Polen 1989 ein Blutvergießen in der Strafanstalt in Mroki verhindern, wo alte Sitten herrschen.",
+        "en": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
       },
       "releaseYear": 2026,
       "genres": [
@@ -23144,6 +23397,114 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "59685",
+      "imdbId": "tt0079700",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2aa9f795-3414-9fa2-2d70-7a671a09c379",
+      "title": {
+        "de": "Der Pass des Todes",
+        "en": "The Passage"
+      },
+      "overview": {
+        "de": "",
+        "en": "During World War II, a Basque peasant smuggles a French scientist and his family into Spain.  They are pursued by a brutal German SS officer."
+      },
+      "releaseYear": 1979,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Krieg",
+          "en": "War"
+        }
+      ],
+      "rating": 60
+    },
+    {
+      "showId": "76007",
+      "imdbId": "tt0042524",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92b73862-7d8e-46e6-53ed-b019f99596ce",
+      "title": {
+        "de": "Der Weihnachtswunsch",
+        "en": "The Great Rupert"
+      },
+      "overview": {
+        "de": "",
+        "en": "This holiday tale centers around a down-on-their-luck family, who discover an unconventional way to pay their rent, thanks to a clever squirrel."
+      },
+      "releaseYear": 1950,
+      "genres": [
+        {
+          "de": "Familie",
+          "en": "Family"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 56
+    },
+    {
+      "showId": "277123",
+      "imdbId": "tt0078905",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1c7b4d3e-71c0-41b2-946d-9db64683f719",
+      "title": {
+        "de": "Die Sekte von Marrakesch",
+        "en": "Marrakesh Cult"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1979,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "43486",
+      "imdbId": "tt8431078",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92bad851-8635-2a19-a4ef-a7cb6d22a77e",
+      "title": {
+        "de": "Dinner with Friends",
+        "en": "Friendsgiving"
+      },
+      "overview": {
+        "de": "Eine Komödie über eine geschiedene Schauspielerin (Malin Akerman), ihre seit kurzem als Single lebende beste Freundin (Kat Dennings) und den bunten Haufen von lieben Freunden und schrägen Bekannten, die wie eine dysfunktionale Familie zu einem Festtagsmahl zusammenkommen.",
+        "en": "A comedy about a divorced actress (Malin Akerman), her newly single best friend (Kat Dennings),and the motley crew of dear friends and strange acquaintances who come together as a dysfunctional family for a holiday meal."
+      },
+      "releaseYear": 2020,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 45
     },
     {
       "showId": "24142",
@@ -23208,6 +23569,68 @@
       "rating": null
     },
     {
+      "showId": "141671",
+      "imdbId": "tt0017198",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.19a2ee57-d48c-4713-aa44-b5386a4cde38",
+      "title": {
+        "de": "Nell Gwyn",
+        "en": "Nell Gwyn"
+      },
+      "overview": {
+        "de": "",
+        "en": "1934. King Charles sees actress Nell perform and they become close, as he favors her over the Duchess. Nell serves Charles devotedly though she and the Duchess clash. Despite the King's fondness, as an actress she's barred from the royal circle."
+      },
+      "releaseYear": 1926,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Geschichte",
+          "en": "History"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "40026",
+      "imdbId": "tt5688868",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.db2164b6-ccc8-40df-b82d-2d0c98756c08",
+      "title": {
+        "de": "Primal Rage",
+        "en": "Primal Rage"
+      },
+      "overview": {
+        "de": "In seinem Filmdebüt kann Regisseur Patrick Magee auf seine Erfahrungen als Effektspezialist in Hollywood-Blockbustern wie JURASSIC PARK III, SPIDERMAN und ALIEN VS. PREDATOR zurückgreifen - und das sieht man PRIMAL RAGE in jeder bluttriefenden Minute an. Aus klassischem Monster-Horror erschafft Magee mit einer Vielzahl von fantastisch handgemachten Schockeffekten ein Maximum an nervenzerfetzendem Splatter, und so gerät sein Survival-Trip schon bald zu einer magenumdrehenden Höllenfahrt in eine lebensfeindliche Welt, die keine Gnade kennt. Ein Jahr lang saß Max im Knast. Heute ist der Tag seiner Entlassung, und als seine Frau Ashley ihn abholt, gibt es auf der langen Rückfahrt durch die kalifornischen Wälder einiges aufzuarbeiten. Nur ein kleiner Moment der Unachtsamkeit - und schon fliegt ihnen auf einem einsamen Straßenabschnitt ein blutender nackter Mann in die Windschutzscheibe. Doch dies ist nur der Beginn eines grauenerregenden Albtraums: Als das Pärchen aus dem nahen Gebüsch heraus attackiert wird und ein Sturz in den reißenden Fluss zur lebensgefährlichen Rettungsaktion ausufert, finden sich die beiden mit einer Gruppe von Jägern mitten im tiefen Dunkel des Waldes wieder. Dort, wo die Bestie lauert, von der sich die Indianer schon seit Jahrhunderten blutrünstige Geschichten erzählen - eine Sagengestalt aus uralten Zeiten, die es auf die Eindringlinge abgesehen hat. Und sie wird sie sich holen. Einen nach dem anderen...",
+        "en": "A relaxing drive through the Pacific Northwest for a young couple becomes a hellish encounter with nature, hostile locals, and a terrifying Sasquatch."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 50
+    },
+    {
       "showId": "7936",
       "imdbId": "tt6546758",
       "provider": "netflix",
@@ -23231,6 +23654,126 @@
         }
       ],
       "rating": 63
+    },
+    {
+      "showId": "271168",
+      "imdbId": "tt15723662",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b67324c2-3f0d-4163-9d9d-92fff6fb71d6",
+      "title": {
+        "de": "Schwarz wie Schnee",
+        "en": "Noir comme neige"
+      },
+      "overview": {
+        "de": "Es ist Hochsaison im Skiresort Morzine-Avoriaz. Die französische Polizeibeamtin Constance Vivier und ihr Schweizer Kollege Andreas Meyer stehen vor einem Rätsel, als die gefrorene Leiche eines Teenagers auf einer Skipiste entdeckt wird. Die Theorie einer ausufernden Partynacht mit tödlichem Ausgang kann nicht lange standhalten - schon bald wird die nächste Leiche in der klirrenden Kälte entdeckt.",
+        "en": "Es ist Hochsaison im Skiresort Morzine-Avoriaz. Die französische Polizeibeamtin Constance Vivier und ihr Schweizer Kollege Andreas Meyer stehen vor einem Rätsel, als die gefrorene Leiche eines Teenagers auf einer Skipiste entdeckt wird. Die Theorie einer ausufernden Partynacht mit tödlichem Ausgang kann nicht lange standhalten - schon bald wird die nächste Leiche in der klirrenden Kälte entdeckt."
+      },
+      "releaseYear": 2021,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        }
+      ],
+      "rating": 52
+    },
+    {
+      "showId": "40413",
+      "imdbId": "tt6240094",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ab806d5-89c5-a8b5-6dbe-dc4d005f9e49",
+      "title": {
+        "de": "Shadowlands",
+        "en": "Shadowlands"
+      },
+      "overview": {
+        "de": "„Shadowlands“ erzählt spannend von drei ganz unterschiedlichen, sexy Variationen der Liebe – von einem Paar, das die Grenzen seiner Beziehung auslotet, einem waschechten Narzissten und einer großen Liebe in Gefahr...",
+        "en": "Three separate love stories make up this intimate film: a couple renegotiating their love, a narcissist struggling with it, and a mournful breakup."
+      },
+      "releaseYear": 2018,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 43
+    },
+    {
+      "showId": "8237828",
+      "imdbId": "tt26474663",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80e47898-c936-4178-afc3-e94ffaa1180a",
+      "title": {
+        "de": "Sphinx",
+        "en": "Sphinx"
+      },
+      "overview": {
+        "de": "",
+        "en": "Chilling Dutch psychological drama. An abducted teenager returns, terrifyingly changed."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 58
+    },
+    {
+      "showId": "98955",
+      "imdbId": "tt3369676",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-09",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.af55a200-b406-4e65-8b04-e5df65741be4",
+      "title": {
+        "de": "Volcano Zombies - Die Toten brennen nicht",
+        "en": "The Burning Dead"
+      },
+      "overview": {
+        "de": "In einem Vulkan hausen böse Geister. Dieser Vulkan steht kurz vor dem Ausbruch, weswegen Anwohner evakuiert werden. Der Sheriff stellt sicher, dass alle weg sind, und kümmert sich dann darum, eine Familie, die zurückgeblieben ist, in Sicherheit zu bringen. Doch als der Vulkan ausbricht, beginnt der Schrecken. Denn die Geister kommen frei, sie manifestieren sich als fleischfressende Zombies – und niemand ist vor ihnen sicher!",
+        "en": "As a volcano erupts, a native warrior warns of a curse, as zombies of long-dead settlers rise from the lava, putting the entire town on the run."
+      },
+      "releaseYear": 2015,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": 26
     },
     {
       "showId": "222768",

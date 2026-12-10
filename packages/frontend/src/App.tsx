@@ -17,6 +17,7 @@ import {
 
 type Theme = 'light' | 'dark';
 type TypeFilter = 'all' | 'movie' | 'series';
+type Scope = 'new' | 'all';
 type SortKey = 'date' | 'title' | 'rating';
 type SortDirection = 'asc' | 'desc';
 type ViewMode = 'list' | 'grid';
@@ -58,6 +59,18 @@ function monthRange(from: string, to: string): string[] {
   return months;
 }
 
+/**
+ * Ein Katalogzugang zählt als Neuheit, wenn der Titel im Jahr des Zugangs
+ * oder im Vorjahr erschienen ist. Den Großteil der Zugänge machen sonst ältere
+ * Filme aus, die per Lizenzwechsel (wieder) in den Katalog kommen – bei Prime
+ * Video oft mehrere hundert an einem Tag. Bezugspunkt ist das Zugangsjahr,
+ * nicht das aktuelle Jahr, damit ältere Archivmonate gleich gefiltert bleiben.
+ */
+function isNewRelease(entry: Entry): boolean {
+  if (entry.releaseYear === null) return false;
+  return entry.releaseYear >= Number(entry.addedAt.slice(0, 4)) - 1;
+}
+
 function readParams(): URLSearchParams {
   return new URLSearchParams(window.location.search);
 }
@@ -86,6 +99,7 @@ export function App() {
   const [indexError, setIndexError] = useState(false);
   const [month, setMonth] = useState<string>(() => params.get('m') ?? currentMonth());
   const [providers, setProviders] = useState<Provider[]>(() => parseProviders(params.get('p')));
+  const [scope, setScope] = useState<Scope>(() => (params.get('u') === 'all' ? 'all' : 'new'));
   const [typeFilter, setTypeFilter] = useState<TypeFilter>(() => {
     const value = params.get('t');
     return value === 'movie' || value === 'series' ? value : 'all';
@@ -197,13 +211,14 @@ export function App() {
     const next = new URLSearchParams();
     next.set('m', month);
     if (providers.length !== PROVIDERS.length) next.set('p', providers.join(','));
+    if (scope !== 'new') next.set('u', scope);
     if (typeFilter !== 'all') next.set('t', typeFilter);
     if (sortKey !== 'date') next.set('s', sortKey);
     if (direction !== DEFAULT_DIRECTION[sortKey]) next.set('d', direction);
     if (genres.length) next.set('g', genres.join(','));
     next.set('lang', language);
     window.history.replaceState(null, '', `${window.location.pathname}?${next}`);
-  }, [month, providers, typeFilter, sortKey, direction, genres, language]);
+  }, [month, providers, scope, typeFilter, sortKey, direction, genres, language]);
 
   const availableMonths = useMemo(() => {
     const latestSelectable = shiftMonth(currentMonth(), 1);
@@ -213,25 +228,32 @@ export function App() {
     return monthRange([start, month].sort()[0]!, end);
   }, [index, month]);
 
+  // Der Umfang wirkt vor allen anderen Filtern, damit auch die Zahlen an den
+  // Anbietern zur gewählten Ansicht passen.
+  const inScope = useMemo(
+    () => (scope === 'all' ? (entries ?? []) : (entries ?? []).filter(isNewRelease)),
+    [entries, scope],
+  );
+
   const counts = useMemo(() => {
     const result = Object.fromEntries(PROVIDERS.map((provider) => [provider, 0])) as Record<
       Provider,
       number
     >;
-    for (const entry of entries ?? []) result[entry.provider] += 1;
+    for (const entry of inScope) result[entry.provider] += 1;
     return result;
-  }, [entries]);
+  }, [inScope]);
 
   // Ohne Genrefilter – daraus entstehen die Genre-Optionen samt Trefferzahl,
   // damit die Zahlen zeigen, was eine Auswahl tatsächlich übrig ließe.
   const beforeGenreFilter = useMemo(
     () =>
-      (entries ?? []).filter(
+      inScope.filter(
         (entry) =>
           providers.includes(entry.provider) &&
           (typeFilter === 'all' || entry.showType === typeFilter),
       ),
-    [entries, providers, typeFilter],
+    [inScope, providers, typeFilter],
   );
 
   const genreOptions = useMemo<GenreOption[]>(() => {
@@ -344,6 +366,28 @@ export function App() {
               legend={labels.providers}
               onToggle={toggleProvider}
             />
+
+            <fieldset className="filter-group">
+              <legend>{labels.scope}</legend>
+              <div className="chip-row" title={labels.scopeHint}>
+                {(
+                  [
+                    ['new', labels.scopeNew],
+                    ['all', labels.scopeAll],
+                  ] as [Scope, string][]
+                ).map(([value, text]) => (
+                  <button
+                    key={value}
+                    type="button"
+                    className={`chip${scope === value ? ' is-active' : ''}`}
+                    aria-pressed={scope === value}
+                    onClick={() => setScope(value)}
+                  >
+                    {text}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
 
             <fieldset className="filter-group">
               <legend>{labels.type}</legend>

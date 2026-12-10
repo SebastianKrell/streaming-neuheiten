@@ -15,11 +15,16 @@ export const TEXT = {
       </>
     ),
     heroCopy:
-      'Alle Filme und Serien, die im gewählten Monat neu zu Netflix, Disney+, Prime Video, Apple TV und RTL+ dazugekommen sind – für Deutschland.',
+      'Filme und Serien, die im gewählten Monat neu zu Netflix, Disney+, Prime Video, Apple TV und RTL+ dazugekommen sind – für Deutschland.',
     previousMonth: 'Vorheriger Monat',
     nextMonth: 'Nächster Monat',
     selectMonth: 'Monat auswählen',
     providers: 'Anbieter',
+    scope: 'Umfang',
+    scopeNew: 'Nur Neuheiten',
+    scopeAll: 'Alle Zugänge',
+    scopeHint:
+      'Neuheiten: im Jahr des Zugangs oder im Vorjahr erschienen. Alle Zugänge: auch ältere Titel, die neu in den Katalog kamen.',
     type: 'Art',
     all: 'Alle',
     movies: 'Filme',
@@ -72,11 +77,16 @@ export const TEXT = {
       </>
     ),
     heroCopy:
-      'Every film and series added to Netflix, Disney+, Prime Video, Apple TV and RTL+ in the selected month – for Germany.',
+      'Films and series added to Netflix, Disney+, Prime Video, Apple TV and RTL+ in the selected month – for Germany.',
     previousMonth: 'Previous month',
     nextMonth: 'Next month',
     selectMonth: 'Select month',
     providers: 'Services',
+    scope: 'Scope',
+    scopeNew: 'New releases only',
+    scopeAll: 'All additions',
+    scopeHint:
+      'New releases: released in the year they were added or the year before. All additions: also older titles that newly joined the catalogue.',
     type: 'Type',
     all: 'All',
     movies: 'Movies',

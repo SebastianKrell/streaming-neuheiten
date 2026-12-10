@@ -41,8 +41,13 @@ const UPCOMING_WINDOW_DAYS = 14;
  * Sprache ein Request je 25 Treffer – zweisprachig täglich wiederholt kommt
  * das schnell auf mehrere hundert Requests im Monat allein für die Vorschau).
  * Alle paar Tage reicht für eine Vorschau völlig aus.
+ *
+ * Der Cron-Job läuft nur noch alle 3 Tage, deshalb holt jeder geplante Lauf
+ * die Vorschau mit. Bewusst unter 3 Tagen: GitHub startet geplante Läufe oft
+ * Stunden verspätet, mit genau 3 Tagen fiele sonst jeder zweite Abruf aus.
+ * Nur zusätzliche manuelle Läufe dazwischen überspringen die Vorschau.
  */
-const UPCOMING_INTERVAL_DAYS = 4;
+const UPCOMING_INTERVAL_DAYS = 2;
 
 /**
  * Nur echte Abo-Inhalte – Kauf, Leihe und Zusatzkanäle sind kein Katalog-Zugang.

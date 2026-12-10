@@ -4,7 +4,11 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 5 * * *' # täglich 05:00 UTC
+    # Alle 3 Tage um 05:00 UTC (Tag 1, 4, 7, … 31 des Monats). Täglich hat das
+    # Free-Kontingent von 1.000 Requests zum Monatsende aufgebraucht: jeder Lauf
+    # holt die Kulanztage (GRACE_DAYS) erneut, bei täglichen Läufen also jeden
+    # Tag mehrfach. Am Monatswechsel liegen einmal nur 1–2 Tage dazwischen.
+    - cron: '0 5 */3 * *'
   workflow_dispatch: {}
 
 permissions:

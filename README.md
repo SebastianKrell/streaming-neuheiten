@@ -10,7 +10,7 @@ packages/data-collector   Holt Katalogänderungen und schreibt Monats-JSONs
 packages/frontend         Vite + React, liest ausschließlich die fertigen JSONs
 ```
 
-Ein täglicher GitHub-Actions-Job ruft den Collector auf, committet die neuen Daten zurück
+Ein GitHub-Actions-Job ruft den Collector alle 3 Tage auf, committet die neuen Daten zurück
 und deployt das Frontend auf GitHub Pages.
 
 ## Datenquelle
@@ -33,7 +33,8 @@ Lauf. Fällt der Cron-Job länger als 31 Tage aus, entsteht eine Lücke.
 
 Der Key ist kostenlos und wird nur im Collector verwendet, nie im Browser. Konto auf
 <https://developers.movieofthenight.com/> anlegen (Free-Plan, 1.000 Requests/Monat, keine
-Zahlungsdaten). Der Collector verbraucht rund 500 Requests im Monat.
+Zahlungsdaten). Bei Läufen alle 3 Tage verbraucht der Collector rund 500–550 Requests im Monat;
+täglich hatte das Kontingent zum Monatsende nicht mehr gereicht.
 
 Lokal in eine `.env` im Wurzelverzeichnis (nicht eingecheckt):
 

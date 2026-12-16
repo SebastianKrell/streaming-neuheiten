@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T19:43:40.578Z",
-  "lastCollectedAt": "2026-12-13T19:43:40.578Z",
-  "lastUpcomingCollectedAt": "2026-12-13T19:43:40.578Z",
+  "generatedAt": "2026-12-16T15:48:03.325Z",
+  "lastCollectedAt": "2026-12-16T15:48:03.325Z",
+  "lastUpcomingCollectedAt": "2026-12-16T15:48:03.325Z",
   "months": [
     {
       "month": "2026-12",
-      "total": 1017,
+      "total": 1032,
       "byProvider": {
-        "netflix": 120,
-        "disney": 157,
-        "prime": 711,
+        "netflix": 121,
+        "disney": 159,
+        "prime": 723,
         "apple": 5,
         "rtl": 24
       }

@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-13T19:43:40.578Z",
+  "generatedAt": "2026-12-16T15:48:03.325Z",
   "entries": [
     {
       "showId": "61588",
@@ -25662,7 +25662,7 @@
           "en": "Documentary"
         }
       ],
-      "rating": null
+      "rating": 45
     },
     {
       "showId": "23391376",
@@ -25741,7 +25741,7 @@
           "en": "History"
         }
       ],
-      "rating": null
+      "rating": 62
     },
     {
       "showId": "29438",
@@ -27489,6 +27489,56 @@
       "rating": null
     },
     {
+      "showId": "27853358",
+      "imdbId": "tt0094615",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-13",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d1920e3b-1eed-4e70-ab03-e040149bed2a",
+      "title": {
+        "de": "Adelmo",
+        "en": "Adelmo"
+      },
+      "overview": {
+        "de": "Adelmo, Anfang dreißig, lebt noch immer bei seiner Mutter in einem kleinen Bergdorf und verbringt die meiste Zeit auf seinem Fahrrad. Die zufällige Begegnung mit Paola, einer jungen Witwe und der neuen Ärztin des Dorfes, wird sein Leben verändern.",
+        "en": "Adelmo, Anfang dreißig, lebt noch immer bei seiner Mutter in einem kleinen Bergdorf und verbringt die meiste Zeit auf seinem Fahrrad. Die zufällige Begegnung mit Paola, einer jungen Witwe und der neuen Ärztin des Dorfes, wird sein Leben verändern."
+      },
+      "releaseYear": 1988,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "1291117",
+      "imdbId": "tt20601908",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-13",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.926194c1-a1bc-46a3-89a9-972089d4a495",
+      "title": {
+        "de": "BDE",
+        "en": "BDE"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 40
+    },
+    {
       "showId": "27778297",
       "imdbId": "tt12015748",
       "provider": "prime",
@@ -27816,19 +27866,334 @@
       "rating": 67
     },
     {
+      "showId": "1130897",
+      "imdbId": "tt21376524",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b1fdb987-47d5-40c3-b844-dd9bed8848e4",
+      "title": {
+        "de": "Animal Control",
+        "en": "Animal Control"
+      },
+      "overview": {
+        "de": "Eine Gruppe örtlicher Veterinärbeamter kommt besser mit Tieren als mit anderen Menschen zurecht.",
+        "en": "A witty officer and his eccentric colleagues in Seattle's Animal Control unit tackle the world of unpredictable animals and less-than-helpful humans."
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 67
+    },
+    {
+      "showId": "13387644",
+      "imdbId": "tt32636471",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4860e7b4-c7cb-4cf4-9bae-59ba8a989a14",
+      "title": {
+        "de": "Casa De Novia",
+        "en": "Casa De Novia"
+      },
+      "overview": {
+        "de": "Yo-yo findet eine perfekte, erschwingliche Villa, um ihre Verkehrsprobleme zu lösen, aber sie hat eine eindringliche Wendung — den Geist von Efosa, einem Geschäftsmann, der mit dem Igbinovia-Imperium verbunden ist. Ihre ungewöhnliche Freundschaft führt in eine Welt voller Geheimnisse, Liebe, Rivalität und Mord.",
+        "en": "Yo-yo finds a perfect, affordable mansion to solve her traffic problems, but it comes with a haunting twist—the ghost of Efosa, a businessman tied to the Igbinovia empire.Their unusual friendship leads to a world of mystery, love, rivalry, and murder."
+      },
+      "releaseYear": 2024,
+      "genres": [
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "172949",
+      "imdbId": "tt0130604",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.366944c0-890a-4040-b4a5-758b48d3e51d",
+      "title": {
+        "de": "Dämon des Todes",
+        "en": "Mirror of Death"
+      },
+      "overview": {
+        "de": "",
+        "en": "After suffering at the hands of her boyfriend, Sara inadvertently conjures a deadly spirit that empowers her to take revenge on the men who abuse her."
+      },
+      "releaseYear": 1988,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 36
+    },
+    {
+      "showId": "129117",
+      "imdbId": "tt0112835",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0a723b41-3fed-44e0-b47c-474236f18ab0",
+      "title": {
+        "de": "Der Giftmörder",
+        "en": "Death in Small Doses"
+      },
+      "overview": {
+        "de": "",
+        "en": "Un padre de familia lucha por sostener su inocencia pese a las pruebas en su contra al determinarse que su esposa murio envenenada con arsénico."
+      },
+      "releaseYear": 1995,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 52
+    },
+    {
+      "showId": "147823",
+      "imdbId": "tt0101541",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.74f1e373-9eae-4f0e-8787-b326e45b1fa6",
+      "title": {
+        "de": "Kickbox Terminator",
+        "en": "Capital Punishment"
+      },
+      "overview": {
+        "de": "Der Kickbox-Fighter James Thayer erhält von seinem ehemaligen Lehrmeister Nakata den Auftrag, gegen einen berühmten Kickbox-Champion anzutreten. Nakata, der jetzt Boss einer Drogengang ist, hofft so seinen gefährlichen Belastungszeugen aus dem Weg zu räumen. Thayer gelingt es, den Champion in einem unerbittlichen Kampf zu besiegen. Viel zu spät erkennt er, daß Nakata ihn heimtückisch für seine Zwe",
+        "en": "An underground kickboxer is drawn into a web of deceit when a corrupt DEA agent recruits him to expose his former sensei's drug ring."
+      },
+      "releaseYear": 1991,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        }
+      ],
+      "rating": 35
+    },
+    {
+      "showId": "281564",
+      "imdbId": "tt0414938",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.938132cb-a660-45da-846d-1197eec663fb",
+      "title": {
+        "de": "Mit Schwert und Leidenschaft",
+        "en": "Blood and Dust"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1992,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "18892768",
+      "imdbId": "tt24637996",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.212e9cf7-b249-441b-b23b-ae040a285db7",
+      "title": {
+        "de": "Perseverance, ein Jahr auf dem Mars",
+        "en": "Perseverance, un año en Marte"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2022,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "14185098",
+      "imdbId": "tt22085282",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ce37332f-c808-47cd-8147-e48e14677b01",
+      "title": {
+        "de": "Septiembre",
+        "en": "Septiembre"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2023,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "350107",
+      "imdbId": "tt2229439",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bc9d6cbe-aa6f-4742-b500-9ba27e4b6b5a",
+      "title": {
+        "de": "The Beatles, The Long and Winding Road: The Life and Times",
+        "en": "The Beatles, The Long and Winding Road: The Life and Times"
+      },
+      "overview": {
+        "de": "",
+        "en": "They shook the world. They changed the course of history. The Beatles: A Long and Winding Road is the incredible story of the world's enduring love affair with four lads from Liverpool who became the soundtrack for a generation."
+      },
+      "releaseYear": 1994,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        },
+        {
+          "de": "Musik",
+          "en": "Music"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "140237",
+      "imdbId": "tt0110791",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2026-12-14",
+      "upcoming": false,
+      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f306e4e-14e9-4f3a-bf7c-fd5dc9a2588e",
+      "title": {
+        "de": "Unmoralisches Begehren",
+        "en": "A Passion to Kill"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 1994,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Mystery",
+          "en": "Mystery"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": 47
+    },
+    {
+      "showId": "7278",
+      "imdbId": "tt4126476",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2026-12-15",
+      "upcoming": false,
+      "link": "https://www.netflix.com/title/80244311",
+      "title": {
+        "de": "After Passion",
+        "en": "After"
+      },
+      "overview": {
+        "de": "Die brave Studienanfängerin Tessa Young glaubt zu wissen, was sie vom Leben will, bis sie dem komplizierten Rebellen Hardin Scott begegnet.",
+        "en": "Tessa, a dedicated student, dutiful daughter, and loyal girlfriend to her high-school sweetheart, as she enters her first semester in college armed with grand ambitions for her future. Her guarded world opens up when she meets the dark, mysterious Hardin Scott, a magnetic, brooding rebel who makes her question all she thought she knew about herself and what she wants from life."
+      },
+      "releaseYear": 2019,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Romanze",
+          "en": "Romance"
+        }
+      ],
+      "rating": 57
+    },
+    {
       "showId": "12276",
       "imdbId": "tt0096101",
       "provider": "netflix",
       "showType": "movie",
       "addedAt": "2026-12-15",
-      "upcoming": true,
+      "upcoming": false,
       "link": "https://www.netflix.com/title/60020895",
       "title": {
         "de": "Nummer 5 gibt nicht auf",
         "en": "Short Circuit 2"
       },
       "overview": {
-        "de": "Nummer 5 hat sich mittlerweile den Vornamen Johnny zugelegt und besucht seinen Freund und Konstrukteur Ben Jahrvi in der Großstadt, um ihm beim Aufbau eines Spielwaren-Großhandels zu helfen. Doch erst einmal entdeckt Johnny die Verlockungen des Stadtlebens und geht auf eine kleine Vergnügungstour.",
+        "de": "Der freundliche Roboter Johnny 5 trifft seinen Schöpfer, den New Yorker Spielzeugmacher Ben Jahrvi, wieder, dessen neuer Geschäftspartner sich als Bankräuber entpuppt.",
         "en": "Number Five, aka Johnny Five, that incredible, lovable robot from the samsh hit Short Circuit, is back and taking the big city by storm in this action packed comedy adventure. Upbeat Johnny's out for some \"urban Input\" but some street hoods, a greedy banker and a gang of crooks see his naivete as their high tech ticket to easy street."
       },
       "releaseYear": 1988,
@@ -28007,6 +28372,39 @@
       "rating": null
     },
     {
+      "showId": "27300742",
+      "imdbId": "tt48503221",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-16",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-d31d78db-8489-424f-99b1-cc3640ede23c",
+      "title": {
+        "de": "Gregs Tagebuch zu Weihnachten: Und tschüss",
+        "en": "Diary of a Wimpy Kid Christmas: The Getaway"
+      },
+      "overview": {
+        "de": "",
+        "en": "The Heffleys trade holiday stress for a relaxing island resort, but paradise has other plans."
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 55
+    },
+    {
       "showId": "2699925",
       "imdbId": "tt5761544",
       "provider": "netflix",
@@ -28034,6 +28432,39 @@
         }
       ],
       "rating": 62
+    },
+    {
+      "showId": "101793",
+      "imdbId": "tt0416908",
+      "provider": "disney",
+      "showType": "movie",
+      "addedAt": "2026-12-16",
+      "upcoming": false,
+      "link": "https://www.disneyplus.com/browse/entity-d673a574-2b5f-4565-abe5-32829bc7135d",
+      "title": {
+        "de": "Lauras Stern",
+        "en": "Laura's Star"
+      },
+      "overview": {
+        "de": "Als ein Stern vom Himmel fällt, pflegt Laura ihn liebevoll, weil ihm beim Sturz ein Zacken abgebrochen ist - eine fantastische Freundschaft beginnt.",
+        "en": "One night when Laura can't fall asleep she looks out of her window and watches a star crashing down on the sidewalk right in front of her house. Laura retrieves the little star and takes it to her room. But the next morning the star has disappeared. How Laura recovers the little star, what other adventures she experiences with it and how she learns to let go of certain things she has grown fond of - that is the subject of the insightful stories of Laura and her star."
+      },
+      "releaseYear": 2004,
+      "genres": [
+        {
+          "de": "Animation",
+          "en": "Animation"
+        },
+        {
+          "de": "Familie",
+          "en": "Family"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": 55
     },
     {
       "showId": "8616718",

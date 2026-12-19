@@ -1,0 +1,68 @@
+{
+  "month": "2027-01",
+  "generatedAt": "2026-12-19T10:27:32.159Z",
+  "entries": [
+    {
+      "showId": "20926897",
+      "imdbId": "tt1312221",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2027-01-01",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/82990624",
+      "title": {
+        "de": "Frankenstein",
+        "en": "Frankenstein"
+      },
+      "overview": {
+        "de": "Genial. Arrogant. Höllisch. Dr. Victor Frankenstein erwartet eine schreckliche Strafe für sein obsessives Bestreben, den Tod zu besiegen, indem er eine Kreatur zum Leben erweckt.",
+        "en": "Oscar winner Guillermo del Toro reimagines Mary Shelley's classic tale of a brilliant scientist and the creature his monstrous ambition brings to life."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        },
+        {
+          "de": "Horror",
+          "en": "Horror"
+        }
+      ],
+      "rating": 74
+    },
+    {
+      "showId": "27319504",
+      "imdbId": "tt30495117",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-01",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81699678",
+      "title": {
+        "de": "The Twin",
+        "en": "The Twin"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [
+        {
+          "de": "Krimi",
+          "en": "Crime"
+        },
+        {
+          "de": "Thriller",
+          "en": "Thriller"
+        }
+      ],
+      "rating": null
+    }
+  ]
+}

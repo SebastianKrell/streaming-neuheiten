@@ -29,7 +29,6 @@ export interface RawStreamingOption {
   service?: { id?: string };
   type?: string;
   audios?: { language?: string }[];
-  subtitles?: { locale?: { language?: string } }[];
 }
 
 export interface RawShow {

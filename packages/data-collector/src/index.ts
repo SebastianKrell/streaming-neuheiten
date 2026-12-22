@@ -62,18 +62,15 @@ const GERMAN_LANGUAGE_CODES = new Set(['deu', 'ger', 'de']);
 type GermanAvailability = 'german' | 'foreign' | 'unknown';
 
 /**
- * Prüft, ob ein Titel beim Anbieter mit deutschem Ton oder deutschen
- * Untertiteln läuft. Prime Video DE führt viele reine OV-Uploads, die
- * sonst die Liste dominieren. Fehlen Sprachangaben, bleibt der Titel drin.
+ * Prüft, ob ein Titel beim Anbieter mit deutschem Ton läuft. Prime Video DE
+ * führt viele OV-Uploads, meist nur mit deutschen Untertiteln, die sonst die
+ * Liste dominieren. Fehlen Tonangaben, bleibt der Titel drin.
  */
 function germanAvailability(show: RawShow | undefined, provider: string | undefined): GermanAvailability {
   const options = (show?.streamingOptions?.de ?? []).filter(
     (option) => option.service?.id === provider && RELEVANT_OPTION_TYPES.has(option.type ?? ''),
   );
-  const languages = options.flatMap((option) => [
-    ...(option.audios ?? []).map((audio) => audio.language),
-    ...(option.subtitles ?? []).map((subtitle) => subtitle.locale?.language),
-  ]);
+  const languages = options.flatMap((option) => (option.audios ?? []).map((audio) => audio.language));
   if (languages.length === 0) return 'unknown';
   return languages.some((language) => GERMAN_LANGUAGE_CODES.has(language?.toLowerCase() ?? ''))
     ? 'german'
@@ -208,7 +205,7 @@ async function collect(
 
   console.log(
     `[${changeType}] ${german.changes.length} Änderungen, davon ${entries.length} relevant ` +
-      `(${foreign} ohne deutschen Ton/Untertitel verworfen, ${unknown} ohne Sprachangaben behalten)`,
+      `(${foreign} ohne deutschen Ton verworfen, ${unknown} ohne Tonangaben behalten)`,
   );
 
   return {

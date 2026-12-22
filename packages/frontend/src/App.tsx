@@ -23,11 +23,11 @@ type SortDirection = 'asc' | 'desc';
 type ViewMode = 'list' | 'grid';
 
 /**
- * Was beim Wechsel des Sortierkriteriums erwartet wird: neueste Zugänge und
- * beste Bewertungen zuerst, Titel dagegen von A nach Z.
+ * Was beim Wechsel des Sortierkriteriums erwartet wird: Zugänge chronologisch
+ * vom Monatsanfang an, beste Bewertungen zuerst, Titel von A nach Z.
  */
 const DEFAULT_DIRECTION: Record<SortKey, SortDirection> = {
-  date: 'desc',
+  date: 'asc',
   title: 'asc',
   rating: 'desc',
 };

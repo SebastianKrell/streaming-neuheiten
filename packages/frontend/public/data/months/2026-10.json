@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "generatedAt": "2026-11-04T12:53:11.634Z",
+  "generatedAt": "2026-12-22T12:53:52.429Z",
   "entries": [
     {
       "showId": "18900",
@@ -163,39 +163,6 @@
         }
       ],
       "rating": 49
-    },
-    {
-      "showId": "27081",
-      "imdbId": "tt1515976",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-10-06",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0d789936-d14f-49c8-bd34-1298d0918697",
-      "title": {
-        "de": "11eyes",
-        "en": "11eyes"
-      },
-      "overview": {
-        "de": "",
-        "en": "Satsuki Kakeru lived an ordinary life, until one day - with childhood friend Minase Yuka - they are transported to a different world."
-      },
-      "releaseYear": 2009,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Animation",
-          "en": "Animation"
-        },
-        {
-          "de": "Familie",
-          "en": "Family"
-        }
-      ],
-      "rating": 52
     },
     {
       "showId": "486",
@@ -1141,31 +1108,6 @@
         }
       ],
       "rating": 84
-    },
-    {
-      "showId": "18837013",
-      "imdbId": "tt28606421",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-06",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.186c9fe7-f6e2-45f4-9153-edca8545013e",
-      "title": {
-        "de": "Aurora",
-        "en": "Aurora"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 36
     },
     {
       "showId": "31830",
@@ -15993,35 +15935,6 @@
       "rating": 58
     },
     {
-      "showId": "61858",
-      "imdbId": "tt8347960",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-07",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2066bffb-110b-46a7-8494-6d28391b2139",
-      "title": {
-        "de": "Breath",
-        "en": "Breath"
-      },
-      "overview": {
-        "de": "",
-        "en": "In Italy working alone on a volcano site, a geologist slips into an underground hole and injures her leg with no hope of anyone coming to rescue her."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 45
-    },
-    {
       "showId": "42257",
       "imdbId": "tt5538704",
       "provider": "prime",
@@ -18907,35 +18820,6 @@
         }
       ],
       "rating": 53
-    },
-    {
-      "showId": "87370",
-      "imdbId": "tt2719868",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-07",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.86669744-db3c-4a7c-a869-fcb806c33370",
-      "title": {
-        "de": "Last Summer",
-        "en": "Last Summer"
-      },
-      "overview": {
-        "de": "",
-        "en": "Set against the rural backdrop of small-town Arkansas, two high school sweethearts imagine their futures apart as one prepares to leave for college."
-      },
-      "releaseYear": 2013,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 55
     },
     {
       "showId": "14075",
@@ -26920,35 +26804,6 @@
       "rating": 38
     },
     {
-      "showId": "13209",
-      "imdbId": "tt11260832",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-11",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.687c9016-fdf7-4477-abac-215e2a6e0de6",
-      "title": {
-        "de": "Bell Bottom",
-        "en": "Bell Bottom"
-      },
-      "overview": {
-        "de": "",
-        "en": "By the early ‘80s India had already witnessed multiple airplane hijacks. In 1984, the country was made to face another such challenge. BellBottom, a RAW Agent played by Akshay Kumar, sees through the plan and thus begins India's first overseas covert operation. An operation, lead by a forgotten hero, that went on to create one of the most defining moments for India."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 61
-    },
-    {
       "showId": "201923",
       "imdbId": "tt14305738",
       "provider": "prime",
@@ -30689,39 +30544,6 @@
       "rating": 62
     },
     {
-      "showId": "167731",
-      "imdbId": "tt0070416",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-11",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ffcb9d68-933a-430e-87da-10fca1fe3738",
-      "title": {
-        "de": "Mr. Kingstreet's War",
-        "en": "Mr. Kingstreet's War"
-      },
-      "overview": {
-        "de": "",
-        "en": "1971. During WWII, married American couple in Africa run wildlife preserve between Italian and British territories. As Italy threatens invasion, the couple and their native assistant and brother prepare to defend their land."
-      },
-      "releaseYear": 1973,
-      "genres": [
-        {
-          "de": "Abenteuer",
-          "en": "Adventure"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 46
-    },
-    {
       "showId": "2437612",
       "imdbId": "tt14759574",
       "provider": "prime",
@@ -32127,39 +31949,6 @@
         }
       ],
       "rating": 65
-    },
-    {
-      "showId": "201495",
-      "imdbId": "tt0048659",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-11",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.81d34b56-a306-48a9-9dfa-c09ab6ccaa22",
-      "title": {
-        "de": "Stock Car",
-        "en": "Stock Car"
-      },
-      "overview": {
-        "de": "",
-        "en": "1955. A woman attempts to save her father's failing garage after he is killed during a stock car race, but one of the creditors is determined to take the garage."
-      },
-      "releaseYear": 1955,
-      "genres": [
-        {
-          "de": "Abenteuer",
-          "en": "Adventure"
-        },
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 54
     },
     {
       "showId": "16978476",
@@ -49906,31 +49695,6 @@
       "rating": 50
     },
     {
-      "showId": "24763134",
-      "imdbId": "tt37797599",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-19",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7460f492-8645-4436-897b-6f6182d480a6",
-      "title": {
-        "de": "Cinghia",
-        "en": "Cinghia"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "76727",
       "imdbId": "tt1090646",
       "provider": "prime",
@@ -50278,39 +50042,6 @@
         {
           "de": "Komödie",
           "en": "Comedy"
-        }
-      ],
-      "rating": 50
-    },
-    {
-      "showId": "248638",
-      "imdbId": "tt7791184",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-19",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cb55951c-138e-4789-b7b5-90c0de7c3352",
-      "title": {
-        "de": "Das Geheimnis der Medusa",
-        "en": "Troubled Waters"
-      },
-      "overview": {
-        "de": "",
-        "en": "When a diver vanishes after discovering a statuette of Medusa, it's up to police detectives to unravel the mystery of the potentially cursed artifact."
-      },
-      "releaseYear": 2019,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Mystery",
-          "en": "Mystery"
         }
       ],
       "rating": 50
@@ -56787,39 +56518,6 @@
       "rating": 48
     },
     {
-      "showId": "87070",
-      "imdbId": "tt11674072",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-19",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9da26e11-15cb-41ac-a6d7-d932cf25d46a",
-      "title": {
-        "de": "Turma da Mônica: Lições",
-        "en": "Monica and Friends: Lessons"
-      },
-      "overview": {
-        "de": "",
-        "en": "Monica, Jimmy Five, Maggy and Smudge decide to skip school, but they pretty quickly find out there’ll be some stiff consequences to face. In this new adventure, the gang learns the true meaning of friendship."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Abenteuer",
-          "en": "Adventure"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Familie",
-          "en": "Family"
-        }
-      ],
-      "rating": 59
-    },
-    {
       "showId": "8955306",
       "imdbId": "tt32242320",
       "provider": "prime",
@@ -56951,35 +56649,6 @@
         }
       ],
       "rating": 51
-    },
-    {
-      "showId": "132621",
-      "imdbId": "tt1816705",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-19",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5015da20-137d-4163-8dce-bfaadd8547aa",
-      "title": {
-        "de": "Vanished",
-        "en": "Vanished"
-      },
-      "overview": {
-        "de": "",
-        "en": "The traumatized and desperate parents of an abducted child are shocked to learn that the kidnapper wants revenge instead of a cash ransom."
-      },
-      "releaseYear": 2011,
-      "genres": [
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 47
     },
     {
       "showId": "58346",
@@ -60259,35 +59928,6 @@
       "rating": 46
     },
     {
-      "showId": "19893465",
-      "imdbId": "tt14650074",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-10-28",
-      "upcoming": true,
-      "link": "https://www.netflix.com/title/82643833",
-      "title": {
-        "de": "ढिंडोरा",
-        "en": "Dhindora"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 68
-    },
-    {
       "showId": "24862426",
       "imdbId": "tt39751377",
       "provider": "netflix",
@@ -61740,31 +61380,6 @@
       "rating": 68
     },
     {
-      "showId": "235249",
-      "imdbId": "tt5722280",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3eb86b02-4aa7-7203-51d3-10dec80a23be",
-      "title": {
-        "de": "About an Age",
-        "en": "About an Age"
-      },
-      "overview": {
-        "de": "",
-        "en": "It's Friday night and five friends on the cusp of adulthood gather at a house to celebrate the end of another school week. They drink. They flirt. They laugh. They shoot the breeze. But really, they're just desperate to begin their real lives."
-      },
-      "releaseYear": 2018,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 45
-    },
-    {
       "showId": "19205861",
       "imdbId": "tt1663708",
       "provider": "prime",
@@ -61908,35 +61523,6 @@
         }
       ],
       "rating": 54
-    },
-    {
-      "showId": "108818",
-      "imdbId": "tt0285682",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c81b32ed-5f74-4673-bc36-a895a8c9e721",
-      "title": {
-        "de": "Alchemy",
-        "en": "Alchemy"
-      },
-      "overview": {
-        "de": "",
-        "en": "A battle ensues between a computer program and a flesh-and-blood professor for the ultimate reward: winning over the love of a woman."
-      },
-      "releaseYear": 2005,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 51
     },
     {
       "showId": "211821",
@@ -70401,31 +69987,6 @@
       "rating": 36
     },
     {
-      "showId": "198168",
-      "imdbId": "tt0186248",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.97cd9572-04b3-41d5-a054-3bc6c33fa911",
-      "title": {
-        "de": "It's a Great Day",
-        "en": "It's a Great Day"
-      },
-      "overview": {
-        "de": "",
-        "en": "1955. Bob Grove, a builder, has problems with the local council over building supplies that he needs to complete a job on a housing estate. Under pressure to finish the job, his son obtains the materials through a local crook. When the council discovers this, they call in the police and the Grove family get together to clear themselves in time for the grand opening."
-      },
-      "releaseYear": 1955,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 51
-    },
-    {
       "showId": "4175",
       "imdbId": "tt0076752",
       "provider": "prime",
@@ -76526,31 +76087,6 @@
       "rating": 53
     },
     {
-      "showId": "13793258",
-      "imdbId": "tt15516608",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.93e0e9a4-de69-4416-b2b8-911112aacc83",
-      "title": {
-        "de": "The Miner's Son",
-        "en": "The Miner's Son"
-      },
-      "overview": {
-        "de": "",
-        "en": "A Rock band struggles for success whilst getting duped by a rogue producer amid the miners strike of 1984."
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 45
-    },
-    {
       "showId": "2093405",
       "imdbId": "tt14838460",
       "provider": "prime",
@@ -76831,39 +76367,6 @@
         }
       ],
       "rating": 63
-    },
-    {
-      "showId": "125809",
-      "imdbId": "tt0219347",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c2b5f3ab-ccfe-e112-3000-1cea3785617f",
-      "title": {
-        "de": "The Third Alibi",
-        "en": "The Third Alibi"
-      },
-      "overview": {
-        "de": "",
-        "en": "When a composer’s ailing wife won’t grant him a divorce after learning of his affair with her half-sister, he devises a plan to get rid of her."
-      },
-      "releaseYear": 1961,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 61
     },
     {
       "showId": "8953620",

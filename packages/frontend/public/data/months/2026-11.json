@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-12-04T05:50:21.231Z",
+  "generatedAt": "2026-12-22T12:53:52.429Z",
   "entries": [
     {
       "showId": "16967",
@@ -23654,31 +23654,6 @@
       "rating": 46
     },
     {
-      "showId": "195886",
-      "imdbId": "tt12152790",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-13",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.45452708-d091-4530-949e-01d11de47f01",
-      "title": {
-        "de": "静かな雨",
-        "en": "It Stopped Raining"
-      },
-      "overview": {
-        "de": "",
-        "en": "Yukisuke is attracted to a girl Koyomi, who runs a small stand of taiyaki pastry that he often buys. Koyomi is hospitalized, however, by a car accident on a rainy day after they go out together, and wakes up with short term memory loss, where she cannot remember anything beyond the present day. Yukisuke tries to live close to her as before but the lack of collective memory starts to stagger him."
-      },
-      "releaseYear": 2020,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 49
-    },
-    {
       "showId": "118733",
       "imdbId": "tt2350608",
       "provider": "prime",
@@ -40330,31 +40305,6 @@
       "rating": 47
     },
     {
-      "showId": "27930",
-      "imdbId": "tt1269776",
-      "provider": "disney",
-      "showType": "series",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://www.disneyplus.com/browse/entity-da3bfc23-36fd-49b1-af2a-dce79d06da84",
-      "title": {
-        "de": "Bollywood Hero",
-        "en": "Bollywood Hero"
-      },
-      "overview": {
-        "de": "",
-        "en": "A struggling LA comedian who longs to become a leading man receives an offer to star in a Bollywood movie and follows his dream to India."
-      },
-      "releaseYear": 2009,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 61
-    },
-    {
       "showId": "26635724",
       "imdbId": "tt40540026",
       "provider": "prime",
@@ -41196,39 +41146,6 @@
       "rating": 56
     },
     {
-      "showId": "11164",
-      "imdbId": "tt0081534",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36a9f65d-16fd-d255-69b4-26202e0571fc",
-      "title": {
-        "de": "Ein tödlicher Traum",
-        "en": "Somewhere in Time"
-      },
-      "overview": {
-        "de": "",
-        "en": "A playwright visiting a hotel falls in love with an actress pictured in a 1912 photo and uses self-hypnosis to go 68 years back in time to meet her."
-      },
-      "releaseYear": 1980,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Fantasy",
-          "en": "Fantasy"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 70
-    },
-    {
       "showId": "6171",
       "imdbId": "tt1024810",
       "provider": "prime",
@@ -41679,39 +41596,6 @@
         }
       ],
       "rating": 63
-    },
-    {
-      "showId": "38451",
-      "imdbId": "tt0459748",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.73e24879-d6d9-499c-9799-3a4860e297d5",
-      "title": {
-        "de": "Generation П",
-        "en": "Generation P"
-      },
-      "overview": {
-        "de": "",
-        "en": "In post-communist Russia, a poet lands a job in his country's blossoming advertising world."
-      },
-      "releaseYear": 2011,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Science-Fiction",
-          "en": "Science Fiction"
-        }
-      ],
-      "rating": 66
     },
     {
       "showId": "331825",
@@ -42788,31 +42672,6 @@
       "rating": 69
     },
     {
-      "showId": "314837",
-      "imdbId": "tt9099982",
-      "provider": "disney",
-      "showType": "movie",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://www.disneyplus.com/browse/entity-dc7e922c-11bb-4cff-a270-96656ec2f54a",
-      "title": {
-        "de": "Moth",
-        "en": "Moth"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2019,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 40
-    },
-    {
       "showId": "24592304",
       "imdbId": "tt15198896",
       "provider": "prime",
@@ -43843,35 +43702,6 @@
       "rating": 40
     },
     {
-      "showId": "2700309",
-      "imdbId": "tt27587174",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08dec248-aa48-45a6-80da-6fab4061d6ef",
-      "title": {
-        "de": "Take a Chance",
-        "en": "Take a Chance"
-      },
-      "overview": {
-        "de": "",
-        "en": "Gert van der Graaf's childhood crush on Abba's Agnetha Fältskog spirals into a criminal obsession, revealing the dark side of compulsive fandom."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 59
-    },
-    {
       "showId": "11450",
       "imdbId": "tt1592281",
       "provider": "disney",
@@ -44349,39 +44179,6 @@
       "rating": 47
     },
     {
-      "showId": "179730",
-      "imdbId": "tt0364717",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4665a6a7-2033-494f-8f13-82bb8fdb3bb3",
-      "title": {
-        "de": "Twelfth Night, or What You Will",
-        "en": "Twelfth Night, or What You Will"
-      },
-      "overview": {
-        "de": "",
-        "en": "In Shakespeare's Twelfth Night - Viola - shipwrecked and disguised as a man named Cesario, falls in love with the Duke Orsino, who is in love with Lady Olivia. Olivia, in turn, falls for Cesario, leading to a series of mistaken identities and comedic situations that ultimately resolve in multiple pairings."
-      },
-      "releaseYear": 2003,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 51
-    },
-    {
       "showId": "59216",
       "imdbId": "tt19857646",
       "provider": "rtl",
@@ -44405,31 +44202,6 @@
         }
       ],
       "rating": 48
-    },
-    {
-      "showId": "18882494",
-      "imdbId": "tt10066750",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11f5cd44-cfc8-4717-a752-db9ddec7ad9b",
-      "title": {
-        "de": "Vainilla",
-        "en": "Vainilla"
-      },
-      "overview": {
-        "de": "",
-        "en": "Alma is a woman in her thirties who is not yet certain if she has ever experienced an orgasm. After escaping violence and various frustrations, she decides to ignore social and family expectations to explore her desires."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 39
     },
     {
       "showId": "26342721",
@@ -45174,31 +44946,6 @@
       "rating": 36
     },
     {
-      "showId": "5404",
-      "imdbId": "tt11188556",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fab9d072-76ff-da9a-73ee-fe22fc68131b",
-      "title": {
-        "de": "All or Nothing: Tottenham Hotspur",
-        "en": "All or Nothing: Tottenham Hotspur"
-      },
-      "overview": {
-        "de": "",
-        "en": "Go behind the scenes of Tottenham Hotspur Football Club during one of the most defining seasons in their history. Chairman Daniel Levy makes the mid-season decision to sack manager Mauricio Pochettino and hire José Mourinho. Players including Dele Alli, Heung-Min Son and Harry Kane fight to put the club amongst Europe’s elite against the backdrop of the global coronavirus crisis."
-      },
-      "releaseYear": 2020,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 66
-    },
-    {
       "showId": "5460833",
       "imdbId": "tt21349896",
       "provider": "prime",
@@ -45253,35 +45000,6 @@
       "rating": 45
     },
     {
-      "showId": "24974125",
-      "imdbId": "tt40358752",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d8accda-8c21-4cbb-8d8c-45ce5ef1c356",
-      "title": {
-        "de": "Amor animal",
-        "en": "ANIMAL LOVE"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "36830",
       "imdbId": "tt11853880",
       "provider": "prime",
@@ -45334,31 +45052,6 @@
         }
       ],
       "rating": 58
-    },
-    {
-      "showId": "129962",
-      "imdbId": "tt6385840",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b94cad2-7250-4622-b3d5-8735fd8b19ba",
-      "title": {
-        "de": "Aravind SA - Madrasi Da",
-        "en": "Aravind SA - Madrasi Da"
-      },
-      "overview": {
-        "de": "",
-        "en": "Madrasi Da is a stand up special by Aravind SA, that breaks down horrible stereotypes about Chennai... only to introduce new ones."
-      },
-      "releaseYear": 2017,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 42
     },
     {
       "showId": "705",
@@ -45690,7 +45383,7 @@
           "en": "Romance"
         }
       ],
-      "rating": null
+      "rating": 58
     },
     {
       "showId": "13058618",
@@ -45749,26 +45442,6 @@
         }
       ],
       "rating": null
-    },
-    {
-      "showId": "805718",
-      "imdbId": "tt24876398",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.43ec1155-3ec5-4296-8193-14f076f68c7b",
-      "title": {
-        "de": "Cosmic Love France",
-        "en": "Cosmic Love France"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [],
-      "rating": 43
     },
     {
       "showId": "35674",
@@ -46103,7 +45776,7 @@
           "en": "Comedy"
         }
       ],
-      "rating": null
+      "rating": 56
     },
     {
       "showId": "76691",
@@ -46417,31 +46090,6 @@
       "rating": 78
     },
     {
-      "showId": "1298711",
-      "imdbId": "tt22857380",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d0ef190e-01a4-4828-a8a1-53775eafe239",
-      "title": {
-        "de": "Gereza",
-        "en": "Gereza"
-      },
-      "overview": {
-        "de": "",
-        "en": "Three philanthropist entrepreneurs decide to take the law into their own hands, when they covertly get an anonymous tip-off, they learn that the truck carrying the funds in cash initially allocated to them by Government for a tender they were fairly awarded, is going to be hijacked."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        }
-      ],
-      "rating": 36
-    },
-    {
       "showId": "25221",
       "imdbId": "tt0052182",
       "provider": "prime",
@@ -46469,35 +46117,6 @@
         }
       ],
       "rating": 63
-    },
-    {
-      "showId": "95695",
-      "imdbId": "tt5094192",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.780475c4-901a-45f9-b628-efd583a0b084",
-      "title": {
-        "de": "Goyo: The Boy General",
-        "en": "Goyo: The Boy General"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2018,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Geschichte",
-          "en": "History"
-        }
-      ],
-      "rating": 57
     },
     {
       "showId": "8121",
@@ -46556,35 +46175,6 @@
         }
       ],
       "rating": 65
-    },
-    {
-      "showId": "54444",
-      "imdbId": "tt4944352",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.75e29cd8-1927-4d10-940e-c601aa8c36f1",
-      "title": {
-        "de": "Heneral Luna",
-        "en": "Heneral Luna"
-      },
-      "overview": {
-        "de": "",
-        "en": "During the Philippine-American war, Gen Antonio Luna faces resistance from his own countrymen while fighting for freedom."
-      },
-      "releaseYear": 2015,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Geschichte",
-          "en": "History"
-        }
-      ],
-      "rating": 60
     },
     {
       "showId": "108624",
@@ -46790,35 +46380,6 @@
       "rating": null
     },
     {
-      "showId": "27518669",
-      "imdbId": "tt50514651",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/82182322",
-      "title": {
-        "de": "KPop Demon Hunters Bonus Content",
-        "en": "KPop Demon Hunters Bonus Content"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Animation",
-          "en": "Animation"
-        },
-        {
-          "de": "Familie",
-          "en": "Family"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "27518206",
       "imdbId": "tt50522700",
       "provider": "netflix",
@@ -46898,31 +46459,6 @@
       "rating": 59
     },
     {
-      "showId": "24598813",
-      "imdbId": "tt38938332",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8125f065-f7e2-4bf1-b50c-3a6d94c3d5b2",
-      "title": {
-        "de": "LOL : In Real Life",
-        "en": "LOL: In Real Life"
-      },
-      "overview": {
-        "de": "",
-        "en": "Philippe Lacheau has invited Franck Dubosc, Clara Luciani, Redouane Bougheraba, Michou and Paola Locatelli to a bold new challenge: Playing LOL in the middle of an airport full of unsuspecting travelers. The rule is simple: Don't laugh, while also making as many of the people around you laugh as possible to rack up points. The winner will earn €100,000 for the charity of their choice."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "13400604",
       "imdbId": "tt34161421",
       "provider": "prime",
@@ -46972,39 +46508,6 @@
         {
           "de": "Reality",
           "en": "Reality"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "24973122",
-      "imdbId": "tt38941543",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9859e353-dc45-442a-be2d-50e9c7aa8f40",
-      "title": {
-        "de": "Love Is Never Gone",
-        "en": "Love Is Never Gone"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
         }
       ],
       "rating": null
@@ -47060,26 +46563,6 @@
       "rating": null
     },
     {
-      "showId": "27760331",
-      "imdbId": "tt31828147",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.065ba77a-f774-4541-a33d-d7483900360e",
-      "title": {
-        "de": "Mind the Game",
-        "en": "Mind the Game"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [],
-      "rating": null
-    },
-    {
       "showId": "188302",
       "imdbId": "tt13390406",
       "provider": "prime",
@@ -47103,35 +46586,6 @@
         }
       ],
       "rating": 49
-    },
-    {
-      "showId": "186024",
-      "imdbId": "tt0097129",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.614e43c0-f944-443e-98f0-87d9cbc22994",
-      "title": {
-        "de": "Motocrossfieber",
-        "en": "Crossing the Line"
-      },
-      "overview": {
-        "de": "",
-        "en": "A rebellious teen risks everything to become a motocross racer. But when a crash results with his best friend in a coma, he reevaluates his dreams."
-      },
-      "releaseYear": 1990,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 46
     },
     {
       "showId": "3087",
@@ -47165,31 +46619,6 @@
         }
       ],
       "rating": 69
-    },
-    {
-      "showId": "27719014",
-      "imdbId": "tt50828463",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81735281",
-      "title": {
-        "de": "Nate Bargatze: Good for Nathan",
-        "en": "Nate Bargatze: Good for Nathan"
-      },
-      "overview": {
-        "de": "",
-        "en": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "804206",
@@ -47499,35 +46928,6 @@
       "rating": null
     },
     {
-      "showId": "13820890",
-      "imdbId": "tt31724597",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1bca28d2-4f31-4061-b453-7b055a7a5f4f",
-      "title": {
-        "de": "Pombo",
-        "en": "Pombo"
-      },
-      "overview": {
-        "de": "",
-        "en": "Los Pombo es una de las familias de creadores de contenido más influyentes de España. Su crecimiento en redes es imparable. Los productos que promocionan se agotan en cuestión de horas. Los Pombo son guapos, jóvenes, divertidos. Y, tal y como se describen a sí mismos, los Pombo son “una familia muy normal\"."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        },
-        {
-          "de": "Reality",
-          "en": "Reality"
-        }
-      ],
-      "rating": 44
-    },
-    {
       "showId": "5014419",
       "imdbId": "tt11086338",
       "provider": "prime",
@@ -47555,93 +46955,6 @@
         }
       ],
       "rating": 50
-    },
-    {
-      "showId": "1310432",
-      "imdbId": "tt21817596",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.012e0432-8433-4061-96d8-5482c6f2181b",
-      "title": {
-        "de": "Pure Japanese",
-        "en": "Pure Japanese"
-      },
-      "overview": {
-        "de": "",
-        "en": "Tateishi is devoted to Japanese culture. He is in charge of sound at the ninja show at the theme park, but he keeps daily training with a bamboo sword at the shrine.One night, at the bar he is forced to take a test by local yakuza. The kit called \"Pure Japanese\" that measures the purity of being Japanese. Tateishi refuses to take it there, but when he uses the kit at home, the result shows 100%..."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 47
-    },
-    {
-      "showId": "23193914",
-      "imdbId": "tt35819637",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7c11086-46d6-4869-8eda-537244abd379",
-      "title": {
-        "de": "Quezon",
-        "en": "Quezon"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Geschichte",
-          "en": "History"
-        }
-      ],
-      "rating": 53
-    },
-    {
-      "showId": "2093589",
-      "imdbId": "tt15477040",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c84fa742-9b19-44e3-8025-dcfc8a134195",
-      "title": {
-        "de": "Raghavendra Stores",
-        "en": "Raghavendra Stores"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 54
     },
     {
       "showId": "25920885",
@@ -47741,7 +47054,7 @@
           "en": "Documentary"
         }
       ],
-      "rating": null
+      "rating": 65
     },
     {
       "showId": "7843",
@@ -47817,31 +47130,6 @@
         }
       ],
       "rating": 48
-    },
-    {
-      "showId": "24604997",
-      "imdbId": "tt35978146",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8dc740a-21e4-4b86-9915-168336b160f4",
-      "title": {
-        "de": "Sense filTRES",
-        "en": "Unfiltered"
-      },
-      "overview": {
-        "de": "",
-        "en": "Con humor, honestidad y una perspectiva única, Julian Abdala transforma la vida cotidiana en una serie de fascinantes historias que entretienen."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "39447",
@@ -47937,31 +47225,6 @@
         }
       ],
       "rating": 75
-    },
-    {
-      "showId": "23355027",
-      "imdbId": "tt38477212",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e05ef54c-87b5-42ef-b282-e4053aefc7e0",
-      "title": {
-        "de": "Sin frenos",
-        "en": "No Brakes"
-      },
-      "overview": {
-        "de": "",
-        "en": "A delivery man and a high society widow open a hostel for immigrants-forgetting to hang the sign that says 'No Drama Allowed.' They face more secrets than beds, a romance hotter than their free Wi-Fi, and a neighborhood determined to shut them down."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 50
     },
     {
       "showId": "25803720",
@@ -48126,31 +47389,6 @@
       "rating": 45
     },
     {
-      "showId": "23355042",
-      "imdbId": "tt32600812",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d517b69c-f7a4-47cf-8a46-d9489adeb2b2",
-      "title": {
-        "de": "SUGA: Ride or Die",
-        "en": "Suga"
-      },
-      "overview": {
-        "de": "",
-        "en": "After his daughter's tragic death, Suga, the leader of a notorious motorcycle club, struggles to hold his fractured family and gang together. As rival crews and a relentless prosecutor close in, his world shatters when his own brotherhood betrays him. Now, he faces an impossible choice: reclaim his lost power or protect his grieving family."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 58
-    },
-    {
       "showId": "1135289",
       "imdbId": "tt20834068",
       "provider": "prime",
@@ -48296,35 +47534,6 @@
       "rating": 58
     },
     {
-      "showId": "22029974",
-      "imdbId": "tt32898064",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cecdf5d-6a99-48d5-b8e5-de3bd30d3c5e",
-      "title": {
-        "de": "The Beads",
-        "en": "The Beads"
-      },
-      "overview": {
-        "de": "",
-        "en": "Delve into the intricate dance of life and unresolved pain, where the facade of moving forward masks the storm within. As we grapple with the illusion that time will mend unaddressed wounds, fate intervenes, shattering our delusions. Join us on a poignant odyssey as we follow a young woman, ensnared in a paradox of life and longing for release."
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Fantasy",
-          "en": "Fantasy"
-        }
-      ],
-      "rating": 45
-    },
-    {
       "showId": "17847",
       "imdbId": "tt0896527",
       "provider": "prime",
@@ -48358,31 +47567,6 @@
       "rating": 66
     },
     {
-      "showId": "54275",
-      "imdbId": "tt20833660",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dfe18e99-de31-4af3-87f0-8eb810bf7b81",
-      "title": {
-        "de": "The Challenge: Untold History",
-        "en": "The Challenge: Untold History"
-      },
-      "overview": {
-        "de": "",
-        "en": "After more than 500 episodes, it's time to go behind the scenes of The Challenge with documentary series The Challenge: Untold History."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 50
-    },
-    {
       "showId": "26030122",
       "imdbId": "tt36958316",
       "provider": "prime",
@@ -48411,64 +47595,6 @@
         {
           "de": "Science-Fiction",
           "en": "Science Fiction"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "22813857",
-      "imdbId": "tt37455565",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5be25c1e-ceed-4b03-b9d7-e054227ef7ee",
-      "title": {
-        "de": "The Lost Days",
-        "en": "The Lost Days"
-      },
-      "overview": {
-        "de": "",
-        "en": "After being declared cancer-free, Chisom embarks on a journey to reunite with the man she once loved and the child she left behind. But as buried secrets surface, she discovers that the past is far more complicated—and dangerous—than she ever imagined."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "25666074",
-      "imdbId": "tt41793322",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50e3c78c-6b2f-4767-afe3-4f299d5a14ad",
-      "title": {
-        "de": "The Loyalty Game",
-        "en": "The Loyalty Game"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
         }
       ],
       "rating": null
@@ -48567,35 +47693,6 @@
         }
       ],
       "rating": 62
-    },
-    {
-      "showId": "13057840",
-      "imdbId": "tt33812104",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7acc4ec4-1046-4559-a5de-1bae3e6720c8",
-      "title": {
-        "de": "Vencer o morir",
-        "en": "Victory or Death"
-      },
-      "overview": {
-        "de": "",
-        "en": "Under the regime of Augusto Pinochet in Chile, a group of young people declares war on the dictator. Their leaders are commanders Tamara and Rodrigo. Both leave behind their lives and families to fight against the dictatorship; together, they aim to change Chile and its history."
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 53
     },
     {
       "showId": "21286",
@@ -48714,26 +47811,6 @@
       "rating": 57
     },
     {
-      "showId": "25369543",
-      "imdbId": "tt39230035",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.68c94d45-638e-4b8c-99ef-d519c1e5fa15",
-      "title": {
-        "de": "What Would You Rather?: Decide to Survive",
-        "en": "What Would You Rather?: Decide to Survive"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [],
-      "rating": null
-    },
-    {
       "showId": "25894708",
       "imdbId": "tt27424434",
       "provider": "prime",
@@ -48751,7 +47828,7 @@
       },
       "releaseYear": 2023,
       "genres": [],
-      "rating": null
+      "rating": 49
     },
     {
       "showId": "11260402",
@@ -48829,56 +47906,6 @@
       "rating": null
     },
     {
-      "showId": "144252",
-      "imdbId": "tt15660422",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1cbb12b7-e80b-1f9e-42f6-a5ef89cc9b6c",
-      "title": {
-        "de": "Yearly Departed",
-        "en": "Yearly Departed"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 48
-    },
-    {
-      "showId": "46827",
-      "imdbId": "tt23623070",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5bfefd6f-2012-435c-9a6d-5f6b50e523f0",
-      "title": {
-        "de": "Zakir Khan: Tathastu",
-        "en": "Zakir Khan: Tathastu"
-      },
-      "overview": {
-        "de": "",
-        "en": "Tathastu starts off with a recap of moments from Zakir's life. Starting from his early school days ,the performance is a ride where the audience gets a peek at the family he was born in, the characters he grew closest to and his young years bloated with aspirations of becoming an RJ. He goes onto share a few personal learnings on stage as he tries to make sense of his journey thus far."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 54
-    },
-    {
       "showId": "23935660",
       "imdbId": "tt36499994",
       "provider": "prime",
@@ -48931,31 +47958,6 @@
         }
       ],
       "rating": 54
-    },
-    {
-      "showId": "333468",
-      "imdbId": "tt17505240",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d329c0dd-ba7b-4cfd-a637-a612ca227c3e",
-      "title": {
-        "de": "Өмір",
-        "en": "Life"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 41
     },
     {
       "showId": "180169",
@@ -49016,60 +48018,6 @@
       "rating": null
     },
     {
-      "showId": "55848",
-      "imdbId": "tt10709232",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88b7c115-3de2-70e4-ca55-132f2756780a",
-      "title": {
-        "de": "ஹீரோ",
-        "en": "Hero"
-      },
-      "overview": {
-        "de": "",
-        "en": "A normal man is not able to change the system. A marginal tries to change society for good."
-      },
-      "releaseYear": 2019,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 51
-    },
-    {
-      "showId": "22007697",
-      "imdbId": "tt31850758",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5e6618d-69a9-4220-a25f-5931405af613",
-      "title": {
-        "de": "ఉప్పు కప్పురంబు",
-        "en": "Uppu Kappurambu"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 48
-    },
-    {
       "showId": "77158",
       "imdbId": "tt13350066",
       "provider": "prime",
@@ -49093,31 +48041,6 @@
         }
       ],
       "rating": 50
-    },
-    {
-      "showId": "128436",
-      "imdbId": "tt14072358",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.45273d10-2dae-45d0-9dd9-1f3fd33bba20",
-      "title": {
-        "de": "నూటొక్క జిల్లాల అందగాడు",
-        "en": "Nootokka Jillala Andagadu"
-      },
-      "overview": {
-        "de": "",
-        "en": "An unmarried young man manages his premature baldness by wearing a wig, keeping a secret from his new love interest."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 43
     },
     {
       "showId": "60331",
@@ -49352,68 +48275,6 @@
       "rating": 39
     },
     {
-      "showId": "17719",
-      "imdbId": "tt2283335",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/70215460",
-      "title": {
-        "de": "찬란한 유산",
-        "en": "Brilliant Legacy"
-      },
-      "overview": {
-        "de": "",
-        "en": "A young girl is robbed of her life but finds hope at another home she found by being kind."
-      },
-      "releaseYear": 2009,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 66
-    },
-    {
-      "showId": "46854",
-      "imdbId": "tt0997022",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ae46de1-6d9c-40ad-852a-a4a05590d39d",
-      "title": {
-        "de": "ハケンの品格",
-        "en": "The Pride of the Temp"
-      },
-      "overview": {
-        "de": "",
-        "en": "Superstar temp Haruko Omae will save any company from any crisis — just don't expect her to do overtime, suck up to bosses or stay past three months."
-      },
-      "releaseYear": 2007,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 49
-    },
-    {
       "showId": "23349304",
       "imdbId": "tt35302488",
       "provider": "prime",
@@ -49472,31 +48333,6 @@
       "rating": 61
     },
     {
-      "showId": "27518028",
-      "imdbId": "tt48376831",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/82975569",
-      "title": {
-        "de": "俺たちの箱根駅伝",
-        "en": "Hakone Ekiden: Our Story"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "20257953",
       "imdbId": "tt36156558",
       "provider": "prime",
@@ -49522,118 +48358,6 @@
       "rating": null
     },
     {
-      "showId": "34339",
-      "imdbId": "tt5701140",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.590ba19c-c3b2-4d17-8989-9789b3f52b06",
-      "title": {
-        "de": "家売るオンナ",
-        "en": "Your Home Is My Business"
-      },
-      "overview": {
-        "de": "",
-        "en": "[With ENG Subtitles] There isn't a house Machi cannot sell. She sticks her nose in the personal issues of her clients and uses a vast range of tactics to help solve their problems, and she sells them a house while she's at it!"
-      },
-      "releaseYear": 2016,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 51
-    },
-    {
-      "showId": "57904",
-      "imdbId": "tt0207251",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1c02ba7e-3846-4923-821c-2f62e59dbecf",
-      "title": {
-        "de": "星の金貨",
-        "en": "Heaven's Coin"
-      },
-      "overview": {
-        "de": "",
-        "en": "Heaven's Coin is a story of pure love between a girl who faces life bravely and joyfully with her innate emotional strength and liveliness despite her hearing and speech impairment and a man who has lost his memory of her whom he loves. (C)NTV"
-      },
-      "releaseYear": 1995,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 54
-    },
-    {
-      "showId": "27528484",
-      "imdbId": "tt50482884",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3afb14df-a871-434c-8457-6cf4e1b986ef",
-      "title": {
-        "de": "正直不動産ミネルヴァSPECIAL",
-        "en": "The Honest Realtor MINERVA Special"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "70419",
-      "imdbId": "tt16252490",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5883df8e-9ef6-428a-9f98-1751c238a118",
-      "title": {
-        "de": "真犯人フラグ",
-        "en": "Guilty Flag"
-      },
-      "overview": {
-        "de": "",
-        "en": "One day, his wife and children vanished. They had just begun building their home. He searches for them, but he can't find any clue. The sympathy he had received changes direction. \"Did the husband kill them?\" Everyone becomes suspicious of him. Will he get his family back? Where does the truth lie? Who will be the first to discover the truth? Project by Akimoto Yasushi ©NIPPON TV"
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 46
-    },
-    {
       "showId": "26608040",
       "imdbId": "tt42663162",
       "provider": "prime",
@@ -49654,31 +48378,6 @@
         {
           "de": "Reality",
           "en": "Reality"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "27527411",
-      "imdbId": "tt47777933",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-24",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5d3fde72-c4a5-4a1a-b719-e0ec74a21604",
-      "title": {
-        "de": "銭形平次",
-        "en": "Zenigata Heiji"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
         }
       ],
       "rating": null
@@ -49736,31 +48435,6 @@
         }
       ],
       "rating": 55
-    },
-    {
-      "showId": "25377439",
-      "imdbId": "tt39795803",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2d08dcab-d166-4497-a449-696ba1172844",
-      "title": {
-        "de": "7 immoral Tales",
-        "en": "7 immoral Tales"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "212446",
@@ -49930,7 +48604,7 @@
           "en": "Romance"
         }
       ],
-      "rating": null
+      "rating": 54
     },
     {
       "showId": "24605869",
@@ -50012,56 +48686,6 @@
       "rating": 55
     },
     {
-      "showId": "230831",
-      "imdbId": "tt4477234",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab60619-988a-17f7-c73e-d73f1f84fe63",
-      "title": {
-        "de": "Apollo Astronauts: Training NASA's Moon Men",
-        "en": "Apollo Astronauts: Training NASA's Moon Men"
-      },
-      "overview": {
-        "de": "",
-        "en": "Featuring stunning NASA footage and expert interviews with Apollo space scientists, this inspirational film explores the early days of astronaut training, following those pioneering pilots from selection to the lunar surface and back again. This is the incredible story of how NASA trained America's best pilots to fly to the moon, and take one giant leap for mankind."
-      },
-      "releaseYear": 2015,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 56
-    },
-    {
-      "showId": "21589",
-      "imdbId": "tt10675488",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81087498",
-      "title": {
-        "de": "Astronomy Club: The Sketch Show",
-        "en": "Astronomy Club: The Sketch Show"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2019,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 55
-    },
-    {
       "showId": "14625839",
       "imdbId": "tt28490726",
       "provider": "prime",
@@ -50110,31 +48734,6 @@
         }
       ],
       "rating": 38
-    },
-    {
-      "showId": "253855",
-      "imdbId": "tt11315824",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.676844f1-3fcb-4c32-91e4-2a968e46dbc0",
-      "title": {
-        "de": "Bajo mi piel morena",
-        "en": "Under My Dark Skin"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2020,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 44
     },
     {
       "showId": "55767",
@@ -50232,31 +48831,6 @@
       "rating": 50
     },
     {
-      "showId": "14370849",
-      "imdbId": "tt34825418",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11f27c63-649d-4c02-b859-fe4247fc58a2",
-      "title": {
-        "de": "Bizarrofilia",
-        "en": "Bizarrofilia"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "5027803",
       "imdbId": "tt11912032",
       "provider": "prime",
@@ -50308,36 +48882,7 @@
           "en": "Mystery"
         }
       ],
-      "rating": null
-    },
-    {
-      "showId": "42089",
-      "imdbId": "tt0065481",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08b592b0-f541-69f6-748e-3250c4159328",
-      "title": {
-        "de": "Bloody Mama",
-        "en": "Bloody Mama"
-      },
-      "overview": {
-        "de": "",
-        "en": "A deranged matriarch leads her sadistic sons on a bloody string of robberies, kidnappings, and murders during the Great Depression."
-      },
-      "releaseYear": 1970,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 56
+      "rating": 64
     },
     {
       "showId": "117316",
@@ -50363,31 +48908,6 @@
         }
       ],
       "rating": 55
-    },
-    {
-      "showId": "15284",
-      "imdbId": "tt9203078",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/80216094",
-      "title": {
-        "de": "Bumping Mics with Jeff Ross & Dave Attell",
-        "en": "Bumping Mics with Jeff Ross & Dave Attell"
-      },
-      "overview": {
-        "de": "",
-        "en": "When Jeff Ross and Dave Attell take the stage, no one is safe. With the help of special guests, they're packing a lot of laughs into one epic weekend."
-      },
-      "releaseYear": 2018,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 58
     },
     {
       "showId": "24974515",
@@ -50754,35 +49274,6 @@
       "rating": 31
     },
     {
-      "showId": "17134",
-      "imdbId": "tt4189570",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81470437",
-      "title": {
-        "de": "Das Böse im Blick - Augenzeuge Kamera",
-        "en": "See No Evil"
-      },
-      "overview": {
-        "de": "",
-        "en": "SEE NO EVIL pieces together the truth when shocking surveillance footage reveals breakthrough clues to solve a murder."
-      },
-      "releaseYear": 2015,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 58
-    },
-    {
       "showId": "11677",
       "imdbId": "tt1932767",
       "provider": "prime",
@@ -51057,31 +49548,6 @@
       "rating": 44
     },
     {
-      "showId": "60690",
-      "imdbId": "tt0075132",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a58a9199-c2a7-42a4-928d-81d5f0d6173a",
-      "title": {
-        "de": "Der Mann, den sie Pferd nannten - 2. Teil",
-        "en": "The Return of a Man Called Horse"
-      },
-      "overview": {
-        "de": "",
-        "en": "Set in the 1840s, a white man joins a tribe of Sioux indians in a noble act of revenge after the tribe is robbed of its ancestral land."
-      },
-      "releaseYear": 1976,
-      "genres": [
-        {
-          "de": "Western",
-          "en": "Western"
-        }
-      ],
-      "rating": 60
-    },
-    {
       "showId": "28027",
       "imdbId": "tt0099669",
       "provider": "prime",
@@ -51105,35 +49571,6 @@
         }
       ],
       "rating": 73
-    },
-    {
-      "showId": "17352262",
-      "imdbId": "tt33055994",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c740e225-3e31-488e-a2a2-ad173e3422db",
-      "title": {
-        "de": "Detor: The Rise of a Warrior Hunter",
-        "en": "Detor: The Rise of a Warrior Hunter"
-      },
-      "overview": {
-        "de": "",
-        "en": "Inspired by his dad’s mystical stories, Detor sets off on a path to reach his dream of becoming a warrior hunter and fulfill the prophecy of Ngotsie."
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Geschichte",
-          "en": "History"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "5459559",
@@ -51256,64 +49693,6 @@
       "rating": 59
     },
     {
-      "showId": "112388",
-      "imdbId": "tt0064328",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b5024969-3e01-42ad-828a-3a0bad4c4bb7",
-      "title": {
-        "de": "Die Spur führt nach Soho",
-        "en": "The File of the Golden Goose"
-      },
-      "overview": {
-        "de": "",
-        "en": "A U.S. Treasury agent joins a Scotland Yard detective in going \"undercover\" to bust a brutal counterfeit gang known as the Golden Goose but learns a heart breaking truth about his new partner."
-      },
-      "releaseYear": 1969,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 54
-    },
-    {
-      "showId": "130054",
-      "imdbId": "tt0081246",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12f3d2a0-0bf9-4f0f-8a44-57684f497f89",
-      "title": {
-        "de": "Ein Professor geht aufs Ganze",
-        "en": "Nothing Personal"
-      },
-      "overview": {
-        "de": "",
-        "en": "Suzanne Somers, an environmentally concerned lawyer, was hired by Donald Sutherland to halt the construction on a breeding ground of endangered species of seals."
-      },
-      "releaseYear": 1980,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 47
-    },
-    {
       "showId": "9004",
       "imdbId": "tt5571524",
       "provider": "prime",
@@ -51401,31 +49780,6 @@
       "rating": 56
     },
     {
-      "showId": "24975598",
-      "imdbId": "tt39744748",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a61b9055-60d6-4a1c-8db3-b4205cb73820",
-      "title": {
-        "de": "Exodus 1945: Naša kri",
-        "en": "Exodus 1945: Our Blood"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "21131615",
       "imdbId": "tt23782138",
       "provider": "prime",
@@ -51449,31 +49803,6 @@
         }
       ],
       "rating": null
-    },
-    {
-      "showId": "19875",
-      "imdbId": "tt8560884",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/80217889",
-      "title": {
-        "de": "Follow This",
-        "en": "Follow This"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2018,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 50
     },
     {
       "showId": "19827",
@@ -51642,31 +49971,6 @@
       "rating": 65
     },
     {
-      "showId": "27771553",
-      "imdbId": "tt31186362",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c3068cd4-2e23-4e1e-91fa-844b86e496de",
-      "title": {
-        "de": "I Am the River, the River Is Me",
-        "en": "I Am the River, the River Is Me"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "30261",
       "imdbId": "tt2021319",
       "provider": "prime",
@@ -51791,35 +50095,6 @@
       "rating": null
     },
     {
-      "showId": "36376",
-      "imdbId": "tt9885888",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81517566",
-      "title": {
-        "de": "Kabukichou Sherlock",
-        "en": "Case File N° 221: Kabukicho"
-      },
-      "overview": {
-        "de": "",
-        "en": "In Kabukicho, home of Tokyo's famous red-light district, the bright neon conceals the darkest of evils. Mrs Hudson's tenement boasts a set of detectives, including the brilliant Sherlock Holmes, eager to solve cases for the right price."
-      },
-      "releaseYear": 2019,
-      "genres": [
-        {
-          "de": "Animation",
-          "en": "Animation"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 51
-    },
-    {
       "showId": "275585",
       "imdbId": "tt2920404",
       "provider": "prime",
@@ -51849,60 +50124,6 @@
       "rating": 53
     },
     {
-      "showId": "27777248",
-      "imdbId": "tt17523604",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.05df2515-4dae-4aef-bd3c-443315dfe6f3",
-      "title": {
-        "de": "Kobe Bryant: The Greatest of All",
-        "en": "Kobe Bryant: The Greatest of All"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "24973624",
-      "imdbId": "tt40618614",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81767230",
-      "title": {
-        "de": "La fiscal",
-        "en": "The Prosecutor"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "136774",
       "imdbId": "tt12969084",
       "provider": "prime",
@@ -51930,60 +50151,6 @@
         }
       ],
       "rating": 42
-    },
-    {
-      "showId": "139062",
-      "imdbId": "tt10395398",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eaa74524-f625-4e2b-ba5d-ca7abf6aebfe",
-      "title": {
-        "de": "La vida era eso",
-        "en": "That Was Life"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2020,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 53
-    },
-    {
-      "showId": "3138",
-      "imdbId": "tt2402137",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/80233223",
-      "title": {
-        "de": "Legends",
-        "en": "Legends"
-      },
-      "overview": {
-        "de": "",
-        "en": "Working for the FBI's Deep Cover Operations division, Martin Odum can transform himself into a different person - whether it's an assignment as a Serbian extremist, a corrupt Chicago police officer, a British special forces colonel, or a legendary computer hacker. But when he learns that his life, itself, may be a lie, he faces the demands of his job and a desire to solve the mystery of his real identity. And given the choice between the two, Odum doesn't always make the right decision. From the producers of `Homeland', `Legends' is based on Robert Littell's award-winning book."
-      },
-      "releaseYear": 2014,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 67
     },
     {
       "showId": "16812",
@@ -52089,35 +50256,6 @@
       "rating": 52
     },
     {
-      "showId": "171296",
-      "imdbId": "tt0009326",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f744-832a-3c55-7645-9899b5893601",
-      "title": {
-        "de": "M'Liss",
-        "en": "M'Liss"
-      },
-      "overview": {
-        "de": "",
-        "en": "An untamed teenage girl who takes care of her alcoholic father falls in love with the new school teacher until he is falsely accused of murder."
-      },
-      "releaseYear": 1918,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 45
-    },
-    {
       "showId": "302308",
       "imdbId": "tt6221620",
       "provider": "prime",
@@ -52141,31 +50279,6 @@
         }
       ],
       "rating": 41
-    },
-    {
-      "showId": "172856",
-      "imdbId": "tt1664705",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4aba063f-faff-77e3-0bb3-10106eeae207",
-      "title": {
-        "de": "Mobile",
-        "en": "Mobile"
-      },
-      "overview": {
-        "de": "",
-        "en": "At the edge of society, a cow tips the balance of destiny with quite some impact."
-      },
-      "releaseYear": 2010,
-      "genres": [
-        {
-          "de": "Animation",
-          "en": "Animation"
-        }
-      ],
-      "rating": 58
     },
     {
       "showId": "25552",
@@ -52379,31 +50492,6 @@
       "rating": 48
     },
     {
-      "showId": "27769253",
-      "imdbId": "tt27618595",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fef14246-8746-43d3-a741-800a7a3cddb0",
-      "title": {
-        "de": "One Shot: The Football Factory",
-        "en": "One Shot: The Football Factory"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "7001834",
       "imdbId": "tt8008382",
       "provider": "netflix",
@@ -52427,114 +50515,6 @@
         }
       ],
       "rating": 58
-    },
-    {
-      "showId": "7537118",
-      "imdbId": "tt30476509",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81639098",
-      "title": {
-        "de": "Ponto Final",
-        "en": "End of the Line"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 47
-    },
-    {
-      "showId": "5460631",
-      "imdbId": "tt28036417",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81708832",
-      "title": {
-        "de": "Rascal Does Not Dream of a Knapsack Kid",
-        "en": "Rascal Does Not Dream of a Knapsack Kid"
-      },
-      "overview": {
-        "de": "",
-        "en": "March begins, and there is only one month left in the third term. Sakuta Azusagawa is about to celebrate the graduation of his girlfriend Mai Sakurajima. As he waits for Mai at Shichirigahama beach, an elementary school-aged girl who looks like Mai did when she was a child actress appears in front of him. \"Who are you, Mister?\" she asks. Is this a dream or an illusion? As he thinks about this..."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Animation",
-          "en": "Animation"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Fantasy",
-          "en": "Fantasy"
-        }
-      ],
-      "rating": 61
-    },
-    {
-      "showId": "27772169",
-      "imdbId": "tt10442360",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.359c39fa-9600-441b-a8cd-baddfb6def6e",
-      "title": {
-        "de": "Russell Peters: Deported",
-        "en": "Russell Peters: Deported"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2020,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "27776046",
-      "imdbId": "tt22007460",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c01ed1eb-ed5f-4f4c-8aba-608bee5e51bf",
-      "title": {
-        "de": "Sahara Prison",
-        "en": "Sahara Prison"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "83679",
@@ -52643,31 +50623,6 @@
         }
       ],
       "rating": 56
-    },
-    {
-      "showId": "1287859",
-      "imdbId": "tt26188684",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa14c0e8-b44b-499b-bb3a-c010bde9fdc3",
-      "title": {
-        "de": "Sieben Winter in Teheran",
-        "en": "Seven Winters in Tehran"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 54
     },
     {
       "showId": "48319",
@@ -53002,39 +50957,6 @@
       "rating": 72
     },
     {
-      "showId": "41359",
-      "imdbId": "tt0053337",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab27aed-12fd-a0d2-9070-631036e4489f",
-      "title": {
-        "de": "Teenagers from Outer Space",
-        "en": "Teenagers from Outer Space"
-      },
-      "overview": {
-        "de": "",
-        "en": "A young alien and a teenager earthling fall in love, and plot to stop the alien's race from using humans as food for giant lobsters from their planet."
-      },
-      "releaseYear": 1959,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Science-Fiction",
-          "en": "Science Fiction"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 39
-    },
-    {
       "showId": "44924",
       "imdbId": "tt5866930",
       "provider": "prime",
@@ -53151,31 +51073,6 @@
       "rating": 70
     },
     {
-      "showId": "2093358",
-      "imdbId": "tt26901706",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fe1e450c-2a48-44eb-ad90-56d649abd8df",
-      "title": {
-        "de": "The Male Gaze: Shadows on Skin",
-        "en": "The Male Gaze: Shadows on Skin"
-      },
-      "overview": {
-        "de": "",
-        "en": "From a swimming pool in Brazil to the back seat of a car in Germany via an apartment in the early hours of the morning where three men dance to the beat of wild passions, here are four stories about the marks that can be left when skin touches skin. Even in brightness, some shadows still linger."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 43
-    },
-    {
       "showId": "38959",
       "imdbId": "tt4074364",
       "provider": "prime",
@@ -53282,64 +51179,6 @@
         }
       ],
       "rating": 44
-    },
-    {
-      "showId": "89854",
-      "imdbId": "tt9174334",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81509562",
-      "title": {
-        "de": "The Villagers",
-        "en": "Ordinary People"
-      },
-      "overview": {
-        "de": "",
-        "en": "Gi Cheol begins work as a contract gym teacher at a high school in a quiet countryside village. He feels weird because a female high school student went missing, but nobody in the village seems to care."
-      },
-      "releaseYear": 2018,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        }
-      ],
-      "rating": 60
-    },
-    {
-      "showId": "27777198",
-      "imdbId": "tt16740216",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81555916",
-      "title": {
-        "de": "The Witcher: The Characters of the Continent",
-        "en": "The Witcher: The Characters of the Continent"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "14588399",
@@ -53491,39 +51330,6 @@
       "rating": 44
     },
     {
-      "showId": "4791",
-      "imdbId": "tt2262383",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81409127",
-      "title": {
-        "de": "Vegas",
-        "en": "Vegas"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2012,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 72
-    },
-    {
       "showId": "24861292",
       "imdbId": "tt32213169",
       "provider": "apple",
@@ -53550,7 +51356,7 @@
           "en": "Action"
         }
       ],
-      "rating": null
+      "rating": 67
     },
     {
       "showId": "10736569",
@@ -53576,31 +51382,6 @@
         }
       ],
       "rating": 61
-    },
-    {
-      "showId": "37758",
-      "imdbId": "tt7097772",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92b7d150-35cc-286c-e156-0923d41f56c9",
-      "title": {
-        "de": "Widerstand ist leben",
-        "en": "Resistance Is Life"
-      },
-      "overview": {
-        "de": "",
-        "en": "An 8-year-old girl lives at a refugee camp on the Turkish-Syrian border. Her journey reflects the resilience of Kobane locals against ISIS."
-      },
-      "releaseYear": 2017,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 62
     },
     {
       "showId": "35272",
@@ -53651,176 +51432,6 @@
         }
       ],
       "rating": null
-    },
-    {
-      "showId": "355469",
-      "imdbId": "tt0105241",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.33161aad-4519-47a8-80d5-c31ac62c29c8",
-      "title": {
-        "de": "Нескучный сад",
-        "en": "The Restless Garden"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 1993,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 39
-    },
-    {
-      "showId": "19893465",
-      "imdbId": "tt14650074",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/82643833",
-      "title": {
-        "de": "ढिंडोरा",
-        "en": "Dhindora"
-      },
-      "overview": {
-        "de": "Als ein Lottoschein ihr Leben verändert, werden Bhuvan und seine Familie aus der Mittelschicht schon bald in eine Reihe lustiger Missgeschicke verwickelt.",
-        "en": "After a lottery ticket changes their lives, Bhuvan and his middle-class family soon find themselves caught up in a series of comic mishaps."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 68
-    },
-    {
-      "showId": "2956699",
-      "imdbId": "tt14173900",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81312464",
-      "title": {
-        "de": "सोशल करंसी",
-        "en": "Social Currency"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Reality",
-          "en": "Reality"
-        }
-      ],
-      "rating": 36
-    },
-    {
-      "showId": "85448",
-      "imdbId": "tt6615648",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81471279",
-      "title": {
-        "de": "మను",
-        "en": "Manu"
-      },
-      "overview": {
-        "de": "",
-        "en": "Photographer Neela and artist Manu share a unique association - their relationship is the only bright spot in their lives and one that gives them hope. However,destiny has other ideas."
-      },
-      "releaseYear": 2018,
-      "genres": [
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 47
-    },
-    {
-      "showId": "27524413",
-      "imdbId": "tt38491456",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8dcd9835-20a2-4a5b-bf82-3ab97c01a6c6",
-      "title": {
-        "de": "ಮರಳಿ ಮನಸಾಗಿದೆ",
-        "en": "Marali Manasaagide"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "44294",
-      "imdbId": "tt4763642",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/80059047",
-      "title": {
-        "de": "로보카폴리",
-        "en": "Robocar Poli"
-      },
-      "overview": {
-        "de": "",
-        "en": "The super, transforming Robocar rescue team is here to rescue friend's in danger! The lively Brooms Town is surrounded by awe-inspiring mountains and is located near the ocean. It is where people and cars, each with unique personalities live. The town has it's share of small and big incidents. It is the super Robocar rescue team. The team comprise's Poli, the righteous leader and police car, Roi, the brave and loyal fire engine, Amber, the kind and smart ambulance, Helly, the witty helicopter, and Jene, the eccentric inventor and operator. This team shows up whenever there is a friend in need of help. They demonstrate great teamwork and wisdom to re'scue their friends. While watching how the Robocar rescue team help's others, children will learn rules that they should observe in daily life to stay safe. They learn the sense of happiness that one feel's from helping others and the importance of living in harmony with others.\n"
-      },
-      "releaseYear": 2011,
-      "genres": [
-        {
-          "de": "Abenteuer",
-          "en": "Adventure"
-        },
-        {
-          "de": "Animation",
-          "en": "Animation"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 50
     },
     {
       "showId": "51322",
@@ -53881,31 +51492,6 @@
       "rating": 55
     },
     {
-      "showId": "27758797",
-      "imdbId": "tt36646963",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.404999a6-c874-46ea-b1e4-b3fe01da355d",
-      "title": {
-        "de": "最強新コンビ決定戦THEゴールデンコンビ",
-        "en": "THE GOLDEN COMBI"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "7912998",
       "imdbId": "tt28700955",
       "provider": "prime",
@@ -53929,64 +51515,6 @@
         }
       ],
       "rating": 51
-    },
-    {
-      "showId": "27525836",
-      "imdbId": "tt30768979",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": true,
-      "link": "https://www.netflix.com/title/83072510",
-      "title": {
-        "de": "Aadarsha Kutumbam House No: 47 - AK47",
-        "en": "Aadarsha Kutumbam House No: 47 - AK47"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 50
-    },
-    {
-      "showId": "27763062",
-      "imdbId": "tt29703146",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b1ecb062-9529-402c-9d29-b2a456ec5720",
-      "title": {
-        "de": "Amazing - Fabio de Luigi",
-        "en": "Amazing - Fabio de Luigi"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "92576",
@@ -54101,97 +51629,6 @@
       "rating": null
     },
     {
-      "showId": "24601980",
-      "imdbId": "tt37281055",
-      "provider": "disney",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://www.disneyplus.com/browse/entity-3312bfdb-75bc-41a8-b5af-49ab5f49a804",
-      "title": {
-        "de": "Buddy",
-        "en": "Buddy"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Fantasy",
-          "en": "Fantasy"
-        },
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 40
-    },
-    {
-      "showId": "5686",
-      "imdbId": "tt4513674",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5680e97-fc99-4519-a753-2dd72260a2b4",
-      "title": {
-        "de": "Café Society",
-        "en": "Café Society"
-      },
-      "overview": {
-        "de": "",
-        "en": "Set in the 1930s, CAFÉ SOCIETY follows Bobby (Jesse Eisenberg) to Hollywood where he falls in love, and New York where he is swept up in the glamour of high society nightclub life."
-      },
-      "releaseYear": 2016,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 65
-    },
-    {
-      "showId": "18875870",
-      "imdbId": "tt21397766",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4594c948-7df6-48c4-ae5d-a22f3a15c6ec",
-      "title": {
-        "de": "Chasing the Ghost",
-        "en": "Chasing the Ghost"
-      },
-      "overview": {
-        "de": "",
-        "en": "About to enter rehab, a drug-addled ER doctor is cursed by a sinister force that forces him to find a way to stay high or his loved ones will die."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 41
-    },
-    {
       "showId": "5308",
       "imdbId": "tt0109424",
       "provider": "prime",
@@ -54223,31 +51660,6 @@
         }
       ],
       "rating": 75
-    },
-    {
-      "showId": "24594479",
-      "imdbId": "tt6278880",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.729a601a-77f2-4c3e-bb2a-8fe7ac201938",
-      "title": {
-        "de": "Dead Star",
-        "en": "Dead Star"
-      },
-      "overview": {
-        "de": "",
-        "en": "Claudio Nervi, an eccentric film director, and Lucia Neve, a disillusioned producer, are searching for a new actress who can help save their latest film project, which is rapidly falling apart. During a meeting with one of the most promising candidates, Stella, a young woman, reveals that the script closely mirrors a story she knows all too well: her own death."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 52
     },
     {
       "showId": "15841581",
@@ -54305,7 +51717,7 @@
           "en": "Romance"
         }
       ],
-      "rating": null
+      "rating": 59
     },
     {
       "showId": "27784580",
@@ -54334,65 +51746,7 @@
           "en": "Comedy"
         }
       ],
-      "rating": null
-    },
-    {
-      "showId": "10735913",
-      "imdbId": "tt29902854",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1bb26e87-a788-4ce8-af2e-e757978a1041",
-      "title": {
-        "de": "Estela",
-        "en": "House by the Lake"
-      },
-      "overview": {
-        "de": "",
-        "en": "A couple moves to a secluded lakeside home to start a family, but a ghostly child haunting the house is desperate for a mother’s love."
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 47
-    },
-    {
-      "showId": "17336096",
-      "imdbId": "tt36188455",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38b3b219-a7d7-4396-b9ca-13bf1ae417ca",
-      "title": {
-        "de": "Finding Me",
-        "en": "Finding Me"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 48
+      "rating": 44
     },
     {
       "showId": "4913",
@@ -54636,7 +51990,7 @@
           "en": "Drama"
         }
       ],
-      "rating": null
+      "rating": 62
     },
     {
       "showId": "6751972",
@@ -54736,118 +52090,6 @@
         }
       ],
       "rating": 30
-    },
-    {
-      "showId": "98813",
-      "imdbId": "tt1815849",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eac81d3e-5a67-4857-8dc7-e97d145bf6c0",
-      "title": {
-        "de": "Native",
-        "en": "Native"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2011,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 52
-    },
-    {
-      "showId": "24862515",
-      "imdbId": "tt39751490",
-      "provider": "netflix",
-      "showType": "series",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/82044873",
-      "title": {
-        "de": "Paskong Pinoy",
-        "en": "A Filipino Christmas"
-      },
-      "overview": {
-        "de": "Ein Wiedersehen in Boracay, eine Büroromanze, eine Verwechslung und eine Fehde unter Schwestern: vier Geschichten über Liebe, Familie und philippinische Weihnachten.",
-        "en": "A reunion in Boracay, an office romance, mistaken identities and feuding sisters — four stories that capture love, family and a Filipino Christmas."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "6092358",
-      "imdbId": "tt28759279",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4c73fcaf-7b4a-495a-9c9e-60b051cf0310",
-      "title": {
-        "de": "Please",
-        "en": "Please"
-      },
-      "overview": {
-        "de": "",
-        "en": "After a long history of dealing with men who have hurt her, Daylen puts her foot down and vows to take down anyone that doesn't treat her right."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 48
-    },
-    {
-      "showId": "24977428",
-      "imdbId": "tt41214317",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5561c545-e637-4b05-ad3c-a1e727a44127",
-      "title": {
-        "de": "Poon",
-        "en": "The Hallowed"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "49361",
@@ -55045,31 +52287,6 @@
       "rating": null
     },
     {
-      "showId": "27775371",
-      "imdbId": "tt27336198",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1030d2d6-a8ca-4b64-9b22-78a7889331b0",
-      "title": {
-        "de": "The Kujus Again",
-        "en": "The Kujus Again"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "157440",
       "imdbId": "tt4839458",
       "provider": "prime",
@@ -55093,35 +52310,6 @@
         }
       ],
       "rating": 51
-    },
-    {
-      "showId": "26351847",
-      "imdbId": "tt27557561",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dccd3939-1152-474c-84d6-31af5e0af353",
-      "title": {
-        "de": "The Snare",
-        "en": "The Snare"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "9677271",
@@ -55414,39 +52602,6 @@
       "rating": 48
     },
     {
-      "showId": "24601845",
-      "imdbId": "tt35512499",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/83198436",
-      "title": {
-        "de": "7 Dogs",
-        "en": "7 Dogs"
-      },
-      "overview": {
-        "de": "Als ein berüchtigtes Syndikat eine gefährliche neue Droge in Umlauf bringt, schließt ein Interpol-Agent einen riskanten Pakt mit einem Ex-Mitglied, um die Bande zu zerschlagen.",
-        "en": "When a notorious crime syndicate unleashes a dangerous new drug, an Interpol agent forms a risky alliance with a former member to bring down the gang."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 56
-    },
-    {
       "showId": "5036153",
       "imdbId": "tt21916652",
       "provider": "prime",
@@ -55681,35 +52836,6 @@
         }
       ],
       "rating": 46
-    },
-    {
-      "showId": "36798",
-      "imdbId": "tt12578564",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.71494138-23d7-4573-8d57-8b8d02d17d1e",
-      "title": {
-        "de": "Bergen",
-        "en": "Bergen"
-      },
-      "overview": {
-        "de": "",
-        "en": "A biographical story about Bergen, a cult  arabesque singer in Turkey and a victim of domestic violence. She divorced her husband but never managed to cut him off her life. He disfigured her by throwing acid to her face and eventually killed ker at the age of 30 and on the peak of her career."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Musik",
-          "en": "Music"
-        }
-      ],
-      "rating": 66
     },
     {
       "showId": "27519960",
@@ -56014,39 +53140,6 @@
       "rating": null
     },
     {
-      "showId": "25414377",
-      "imdbId": "tt27050858",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/83074116",
-      "title": {
-        "de": "Drishyam: The Conclusion",
-        "en": "Drishyam: The Conclusion"
-      },
-      "overview": {
-        "de": "Als neue Beweise Vijay Salgaonkars lange gehütetes Geheimnis zu lüften drohen, muss er neue Wege finden, der Polizei zu entkommen und seine Familie zu schützen.",
-        "en": "As fresh evidence threatens to expose Vijay Salgaonkar's long-buried secret, he must find new ways to evade the police and protect his family."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        }
-      ],
-      "rating": 59
-    },
-    {
       "showId": "246988",
       "imdbId": "tt0073116",
       "provider": "prime",
@@ -56130,56 +53223,6 @@
       "rating": 44
     },
     {
-      "showId": "21128155",
-      "imdbId": "tt35261069",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4df08357-93a2-4647-9b8d-df0b95c3afa2",
-      "title": {
-        "de": "Filmmaker",
-        "en": "Filmmaker"
-      },
-      "overview": {
-        "de": "George, ein junger, mittelloser Filmemacher, versucht, seinen ersten Spielfilm zu finanzieren. Es ist eine Überlebensgeschichte während des Vietnamkriegs, gedreht im Dschungel. Zwischen Gelegenheitsjobs und dem Druck seines Umfelds will er seinen Film vor seinem 26. Geburtstag fertigstellen. Er ist bereit, alles zu tun, um seinen Traum zu verwirklichen, und setzt alles aufs Spiel.",
-        "en": "A penniless young filmmaker risks everything to finance and finish his ambitious Vietnam jungle survival film before age twenty-six."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Abenteuer",
-          "en": "Adventure"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "27718982",
-      "imdbId": "tt39367834",
-      "provider": "disney",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://www.disneyplus.com/browse/entity-60fd7130-dca6-4d2f-99a2-bdfa0accbf81",
-      "title": {
-        "de": "Finally",
-        "en": "Finally"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "143574",
       "imdbId": "tt0183142",
       "provider": "prime",
@@ -56203,31 +53246,6 @@
         }
       ],
       "rating": 27
-    },
-    {
-      "showId": "14368081",
-      "imdbId": "tt33523379",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aff59e97-16e4-40bf-a66e-96ae489b3a07",
-      "title": {
-        "de": "Hidden Truths",
-        "en": "Hidden Truths"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "114567",
@@ -56282,31 +53300,6 @@
         }
       ],
       "rating": 53
-    },
-    {
-      "showId": "216334",
-      "imdbId": "tt4619556",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dcfadf83-9f0e-417c-be3f-22f146eefc73",
-      "title": {
-        "de": "Ik ben Alice",
-        "en": "Alice Cares"
-      },
-      "overview": {
-        "de": "",
-        "en": "A pilot program designed to allay a loneliness epidemic among seniors sends a humanoid robot companion to three women in assisted living facilities."
-      },
-      "releaseYear": 2015,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 55
     },
     {
       "showId": "7853162",
@@ -56551,7 +53544,7 @@
           "en": "Family"
         }
       ],
-      "rating": null
+      "rating": 58
     },
     {
       "showId": "8952442",
@@ -56692,7 +53685,7 @@
           "en": "Drama"
         }
       ],
-      "rating": null
+      "rating": 61
     },
     {
       "showId": "2765",
@@ -56869,35 +53862,6 @@
       "rating": 52
     },
     {
-      "showId": "2093694",
-      "imdbId": "tt23136186",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.94816cc2-939f-4a61-9bc5-628ef7e9a7de",
-      "title": {
-        "de": "Sewu Dino",
-        "en": "A Thousand Days"
-      },
-      "overview": {
-        "de": "Um die Behandlung ihres Vaters zu finanzieren, arbeitet Sri als Dienstmädchen für die Familie Atmodjo. Sie entdeckt jedoch ein dunkles Geheimnis und ist gezwungen, ein schreckliches Ritual an Della Atmodjo, einem Opfer schwarzer Magie, durchzuführen. Sri kann nicht entkommen, da ihr Leben auf dem Spiel steht.",
-        "en": "In order to finance her father's treatment, Sri works as a maid for the Atmodjo Family. However, she uncovers a dark secret and is compelled to perform a horrifying ritual on Della Atmodjo, a victim of black magic. Sri cannot escape as her life is at stake."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 62
-    },
-    {
       "showId": "49430",
       "imdbId": "tt0429032",
       "provider": "prime",
@@ -56925,26 +53889,6 @@
         }
       ],
       "rating": 60
-    },
-    {
-      "showId": "258876",
-      "imdbId": "tt0148872",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.491a7c5a-3c43-4806-9c52-5c0a3ff04a0f",
-      "title": {
-        "de": "Sing as You Swing",
-        "en": "Sing as You Swing"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 1937,
-      "genres": [],
-      "rating": 50
     },
     {
       "showId": "3275",
@@ -57005,31 +53949,6 @@
       "rating": 44
     },
     {
-      "showId": "325133",
-      "imdbId": "tt0028289",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.39d49d01-8612-427c-8ec2-b3dbc2453615",
-      "title": {
-        "de": "Southern Roses",
-        "en": "Southern Roses"
-      },
-      "overview": {
-        "de": "",
-        "en": "1936. A mix-up involving Mr. Higgins (George Robey), who mistakenly believes that Mary Roland (Gina Malo) is engaged to his son, while the real romantic interests are different. The film features dance spectacles and comedic situations as the characters navigate their relationships and misunderstandings."
-      },
-      "releaseYear": 1936,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 37
-    },
-    {
       "showId": "4820894",
       "imdbId": "tt21105638",
       "provider": "prime",
@@ -57086,106 +54005,6 @@
         }
       ],
       "rating": null
-    },
-    {
-      "showId": "244123",
-      "imdbId": "tt0150466",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad99b2b3-7163-496e-bdef-373518bb3ed6",
-      "title": {
-        "de": "The End of Arthur's Marriage",
-        "en": "The End of Arthur's Marriage"
-      },
-      "overview": {
-        "de": "",
-        "en": "A simple-minded man on the outs with his wife and her family must take a large amount of his father-in-law's hard-earned money to buy a house, in the belief that home-ownership will make him responsible and respectable. Instead, he throws it away on a mad spending spree with his daughter."
-      },
-      "releaseYear": 1965,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 52
-    },
-    {
-      "showId": "27775888",
-      "imdbId": "tt23986962",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.57e68527-a778-49a1-abf1-5845b2d88428",
-      "title": {
-        "de": "The Lost Salmon",
-        "en": "The Lost Salmon"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "205614",
-      "imdbId": "tt0031702",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.59ff8a3b-aa9f-435d-a10d-ab0d762b9f40",
-      "title": {
-        "de": "The Mysterious Mr. Davis",
-        "en": "The Mysterious Mr. Davis"
-      },
-      "overview": {
-        "de": "",
-        "en": "1940. A man, down on his luck, invents a business partner and build an aura around him that leads to opportunities and complications in equal measure."
-      },
-      "releaseYear": 1939,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 43
-    },
-    {
-      "showId": "18841572",
-      "imdbId": "tt18399030",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.63fe0798-b92c-4969-b107-b16cb19debba",
-      "title": {
-        "de": "The Mystery of Mr. E",
-        "en": "The Mystery of Mr. E"
-      },
-      "overview": {
-        "de": "Die Zwillingsbrüder John und George Danes werden von einem Fremden besucht, der weiß, wohin sie wollen, sich als „der Mörder\" ausgibt und dann verschwindet. Bei der Ankunft dauert es nicht lange, bis ein Gast unter mysteriösen Umständen tot aufgefunden wird.",
-        "en": "Upon the arrival of the twins at Idlewyld House, claims of no murder to investigate abound until a corpse emerges, defying everyone's assumptions."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": 49
     },
     {
       "showId": "16694541",
@@ -57271,31 +54090,6 @@
       "rating": 47
     },
     {
-      "showId": "241847",
-      "imdbId": "tt0196077",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.571b287a-0628-4f40-8da4-00e72605d330",
-      "title": {
-        "de": "Two on the Tiles",
-        "en": "Two on the Tiles"
-      },
-      "overview": {
-        "de": "",
-        "en": "1951. A smarmy butler blackmails his two employers after they both make minor indiscretions."
-      },
-      "releaseYear": 1951,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 48
-    },
-    {
       "showId": "27784416",
       "imdbId": "tt50307351",
       "provider": "netflix",
@@ -57318,7 +54112,7 @@
           "en": "Documentary"
         }
       ],
-      "rating": null
+      "rating": 63
     },
     {
       "showId": "247473",
@@ -57587,7 +54381,7 @@
           "en": "Comedy"
         }
       ],
-      "rating": null
+      "rating": 56
     },
     {
       "showId": "365738",
@@ -58012,31 +54806,6 @@
       "rating": 47
     },
     {
-      "showId": "90732",
-      "imdbId": "tt0027087",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-29",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70a15c60-e568-4a95-b73d-d4343469f42e",
-      "title": {
-        "de": "Abenteuer in Texas",
-        "en": "Texas Terror"
-      },
-      "overview": {
-        "de": "",
-        "en": "Believing he has killed his best friend by accident, a sheriff gives up his badge and seeks solitude as a prospector. But soon he learns the truth about the shooting."
-      },
-      "releaseYear": 1935,
-      "genres": [
-        {
-          "de": "Western",
-          "en": "Western"
-        }
-      ],
-      "rating": 49
-    },
-    {
       "showId": "18862498",
       "imdbId": "tt15170090",
       "provider": "prime",
@@ -58060,35 +54829,6 @@
         }
       ],
       "rating": null
-    },
-    {
-      "showId": "183465",
-      "imdbId": "tt8890058",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-29",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dcb73e15-6b78-27b4-80ce-65f4613d0ccf",
-      "title": {
-        "de": "Angelfish",
-        "en": "Angelfish"
-      },
-      "overview": {
-        "de": "",
-        "en": "Set in the Bronx in 1993, this is the story of a high school dropout who falls for a young woman who’s dealing with complicated family issues."
-      },
-      "releaseYear": 2019,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 48
     },
     {
       "showId": "22078",
@@ -58176,35 +54916,6 @@
         }
       ],
       "rating": 55
-    },
-    {
-      "showId": "68439",
-      "imdbId": "tt1342378",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-29",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7e8d100f-51bf-4fa9-911c-00a552048428",
-      "title": {
-        "de": "Das Mädchen",
-        "en": "The Girl"
-      },
-      "overview": {
-        "de": "Die Welt ist im Jahr 2033 nach einem großen Meteoriteneinschlag eine große Wüste. Die Wasservorräte werden von dem Konzern Water and Power kontrolliert. Deren Soldaten überfallen die Siedlung, in der Rebecca lebt. Nur sie und das kleine Mädchen Sam überleben. Sie werden gefangengenommen und in ein Arbeitslager geschickt. Rebecca kann fliehen und versucht nun Sam zu retten.",
-        "en": "A renegade takes on the controller of the world's water supply on a post-apocalyptic desert Earth."
-      },
-      "releaseYear": 2009,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Familie",
-          "en": "Family"
-        }
-      ],
-      "rating": 58
     },
     {
       "showId": "201291",
@@ -58461,32 +55172,7 @@
           "en": "Romance"
         }
       ],
-      "rating": null
-    },
-    {
-      "showId": "230388",
-      "imdbId": "tt2445032",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-29",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.347f8770-91e4-4529-b4be-9961c8872ae2",
-      "title": {
-        "de": "Junge für alles",
-        "en": "Boy"
-      },
-      "overview": {
-        "de": "",
-        "en": "Boy, an 11-year-old Michael Jackson fanatic, is left in charge of his brother and cousins when their Nana leaves town for a funeral. When Boy's deadbeat dad suddenly turns up out of nowhere, the summer of '84 is turned upside down. As treasure hunts, fistfights, and fallouts ensue, Boy struggles to understand why his dad left in the first place. Directed by and starring Taika Waititi."
-      },
-      "releaseYear": 2012,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        }
-      ],
-      "rating": 54
+      "rating": 65
     },
     {
       "showId": "141355",
@@ -58679,26 +55365,6 @@
         "en": ""
       },
       "releaseYear": 1991,
-      "genres": [],
-      "rating": null
-    },
-    {
-      "showId": "21427032",
-      "imdbId": "tt32134140",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-29",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c31a25eb-3357-403a-96c0-ff03cdb64fba",
-      "title": {
-        "de": "ดรีม!",
-        "en": "Dream!"
-      },
-      "overview": {
-        "de": "Die zehnjährige Waise Lek flieht vor ihrem gewalttätigen Stiefvater und durchquert auf der Suche nach einer Familie ein ganzes Land - in Begleitung einer einbeinigen Puppe. Ein opulenter, herzerwärmender Weihnachtsfilm als Musical, mit 18 originären Liedern und einer vollständigen orchestralen Filmmusik.",
-        "en": "Orphaned ten-year-old Lek flees her violent stepfather and crosses an entire country searching for a family, with only a one-legged doll for company. A lavish, big-hearted Christmas movie musical with 18 original songs and a full orchestral score."
-      },
-      "releaseYear": 2025,
       "genres": [],
       "rating": null
     },
@@ -58931,35 +55597,6 @@
       "rating": 27
     },
     {
-      "showId": "13209",
-      "imdbId": "tt11260832",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.687c9016-fdf7-4477-abac-215e2a6e0de6",
-      "title": {
-        "de": "Bell Bottom",
-        "en": "Bell Bottom"
-      },
-      "overview": {
-        "de": "",
-        "en": "By the early ‘80s India had already witnessed multiple airplane hijacks. In 1984, the country was made to face another such challenge. BellBottom, a RAW Agent played by Akshay Kumar, sees through the plan and thus begins India's first overseas covert operation. An operation, lead by a forgotten hero, that went on to create one of the most defining moments for India."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 61
-    },
-    {
       "showId": "2543",
       "imdbId": "tt0359013",
       "provider": "rtl",
@@ -59073,7 +55710,7 @@
           "en": "Documentary"
         }
       ],
-      "rating": null
+      "rating": 49
     },
     {
       "showId": "112447",
@@ -59132,31 +55769,6 @@
         }
       ],
       "rating": 60
-    },
-    {
-      "showId": "24670245",
-      "imdbId": "tt38119340",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e26918b4-03b8-4ece-84f2-ad4c860cbae7",
-      "title": {
-        "de": "Da cosa nasce cosa",
-        "en": "From One Thing Comes Another"
-      },
-      "overview": {
-        "de": "",
-        "en": "Antonio Schiattaro, a traditional dairy entrepreneur from Caserta, sees his world turned upside down when his youngest daughter falls in love with Albert, a boy from South Tyrol. Between Merano and Villa Literno, cultural clashes and family bonds intertwine in a moving story about love, tradition, and the courage to change. A universal tale with deep Italian roots."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "115947",
@@ -59281,31 +55893,6 @@
         }
       ],
       "rating": 54
-    },
-    {
-      "showId": "19095714",
-      "imdbId": "tt8688710",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9ee3ad46-460f-4002-986d-10ffb6e05172",
-      "title": {
-        "de": "Degošais",
-        "en": "Eliyahu Rips: The Burning"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2016,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
     },
     {
       "showId": "14092",
@@ -59594,31 +56181,6 @@
       "rating": 51
     },
     {
-      "showId": "174211",
-      "imdbId": "tt7008412",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0cca5147-79e3-4e6e-b1fe-92f3c33b80b5",
-      "title": {
-        "de": "Expiry",
-        "en": "Expiry"
-      },
-      "overview": {
-        "de": "",
-        "en": "As citizens of a dystopian society that controls relationships, a young couple wakes up one morning to learn they are forbidden from physical contact."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Science-Fiction",
-          "en": "Science Fiction"
-        }
-      ],
-      "rating": 35
-    },
-    {
       "showId": "27719007",
       "imdbId": "tt43677787",
       "provider": "disney",
@@ -59645,7 +56207,7 @@
           "en": "Comedy"
         }
       ],
-      "rating": null
+      "rating": 59
     },
     {
       "showId": "14625218",
@@ -59842,31 +56404,6 @@
       "rating": 56
     },
     {
-      "showId": "27759068",
-      "imdbId": "tt34384787",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8a2748a1-ba06-42c6-ad5b-96d636dad1ef",
-      "title": {
-        "de": "Hotel Palanca",
-        "en": "Hotel Palanca"
-      },
-      "overview": {
-        "de": "Die Geschichte spielt in einem geheimnisvollen Hotel, in dem sich der Alltag nach der Ankunft eines rätselhaften Gastes völlig verändert. Diese Figur hütet ein uraltes Geheimnis und hat eine klare Mission: einen wertvollen, versteckten Schatz zu finden. Die Handlung verbindet verbotene Geheimnisse, Spannungen zwischen Figuren wie Keza und Nestor sowie eine Atmosphäre voller Intrigen.",
-        "en": "Die Geschichte spielt in einem geheimnisvollen Hotel, in dem sich der Alltag nach der Ankunft eines rätselhaften Gastes völlig verändert. Diese Figur hütet ein uraltes Geheimnis und hat eine klare Mission: einen wertvollen, versteckten Schatz zu finden. Die Handlung verbindet verbotene Geheimnisse, Spannungen zwischen Figuren wie Keza und Nestor sowie eine Atmosphäre voller Intrigen."
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "204566",
       "imdbId": "tt0081261",
       "provider": "prime",
@@ -59890,31 +56427,6 @@
         }
       ],
       "rating": 54
-    },
-    {
-      "showId": "63376",
-      "imdbId": "tt5719222",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ab92d80-92dc-bb10-338b-85597a86c97d",
-      "title": {
-        "de": "İkinci Şans",
-        "en": "Second Chance"
-      },
-      "overview": {
-        "de": "Zwei einsame und von Grund auf gegensätzliche Menschen begegnen sich: Yasemin, eine bildhübsche Mathematiklehrerin, und Cemal, der charismatische Besitzer eines Fleischrestaurants. Cemal ist unbändig, extrovertiert und sorgenlos – Yasemin hingegen ist, trotz harter Schale, scheu und zurückhaltend und trifft ihre Entscheidungen nach mathematischen Berechnungen. Da ist es nicht verwunderlich, dass sich die beiden zunächst nicht leiden können. Doch nach und nach erwächst aus ihren Streitereien eine große Liebe. Leicht werden sie es jedoch nicht haben, denn beide müssen erst einmal mit ihrer Vergangenheit abschließen.",
-        "en": "Two lonely people, worlds apart, cross each other's paths. One is Yasemin, a gorgeous woman who is a mathematics lecturer. And the other is a cool gourmand, owner of Cemal Et restaurant. Cemal is an unruly, outgoing, carefree man who is trying to escape from his past. Yasemin is trying to pick up the pieces of her life after making a wrong choice in her past. She has built thick walls around her."
-      },
-      "releaseYear": 2016,
-      "genres": [
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 55
     },
     {
       "showId": "100422",
@@ -60260,60 +56772,6 @@
       "rating": 58
     },
     {
-      "showId": "27773061",
-      "imdbId": "tt43754353",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0ad3219-a0a3-4b94-9c0f-ed37b8bae11b",
-      "title": {
-        "de": "Misión Delta",
-        "en": "Misión Delta"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2024,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "24861702",
-      "imdbId": "tt13652154",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.baeb6e89-8430-426e-a6a1-a5394ba3bcb8",
-      "title": {
-        "de": "Mouse",
-        "en": "Mouse"
-      },
-      "overview": {
-        "de": "Die Jagd auf einen menschlichen Prädator, der zu den ein Prozent der tödlichsten Psychopathen zählt, bringt das Leben zweier Menschen durcheinander: Jung Ba-reum, ein Beamter der Ortspolizei, der für seine guten Taten bekannt ist, und Ko Moo-chi, ein eigenwilliger Ermittler, der sich an dem Mörder seiner Eltern rächen will.",
-        "en": "1% of the deadliest psychopaths – the predators. Do they deserve to live in this society along with others?"
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 61
-    },
-    {
       "showId": "11807",
       "imdbId": "tt0386005",
       "provider": "prime",
@@ -60463,39 +56921,6 @@
       "rating": 55
     },
     {
-      "showId": "24859057",
-      "imdbId": "tt32324552",
-      "provider": "netflix",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://www.netflix.com/title/81900289",
-      "title": {
-        "de": "Ranabaali",
-        "en": "Ranabaali"
-      },
-      "overview": {
-        "de": "Inmitten einer Hungersnot in Südindien um 1870 trotzt ein rebellischer Krieger einem britischen Kommissar, um sein Volk zu schützen und gegen die Kolonialherrschaft zu kämpfen.",
-        "en": "During a colonial grain export drive, Ranabaali eases village hunger as officials route record shipments through Madras port."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Geschichte",
-          "en": "History"
-        }
-      ],
-      "rating": 58
-    },
-    {
       "showId": "27887219",
       "imdbId": "tt50366235",
       "provider": "netflix",
@@ -60642,7 +57067,7 @@
           "en": "Romance"
         }
       ],
-      "rating": null
+      "rating": 52
     },
     {
       "showId": "27764559",
@@ -60753,31 +57178,6 @@
       "rating": 28
     },
     {
-      "showId": "25896058",
-      "imdbId": "tt28511338",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2b923735-2097-42d8-9b35-5b2d7f936158",
-      "title": {
-        "de": "Stolen",
-        "en": "Stolen"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "16978476",
       "imdbId": "tt34402250",
       "provider": "prime",
@@ -60798,64 +57198,6 @@
         {
           "de": "Action",
           "en": "Action"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "27517853",
-      "imdbId": "tt48343927",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0b29e634-19de-4bb1-88b6-e84d35f359e0",
-      "title": {
-        "de": "The Boy Who Stole Billions?",
-        "en": "The Boy Who Stole Billions?"
-      },
-      "overview": {
-        "de": "Mit 30 führte Sam Bankman-Fried ein 32 Milliarden Dollar schweres Krypto-Imperium, bis er des Diebstahls von historischen 8 Milliarden Dollar an Kundengeldern überführt wurde. Erstmals erzählt er im Gefängnis seine Geschichte. War es Betrug oder entgleiste Risikofreude? Die Serie erforscht SBFs Turbo-Welt, seine Vertrauten und seine toxische Beziehung zu Freundin und CEO Caroline Ellison.",
-        "en": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison. Was it fraud, or risk outrunning his control? The series probes SBF's pressure-cooker world, inner circle, and toxic relationship with his CEO and girlfriend, Caroline Ellison."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "27784521",
-      "imdbId": "tt31501724",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a420edb6-e5f0-42fd-ba60-9f90bab0fa92",
-      "title": {
-        "de": "The Lost Generation",
-        "en": "The Lost Generation"
-      },
-      "overview": {
-        "de": "",
-        "en": "Amid vibrant bars and cafes, writer Jake Barnes is deeply in love with socialite Lady Brett Ashley in this modern take on The Sun Also Rises."
-      },
-      "releaseYear": 2025,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
         }
       ],
       "rating": null
@@ -61052,35 +57394,6 @@
       "rating": null
     },
     {
-      "showId": "5461107",
-      "imdbId": "tt28361249",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5761d760-c922-4cd0-a136-df65e182c1b8",
-      "title": {
-        "de": "Yule Log",
-        "en": "Yule Log"
-      },
-      "overview": {
-        "de": "",
-        "en": "A getaway at a secluded cabin turns into a fight to the death on the Night of Mothers for three friends who mistakenly awaken the curse of a witch."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 28
-    },
-    {
       "showId": "11255797",
       "imdbId": "tt32195076",
       "provider": "prime",
@@ -61163,31 +57476,6 @@
         {
           "de": "Romanze",
           "en": "Romance"
-        }
-      ],
-      "rating": null
-    },
-    {
-      "showId": "27777306",
-      "imdbId": "tt29276648",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-30",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b99c50e7-407c-43b6-9984-555d5c4d5145",
-      "title": {
-        "de": "余生，请多指教",
-        "en": "Please Enlighten Me"
-      },
-      "overview": {
-        "de": "Die Viertklässlerin Lin Zhi Xiao erreicht kurz vor ihrem Abschluss den Tiefpunkt. Ihr Vater wird wegen Krebs ins Krankenhaus eingeliefert, und sie hat keine andere Wahl, als die Chance aufzugeben, in einem angesehenen Unternehmen zu arbeiten. Alle ihre schönen Vorstellungen von Liebe und ihrer Zukunft werden in einem Augenblick zerstört.",
-        "en": "Die Viertklässlerin Lin Zhi Xiao erreicht kurz vor ihrem Abschluss den Tiefpunkt. Ihr Vater wird wegen Krebs ins Krankenhaus eingeliefert, und sie hat keine andere Wahl, als die Chance aufzugeben, in einem angesehenen Unternehmen zu arbeiten. Alle ihre schönen Vorstellungen von Liebe und ihrer Zukunft werden in einem Augenblick zerstört."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
         }
       ],
       "rating": null

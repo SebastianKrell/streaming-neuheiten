@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "generatedAt": "2026-10-04T11:03:06.887Z",
+  "generatedAt": "2026-12-22T12:53:52.429Z",
   "entries": [
     {
       "showId": "9988",
@@ -958,31 +958,6 @@
         }
       ],
       "rating": 49
-    },
-    {
-      "showId": "2094480",
-      "imdbId": "tt21993368",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-09-01",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d24767e6-ff66-4877-9042-a909baa6fc70",
-      "title": {
-        "de": "Piet's Sake",
-        "en": "Piet's Sake"
-      },
-      "overview": {
-        "de": "",
-        "en": "A white employer swapping identities with his Black employee to experience each other’s lives and whatever blessings and burdens they bring with. Wearing each other’s skins so to speak, fully immerses them into each other’s worlds and gives each one of them a unique and insightful perspective of what really matters and what it takes to meet each other half way."
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 42
     },
     {
       "showId": "11709",
@@ -2536,31 +2511,6 @@
         }
       ],
       "rating": 44
-    },
-    {
-      "showId": "332574",
-      "imdbId": "tt4068106",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-09-01",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0a3ed16e-3ff7-4a26-ad4b-8ff491bc56c0",
-      "title": {
-        "de": "ヒガンバナ～女たちの犯罪ファイル",
-        "en": "Higanbana - Women's Crime File (Higanbana: Onnatachi no Hanzai Fairu)"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2014,
-      "genres": [
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        }
-      ],
-      "rating": 39
     },
     {
       "showId": "21276",
@@ -4161,35 +4111,6 @@
         }
       ],
       "rating": 64
-    },
-    {
-      "showId": "92657",
-      "imdbId": "tt0096465",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-09-03",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6d5ee7a-cc06-46b6-a6fc-a27f25290b96",
-      "title": {
-        "de": "Lost World - Die letzte Kolonie",
-        "en": "World Gone Wild"
-      },
-      "overview": {
-        "de": "",
-        "en": "The 21st century... after the nuclear holocaust. Plunderers threaten the non-desert oasis of Lost Wells, which is inhabited by a group of flower children. Who will save these \"villagers?\""
-      },
-      "releaseYear": 1987,
-      "genres": [
-        {
-          "de": "Action",
-          "en": "Action"
-        },
-        {
-          "de": "Science-Fiction",
-          "en": "Science Fiction"
-        }
-      ],
-      "rating": 51
     },
     {
       "showId": "70319",
@@ -12839,39 +12760,6 @@
       "rating": 68
     },
     {
-      "showId": "26597015",
-      "imdbId": "tt44600168",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-09-25",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a97f6bcd-f731-431d-a5b0-20e496f95dba",
-      "title": {
-        "de": "Catedrales",
-        "en": "Cathedrals"
-      },
-      "overview": {
-        "de": "A 17-year-old girl is found burned and dismembered in an empty lot in a middle-class neighborhood of Santiago, Chile. Due to police negligence, the crime goes unpunished until thirty years later, when the family manages to piece together the murder puzzle, revealing a forbidden relationship and a cruel truth.",
-        "en": "A 17-year-old girl is found burned and dismembered in an empty lot in a middle-class neighborhood of Santiago, Chile. Due to police negligence, the crime goes unpunished until thirty years later, when the family manages to piece together the murder puzzle, revealing a forbidden relationship and a cruel truth."
-      },
-      "releaseYear": 2026,
-      "genres": [
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 60
-    },
-    {
       "showId": "102",
       "imdbId": "tt0102926",
       "provider": "prime",
@@ -16386,35 +16274,6 @@
         }
       ],
       "rating": 64
-    },
-    {
-      "showId": "64155",
-      "imdbId": "tt0150176",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-09-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2a9f7c1-a246-a9b7-6775-90990070cbe8",
-      "title": {
-        "de": "Coming Soon - Kommt sie, kommt sie nicht?",
-        "en": "Coming Soon"
-      },
-      "overview": {
-        "de": "",
-        "en": "At a Manhattan prep school, three wealthy young women are determined to find love and better sex when they learn that one of them has never orgasmed."
-      },
-      "releaseYear": 1999,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 47
     },
     {
       "showId": "116281",
@@ -20054,31 +19913,6 @@
       "rating": 63
     },
     {
-      "showId": "5049140",
-      "imdbId": "tt27860430",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-09-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cc8110c5-66d4-4307-94fa-b486ac428780",
-      "title": {
-        "de": "Kisah Tanah Jawa: Pocong Gundul",
-        "en": "Kisah Tanah Jawa: Pocong Gundul"
-      },
-      "overview": {
-        "de": "",
-        "en": "Hao's retrocognition ability, which he used to save a girl named Sari, made him the target of terrifying ghostly figure known as Pocong Gundul"
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        }
-      ],
-      "rating": 55
-    },
-    {
       "showId": "124363",
       "imdbId": "tt0107427",
       "provider": "prime",
@@ -23621,35 +23455,6 @@
       "rating": 46
     },
     {
-      "showId": "25887499",
-      "imdbId": "tt21334750",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-09-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e5fb7f3c-a6fa-4578-8288-a77d20eaa7c2",
-      "title": {
-        "de": "The Wife",
-        "en": "The Wife"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": null
-    },
-    {
       "showId": "18981223",
       "imdbId": "tt10470064",
       "provider": "prime",
@@ -25112,35 +24917,6 @@
       "rating": 62
     },
     {
-      "showId": "57904",
-      "imdbId": "tt0207251",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-09-26",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1c02ba7e-3846-4923-821c-2f62e59dbecf",
-      "title": {
-        "de": "星の金貨",
-        "en": "Heaven's Coin"
-      },
-      "overview": {
-        "de": "",
-        "en": "Heaven's Coin is a story of pure love between a girl who faces life bravely and joyfully with her innate emotional strength and liveliness despite her hearing and speech impairment and a man who has lost his memory of her whom he loves. (C)NTV"
-      },
-      "releaseYear": 1995,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Romanze",
-          "en": "Romance"
-        }
-      ],
-      "rating": 54
-    },
-    {
       "showId": "25695",
       "imdbId": "tt9109776",
       "provider": "prime",
@@ -26452,35 +26228,6 @@
         }
       ],
       "rating": 42
-    },
-    {
-      "showId": "1470172",
-      "imdbId": "tt12840422",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-09-27",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2a255f7-b35d-4f55-8033-2d0070f48694",
-      "title": {
-        "de": "Exhibit #8",
-        "en": "Exhibit #8"
-      },
-      "overview": {
-        "de": "",
-        "en": "In search of her missing brother in the Netherlands, a Bosnian refugee teams up with a documentary filmmaker. Together they unearth a dark conspiracy."
-      },
-      "releaseYear": 2022,
-      "genres": [
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 49
     },
     {
       "showId": "14625654",

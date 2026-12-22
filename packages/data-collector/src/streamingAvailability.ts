@@ -24,6 +24,14 @@ export interface RawChange {
   link?: string | null;
 }
 
+/** Sprachangaben je Streaming-Option; Sprachcodes nach ISO 639-2 (z. B. `deu`). */
+export interface RawStreamingOption {
+  service?: { id?: string };
+  type?: string;
+  audios?: { language?: string }[];
+  subtitles?: { locale?: { language?: string } }[];
+}
+
 export interface RawShow {
   id: string;
   imdbId?: string | null;
@@ -35,6 +43,8 @@ export interface RawShow {
   firstAirYear?: number | null;
   rating?: number | null;
   genres?: { id?: string | number; name?: string }[];
+  /** Nach Ländercode gruppiert, z. B. `de`. */
+  streamingOptions?: Record<string, RawStreamingOption[]>;
 }
 
 interface ChangesResponse {

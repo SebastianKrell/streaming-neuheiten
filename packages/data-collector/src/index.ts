@@ -56,6 +56,30 @@ const UPCOMING_INTERVAL_DAYS = 2;
  */
 const RELEVANT_OPTION_TYPES = new Set(['subscription']);
 
+/** ISO-639-2-Codes für Deutsch (bibliographisch und terminologisch) plus ISO 639-1. */
+const GERMAN_LANGUAGE_CODES = new Set(['deu', 'ger', 'de']);
+
+type GermanAvailability = 'german' | 'foreign' | 'unknown';
+
+/**
+ * Prüft, ob ein Titel beim Anbieter mit deutschem Ton oder deutschen
+ * Untertiteln läuft. Prime Video DE führt viele reine OV-Uploads, die
+ * sonst die Liste dominieren. Fehlen Sprachangaben, bleibt der Titel drin.
+ */
+function germanAvailability(show: RawShow | undefined, provider: string | undefined): GermanAvailability {
+  const options = (show?.streamingOptions?.de ?? []).filter(
+    (option) => option.service?.id === provider && RELEVANT_OPTION_TYPES.has(option.type ?? ''),
+  );
+  const languages = options.flatMap((option) => [
+    ...(option.audios ?? []).map((audio) => audio.language),
+    ...(option.subtitles ?? []).map((subtitle) => subtitle.locale?.language),
+  ]);
+  if (languages.length === 0) return 'unknown';
+  return languages.some((language) => GERMAN_LANGUAGE_CODES.has(language?.toLowerCase() ?? ''))
+    ? 'german'
+    : 'foreign';
+}
+
 const BERLIN_DATE = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Europe/Berlin',
   year: 'numeric',
@@ -162,18 +186,29 @@ async function collect(
     );
   }
 
-  const entries = german.changes
-    .map((change) =>
-      toEntry(change, german.shows.get(change.showId), english.get(change.showId), changeType === 'upcoming'),
-    )
-    .filter((entry): entry is Entry => entry !== null);
+  const entries: Entry[] = [];
+  let foreign = 0;
+  let unknown = 0;
+  for (const change of german.changes) {
+    const show = german.shows.get(change.showId);
+    const entry = toEntry(change, show, english.get(change.showId), changeType === 'upcoming');
+    if (!entry) continue;
+    const availability = germanAvailability(show, entry.provider);
+    if (availability === 'foreign') {
+      foreign += 1;
+      continue;
+    }
+    if (availability === 'unknown') unknown += 1;
+    entries.push(entry);
+  }
 
   const timestamps = german.changes
     .map((change) => change.timestamp)
     .filter((value): value is number => typeof value === 'number');
 
   console.log(
-    `[${changeType}] ${german.changes.length} Änderungen, davon ${entries.length} relevant`,
+    `[${changeType}] ${german.changes.length} Änderungen, davon ${entries.length} relevant ` +
+      `(${foreign} ohne deutschen Ton/Untertitel verworfen, ${unknown} ohne Sprachangaben behalten)`,
   );
 
   return {

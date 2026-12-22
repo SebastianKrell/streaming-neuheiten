@@ -9,7 +9,12 @@ on:
     # holt die Kulanztage (GRACE_DAYS) erneut, bei täglichen Läufen also jeden
     # Tag mehrfach. Am Monatswechsel liegen einmal nur 1–2 Tage dazwischen.
     - cron: '0 5 */3 * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      recheck:
+        description: 'Volles 31-Tage-Fenster neu holen und verworfene Titel aus dem Archiv entfernen (teuer)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,6 +45,7 @@ jobs:
         if: github.event_name != 'push'
         env:
           STREAMING_API_KEY: ${{ secrets.STREAMING_API_KEY }}
+          RECHECK: ${{ inputs.recheck }}
         run: npm run collect
 
       - name: Commit updated data

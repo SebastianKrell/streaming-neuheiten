@@ -43,7 +43,7 @@ export async function listArchivedMonths(): Promise<string[]> {
 }
 
 /** Ein Eintrag ist eindeutig über Titel + Anbieter innerhalb eines Monats. */
-function entryKey(entry: Entry): string {
+export function entryKey(entry: Entry): string {
   return `${entry.showId}::${entry.provider}`;
 }
 

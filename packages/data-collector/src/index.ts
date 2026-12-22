@@ -1,4 +1,5 @@
 import {
+  entryKey,
   listArchivedMonths,
   mergeEntries,
   readIndex,
@@ -48,6 +49,13 @@ const UPCOMING_WINDOW_DAYS = 14;
  * Nur zusätzliche manuelle Läufe dazwischen überspringen die Vorschau.
  */
 const UPCOMING_INTERVAL_DAYS = 2;
+
+/**
+ * Einmalige Nachprüfung: holt das volle 31-Tage-Fenster samt Vorschau und
+ * entfernt archivierte Einträge, die der Sprachfilter jetzt verwirft.
+ * Kostet deutlich mehr Requests als ein normaler Lauf.
+ */
+const RECHECK = process.env.RECHECK === 'true';
 
 /**
  * Nur echte Abo-Inhalte – Kauf, Leihe und Zusatzkanäle sind kein Katalog-Zugang.
@@ -158,6 +166,8 @@ interface CollectResult {
   truncated: boolean;
   /** Neuester Zeitstempel unter den geholten Änderungen, in Unix-Sekunden. */
   latestTimestamp: number | null;
+  /** Schlüssel verworfener Titel, damit sie auch aus dem Archiv verschwinden. */
+  rejected: Set<string>;
 }
 
 /**
@@ -184,6 +194,7 @@ async function collect(
   }
 
   const entries: Entry[] = [];
+  const rejected = new Set<string>();
   let foreign = 0;
   let unknown = 0;
   for (const change of german.changes) {
@@ -192,6 +203,7 @@ async function collect(
     if (!entry) continue;
     const availability = germanAvailability(show, entry.provider);
     if (availability === 'foreign') {
+      rejected.add(entryKey(entry));
       foreign += 1;
       continue;
     }
@@ -212,6 +224,7 @@ async function collect(
     entries,
     truncated: german.truncated,
     latestTimestamp: timestamps.length ? Math.max(...timestamps) : null,
+    rejected,
   };
 }
 
@@ -226,7 +239,8 @@ async function main(): Promise<void> {
     : Number.NaN;
 
   const earliest = now - WINDOW_DAYS * DAY_MS + WINDOW_SAFETY_MS;
-  const desiredFrom = Number.isNaN(lastCollected) ? earliest : lastCollected - GRACE_DAYS * DAY_MS;
+  const desiredFrom =
+    RECHECK || Number.isNaN(lastCollected) ? earliest : lastCollected - GRACE_DAYS * DAY_MS;
   const from = Math.floor(Math.max(desiredFrom, earliest) / 1000);
   const to = Math.floor(now / 1000);
   const upcomingTo = Math.floor((now + UPCOMING_WINDOW_DAYS * DAY_MS) / 1000);
@@ -235,15 +249,20 @@ async function main(): Promise<void> {
     `Zeitfenster: ${new Date(from * 1000).toISOString()} bis ${new Date(to * 1000).toISOString()}`,
   );
 
+  if (RECHECK) console.log('Nachprüfung: volles Zeitfenster, Vorschau wird erzwungen.');
+
   const fresh: Entry[] = [];
   const confirmed = await collect(apiKey, 'new', from, to);
   fresh.push(...confirmed.entries);
+  const rejected = new Set(confirmed.rejected);
 
   const lastUpcomingCollected = previousIndex?.lastUpcomingCollectedAt
     ? new Date(previousIndex.lastUpcomingCollectedAt).getTime()
     : Number.NaN;
   const dueForUpcoming =
-    Number.isNaN(lastUpcomingCollected) || now - lastUpcomingCollected >= UPCOMING_INTERVAL_DAYS * DAY_MS;
+    RECHECK ||
+    Number.isNaN(lastUpcomingCollected) ||
+    now - lastUpcomingCollected >= UPCOMING_INTERVAL_DAYS * DAY_MS;
 
   // Zuletzt erfolgreich geholter Stand bleibt stehen, wenn dieser Lauf
   // übersprungen wird oder der Abruf fehlschlägt – sonst würde ein Fehler
@@ -254,6 +273,7 @@ async function main(): Promise<void> {
     try {
       const announced = await collect(apiKey, 'upcoming', to, upcomingTo);
       fresh.push(...announced.entries);
+      for (const key of announced.rejected) rejected.add(key);
       lastUpcomingCollectedAt = new Date(now).toISOString();
     } catch (error) {
       // Ankündigungen sind Beiwerk – der Lauf soll daran nicht scheitern.
@@ -277,12 +297,23 @@ async function main(): Promise<void> {
     byMonth.set(month, list);
   }
 
+  // Verworfene Titel können aus früheren Läufen schon im Archiv stehen,
+  // deshalb werden dann alle Monate geprüft, nicht nur die berührten.
+  const months = new Set(byMonth.keys());
+  if (rejected.size) for (const month of await listArchivedMonths()) months.add(month);
+
   const generatedAt = new Date(now).toISOString();
-  for (const [month, entries] of byMonth) {
+  for (const month of [...months].sort()) {
     const previous = (await readMonth(month))?.entries ?? [];
-    const merged = mergeEntries(previous, entries);
+    const kept = previous.filter((entry) => !rejected.has(entryKey(entry)));
+    const removed = previous.length - kept.length;
+    const incoming = byMonth.get(month) ?? [];
+    if (incoming.length === 0 && removed === 0) continue;
+    const merged = mergeEntries(kept, incoming);
     await writeMonth(month, merged, generatedAt);
-    console.log(`[${month}] ${merged.length} Einträge (${merged.length - previous.length} neu)`);
+    console.log(
+      `[${month}] ${merged.length} Einträge (${merged.length - kept.length} neu, ${removed} entfernt)`,
+    );
   }
 
   // Nur bis dahin fortschreiben, wo wir wirklich waren. Nach einem Abbruch am

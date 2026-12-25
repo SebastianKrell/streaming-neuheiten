@@ -1,7 +1,27 @@
 {
   "month": "2027-01",
-  "generatedAt": "2026-12-22T12:53:52.429Z",
+  "generatedAt": "2026-12-25T11:56:19.344Z",
   "entries": [
+    {
+      "showId": "28673659",
+      "imdbId": "tt43595443",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-01",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81911782",
+      "title": {
+        "de": "Cómo perderlo todo",
+        "en": "How To Lose It All"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
     {
       "showId": "20926897",
       "imdbId": "tt1312221",
@@ -36,6 +56,26 @@
       "rating": 74
     },
     {
+      "showId": "28673674",
+      "imdbId": "tt37961042",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-01",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/83078443",
+      "title": {
+        "de": "Mark Rober's SCHOOLED!",
+        "en": "Mark Rober's SCHOOLED!"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
       "showId": "27319504",
       "imdbId": "tt30495117",
       "provider": "netflix",
@@ -63,6 +103,291 @@
         }
       ],
       "rating": null
+    },
+    {
+      "showId": "27520141",
+      "imdbId": "tt38688809",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-04",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/82075373",
+      "title": {
+        "de": "Die Gräfin von Monte Christo",
+        "en": "The Countess of Monte Cristo"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2026,
+      "genres": [
+        {
+          "de": "Abenteuer",
+          "en": "Adventure"
+        },
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Drama",
+          "en": "Drama"
+        }
+      ],
+      "rating": 48
+    },
+    {
+      "showId": "28673726",
+      "imdbId": "tt41390969",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81985379",
+      "title": {
+        "de": "Enfim Sós",
+        "en": "Just the Two of Us"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "28673663",
+      "imdbId": "tt50942824",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81727410",
+      "title": {
+        "de": "Everybody Needs a Getaway Car",
+        "en": "Pushpak Vimaan"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "28774800",
+      "imdbId": "tt38625419",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81712811",
+      "title": {
+        "de": "La Part du mal",
+        "en": "Tainted"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "27782446",
+      "imdbId": "tt39028237",
+      "provider": "disney",
+      "showType": "series",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": "https://www.disneyplus.com/browse/entity-7b13be11-573f-4704-81ea-645c91c6ccae",
+      "title": {
+        "de": "Portraits of Delusion",
+        "en": "Portraits of Delusion"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [
+        {
+          "de": "Action",
+          "en": "Action"
+        },
+        {
+          "de": "Drama",
+          "en": "Drama"
+        },
+        {
+          "de": "Fantasy",
+          "en": "Fantasy"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "28678011",
+      "imdbId": "tt39385921",
+      "provider": "netflix",
+      "showType": "movie",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81906584",
+      "title": {
+        "de": "Senza volto",
+        "en": "Faceless"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "28678138",
+      "imdbId": "tt37498811",
+      "provider": "prime",
+      "showType": "movie",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": null,
+      "title": {
+        "de": "You Deserve Each Other",
+        "en": "You Deserve Each Other"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "27782447",
+      "imdbId": "tt43577911",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-06",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/82036677",
+      "title": {
+        "de": "結界師の一輪華",
+        "en": "Bride of the Barrier Master"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [
+        {
+          "de": "Animation",
+          "en": "Animation"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "28673695",
+      "imdbId": "tt38556610",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-07",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81745812",
+      "title": {
+        "de": "Poser",
+        "en": "Poser"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "28673754",
+      "imdbId": "tt42205480",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-08",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81696459",
+      "title": {
+        "de": "Dad's House",
+        "en": "Dad's House"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [],
+      "rating": null
+    },
+    {
+      "showId": "27528739",
+      "imdbId": "tt49932124",
+      "provider": "prime",
+      "showType": "series",
+      "addedAt": "2027-01-08",
+      "upcoming": true,
+      "link": null,
+      "title": {
+        "de": "Kaleb Off the Farm",
+        "en": "Kaleb Off the Farm"
+      },
+      "overview": {
+        "de": "",
+        "en": ""
+      },
+      "releaseYear": 2027,
+      "genres": [
+        {
+          "de": "Dokumentation",
+          "en": "Documentary"
+        },
+        {
+          "de": "Reality",
+          "en": "Reality"
+        }
+      ],
+      "rating": null
+    },
+    {
+      "showId": "14626085",
+      "imdbId": "tt31614348",
+      "provider": "netflix",
+      "showType": "series",
+      "addedAt": "2027-01-08",
+      "upcoming": true,
+      "link": "https://www.netflix.com/title/81975937",
+      "title": {
+        "de": "Shifting Gears",
+        "en": "Shifting Gears"
+      },
+      "overview": {
+        "de": "",
+        "en": "A stubborn man's estranged daughter and her kids move into his house."
+      },
+      "releaseYear": 2025,
+      "genres": [
+        {
+          "de": "Komödie",
+          "en": "Comedy"
+        }
+      ],
+      "rating": 64
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-12-22T12:53:52.429Z",
+  "generatedAt": "2026-12-25T11:56:19.344Z",
   "entries": [
     {
       "showId": "16967",
@@ -19027,31 +19027,6 @@
         }
       ],
       "rating": 60
-    },
-    {
-      "showId": "4370431",
-      "imdbId": "tt27431989",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-11-13",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b31705c1-4c3d-4e94-a429-e88a7a824366",
-      "title": {
-        "de": "Jackie the Wolf",
-        "en": "Jackie the Wolf"
-      },
-      "overview": {
-        "de": "",
-        "en": "Jackie Jencquel, author and activist, is not terminally ill when she announces her death date—she simply refuses to live beyond a certain age. This unconventional conversation between a mother and her son, the filmmaker, tackles desire, personal autonomy, vanity and money."
-      },
-      "releaseYear": 2023,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 41
     },
     {
       "showId": "54261",
@@ -44090,39 +44065,6 @@
         }
       ],
       "rating": null
-    },
-    {
-      "showId": "2897",
-      "imdbId": "tt4607112",
-      "provider": "prime",
-      "showType": "series",
-      "addedAt": "2026-11-21",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6f7f811f-d948-4920-9d97-2b2388e68048",
-      "title": {
-        "de": "Tin Star",
-        "en": "Tin Star"
-      },
-      "overview": {
-        "de": "",
-        "en": "After being left destroyed by the chaos that had followed Jim and his alcoholic alter ego Jack Devlin, Tin Star Season 2 picks up with the unlikely hero cut off in the remote Rockies wilderness with his grieving and shell-shocked family struggling to come to terms with their ordeal."
-      },
-      "releaseYear": 2017,
-      "genres": [
-        {
-          "de": "Drama",
-          "en": "Drama"
-        },
-        {
-          "de": "Krimi",
-          "en": "Crime"
-        },
-        {
-          "de": "Thriller",
-          "en": "Thriller"
-        }
-      ],
-      "rating": 69
     },
     {
       "showId": "109452",

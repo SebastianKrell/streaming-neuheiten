@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "generatedAt": "2026-12-22T12:53:52.429Z",
+  "generatedAt": "2026-12-25T11:56:19.344Z",
   "entries": [
     {
       "showId": "18900",
@@ -2481,31 +2481,6 @@
         }
       ],
       "rating": 57
-    },
-    {
-      "showId": "6889011",
-      "imdbId": "tt14663858",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-06",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dc74069b-b7b4-429c-9831-baab5f3567f6",
-      "title": {
-        "de": "Dagh Dagh Ujala",
-        "en": "This Stained Dawn"
-      },
-      "overview": {
-        "de": "",
-        "en": ""
-      },
-      "releaseYear": 2021,
-      "genres": [
-        {
-          "de": "Dokumentation",
-          "en": "Documentary"
-        }
-      ],
-      "rating": 37
     },
     {
       "showId": "18933",
@@ -72963,31 +72938,6 @@
       "rating": 40
     },
     {
-      "showId": "242050",
-      "imdbId": "tt0029340",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8cf7ce9-7843-4ed8-82d6-dcae45a705f7",
-      "title": {
-        "de": "Old Mother Riley",
-        "en": "Old Mother Riley"
-      },
-      "overview": {
-        "de": "",
-        "en": "1937. Old Mother Riley and her daughter Kitty stop the plans of some disinherited relatives. Starring Arthur Lucan and Kitty McShane."
-      },
-      "releaseYear": 1937,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 42
-    },
-    {
       "showId": "220684",
       "imdbId": "tt0031752",
       "provider": "prime",
@@ -73243,39 +73193,6 @@
         }
       ],
       "rating": 48
-    },
-    {
-      "showId": "19134351",
-      "imdbId": "tt3026102",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.35feb1b6-ad6c-4921-bc01-3a728afffe23",
-      "title": {
-        "de": "Phantasmagoria",
-        "en": "Phantasmagoria"
-      },
-      "overview": {
-        "de": "",
-        "en": "Four film students shooting a paranormal documentary discover an old mansion that promises an interesting ending to their project...and more."
-      },
-      "releaseYear": 2014,
-      "genres": [
-        {
-          "de": "Fantasy",
-          "en": "Fantasy"
-        },
-        {
-          "de": "Horror",
-          "en": "Horror"
-        },
-        {
-          "de": "Mystery",
-          "en": "Mystery"
-        }
-      ],
-      "rating": 34
     },
     {
       "showId": "70641",
@@ -76612,31 +76529,6 @@
         }
       ],
       "rating": 35
-    },
-    {
-      "showId": "253217",
-      "imdbId": "tt0024658",
-      "provider": "prime",
-      "showType": "movie",
-      "addedAt": "2026-10-31",
-      "upcoming": false,
-      "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a868202c-932b-4bb8-b195-9004673ae233",
-      "title": {
-        "de": "This Week of Grace",
-        "en": "This Week of Grace"
-      },
-      "overview": {
-        "de": "",
-        "en": "1933. After losing her factory job, Grace Milroy is unexpectedly taken on as housekeeper of a nearby country estate. Grace sets about winning over her doubtful colleagues by turning the mismanaged castle around, catching the eye of the Duchess' nephew in the process."
-      },
-      "releaseYear": 1933,
-      "genres": [
-        {
-          "de": "Komödie",
-          "en": "Comedy"
-        }
-      ],
-      "rating": 51
     },
     {
       "showId": "136986",
